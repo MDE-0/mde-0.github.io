@@ -2,22 +2,37 @@
   "use strict";
 
   const host = document.getElementById("graph-explorer");
-  const graphs = window.ISOGENY_GRAPHS;
-  if (!host || !graphs?.length) return;
+  const originals = window.ISOGENY_GRAPHS ?? [];
+  const families = [
+    { name: "Glued surfaces", kind: "glued", graphs: [...originals, ...(window.ISOGENY_GLUED_EXAMPLES ?? [])] },
+    { name: "Elliptic curves", kind: "elliptic", graphs: window.ISOGENY_FACTOR_EXAMPLES ?? [] },
+    { name: "Elliptic powers", kind: "power", graphs: window.ISOGENY_POWER_EXAMPLES ?? [] }
+  ].filter(family => family.graphs.length);
+  if (!host) return;
+  if (!families.length) {
+    host.innerHTML = '<figure class="graph-fallback"><img src="graphs/glued-f67-615.svg" alt="A degree-three isogeny component with 615 vertices."><figcaption><a href="graphs/glued-f67-615.svg">Open the original figure</a></figcaption></figure>';
+    return;
+  }
 
   const colours = ["#086677", "#b46a0d", "#b04b72", "#6952a5", "#3681ba"];
   const number = new Intl.NumberFormat("en-AU");
   const limit = (value, low, high) => Math.min(high, Math.max(low, value));
-  const buttons = [];
+  const familyButtons = [];
 
   host.innerHTML = `
     <figure class="ig-figure">
+      <span class="ig-announcement ig-sr" role="status"></span>
       <div class="ig-frame">
+        <div class="ig-families" role="group" aria-label="Graph families"></div>
         <div class="ig-toolbar">
-          <div class="ig-fields" role="group" aria-label="Choose the base field">
-            <span class="ig-field-label" aria-hidden="true">Base field</span>
+          <div class="ig-picker">
+            <label for="ig-example">Example</label>
+            <select class="ig-example" id="ig-example"></select>
           </div>
-          <a class="ig-original">Original figure</a>
+          <div class="ig-stepper" role="group" aria-label="Browse examples in this family">
+            <button type="button" class="ig-prev" aria-label="Previous example">Previous</button>
+            <button type="button" class="ig-next" aria-label="Next example">Next</button>
+          </div>
         </div>
         <div class="ig-stage-wrap">
           <div class="ig-stage" tabindex="0" role="group" aria-label="Explore the isogeny graph" aria-describedby="ig-help">
@@ -40,15 +55,18 @@
             <div class="ig-strip">
               <label class="ig-vertex-title" for="ig-vertex-id">Vertex</label>
               <input class="ig-id" id="ig-vertex-id" type="number" min="0" step="1" inputmode="numeric">
+              <select class="ig-named-vertex" id="ig-named-vertex" hidden></select>
               <span class="ig-depth"></span>
             </div>
             <button type="button" class="ig-clear">Clear</button>
           </div>
+          <p class="ig-node-detail" hidden></p>
           <p class="ig-kernels" aria-live="polite"></p>
           <div class="ig-neighbours" role="group" aria-label="Follow an outgoing isogeny"></div>
         </div>
       </div>
       <figcaption class="ig-caption">
+        <div class="ig-caption-head"><p class="ig-parameters"></p><a class="ig-original">Open figure</a></div>
         <p class="ig-counts"></p>
         <p class="ig-summary"></p>
       </figcaption>
@@ -60,11 +78,15 @@
   const canvas = get("overlay");
   const pen = canvas.getContext("2d");
   const vertexInput = get("id");
+  const namedVertex = get("named-vertex");
+  const exampleSelect = get("example");
+  const previous = get("prev");
+  const next = get("next");
   const panel = get("panel");
   const inspector = get("inspect");
   const minus = get("minus");
   const plus = get("plus");
-  let graph, frame, outgoing;
+  let family, graph, frame, outgoing;
   let width = 1, height = 1, scale = 1;
   let cx = 0, cy = 0, zoom = 1, selected = null, hover = null, pointer = null;
   let queued = false;
@@ -154,7 +176,7 @@
       }
       for (const [target] of outgoing[selected]) {
         const [tx, ty] = screenPoint(target);
-        mark(tx, ty, 4, colours[graph.nodes[target][2]]);
+        mark(tx, ty, 4, layerColour(graph.nodes[target][2]));
       }
       mark(x, y, 6, "#163b42");
     }
@@ -202,6 +224,17 @@
     return graph.nodeLabels?.[index] ?? String(index);
   }
 
+  function layerColour(depth) {
+    return graph.layerColors?.[depth] ?? colours[depth] ?? colours[0];
+  }
+
+  function layerDescription(depth) {
+    if (graph.layerNames) return graph.layerNames[depth] ?? "";
+    if (family.kind === "elliptic") return depth ? `Depth ${depth}` : "Crater";
+    if (family.kind === "glued") return depth ? `Distance ${depth} from core` : "Product core";
+    return "";
+  }
+
   function clearSelection() {
     selected = null;
     hover = null;
@@ -222,9 +255,12 @@
     }
     panel.hidden = false;
     inspector.setAttribute("aria-expanded", "true");
-    vertexInput.value = index;
-    const layer = depth ? `Distance ${depth} from core` : "Product core";
-    get("depth").textContent = graph.nodeLabels ? `${label(index)} · ${layer}` : layer;
+    const vertexControl = namedVertex.hidden ? vertexInput : namedVertex;
+    vertexControl.value = index;
+    get("depth").textContent = layerDescription(depth);
+    const detail = get("node-detail");
+    detail.textContent = graph.nodeDetails?.[index] ?? "";
+    detail.hidden = !detail.textContent;
     const targets = outgoing[index];
     const total = targets.reduce((sum, [, weight]) => sum + weight, 0);
     get("kernels").textContent = `${total} outgoing kernel${total === 1 ? "" : "s"} to ${targets.length} target${targets.length === 1 ? "" : "s"}.`;
@@ -245,20 +281,31 @@
       }
       neighbours.append(chip);
     }
-    if (focusInput) vertexInput.focus({ preventScroll: true });
+    if (focusInput) vertexControl.focus({ preventScroll: true });
     schedule();
   }
 
-  function loadGraph(next) {
-    graph = next;
+  function loadGraph(index, userSelected) {
+    graph = family.graphs[index];
+    family.index = index;
+    exampleSelect.selectedIndex = index;
+    previous.disabled = index === 0;
+    next.disabled = index === family.graphs.length - 1;
+    if (userSelected && ["https:", "http:"].includes(window.location.protocol)) {
+      const url = new URL(window.location.href);
+      url.searchParams.set("graph", graph.id);
+      url.hash = "graph-heading";
+      window.history.replaceState(window.history.state, "", url);
+    }
     const [vx, vy, vw, vh] = graph.viewBox;
-    art.width = vw;
-    art.height = vh;
-    art.alt = `Rational degree-${graph.ell} isogenies of abelian surfaces over the field with ${graph.field} elements. ${graph.label}, coloured by distance to the product core.`;
+    art.style.width = `${vw}px`;
+    art.style.height = `${vh}px`;
+    art.alt = graph.imageAlt ?? `${graph.title}. Degree-${graph.ell} isogenies over the field with ${graph.field} elements.`;
     art.src = graph.image;
     get("original").href = graph.image;
+    get("original").textContent = graph.figureLinkLabel ?? "Original figure";
     frame = { x: vx, y: vy, width: vw, height: vh };
-    if (graph.nodes.length > 10) {
+    if (graph.fitToNodes ?? (originals.includes(graph) && graph.nodes.length > 10)) {
       const xs = graph.nodes.map(node => node[0]), ys = graph.nodes.map(node => node[1]);
       const x = Math.min(...xs) - 10, y = Math.min(...ys) - 10;
       frame = { x, y, width: Math.max(...xs) - x + 10, height: Math.max(...ys) - y + 10 };
@@ -269,41 +316,79 @@
       outgoing[source].push([target, weight]);
       kernels += weight;
     }
-    buttons.forEach((button, i) => button.setAttribute("aria-pressed", String(graphs[i] === graph)));
     vertexInput.max = graph.nodes.length - 1;
+    namedVertex.replaceChildren();
+    const hasNames = Boolean(graph.nodeLabels && graph.nodes.length <= 100);
+    namedVertex.hidden = !hasNames;
+    vertexInput.hidden = hasNames;
+    get("vertex-title").htmlFor = hasNames ? namedVertex.id : vertexInput.id;
+    if (hasNames) {
+      graph.nodes.forEach((_, i) => namedVertex.add(new Option(label(i), String(i))));
+    }
     const legend = get("legend");
     const legendLabel = document.createElement("span");
     legendLabel.className = "ig-legend-title";
-    legendLabel.textContent = "Distance to core";
+    legendLabel.textContent = graph.legendTitle ?? (family.kind === "glued" ? "Distance to core" : "Depth");
+    legend.hidden = !legendLabel.textContent;
     legend.replaceChildren(legendLabel);
     const depths = [...new Set(graph.nodes.map(node => node[2]))].sort((a, b) => a - b);
     for (const depth of depths) {
       const item = document.createElement("span");
       item.className = "ig-legend-item";
       const dot = document.createElement("i");
-      dot.style.setProperty("--dot", colours[depth]);
+      dot.style.setProperty("--dot", layerColour(depth));
       item.append(dot, String(depth));
       legend.append(item);
     }
-    const traces = graph.traces.map(t => String(t).replace("-", "−")).join(", ");
-    get("counts").textContent = `${number.format(graph.nodes.length)} vertices · ${number.format(kernels)} rational kernels · traces (${traces})`;
+    const params = get("parameters");
+    const field = document.createElement("span");
+    field.setAttribute("aria-label", `Field with ${graph.field} elements`);
+    const sub = document.createElement("sub");
+    sub.textContent = graph.field;
+    field.append("𝔽", sub);
+    params.replaceChildren(field);
+    params.append(` · Degree ${graph.ell}`);
+    if (family.kind === "power" && graph.dimension) params.append(` · Dimension ${graph.dimension}`);
+    if (graph.traces?.length) {
+      const traceLabel = graph.traceLabel ?? (family.kind === "power" ? "Trace of E" : graph.traces.length === 1 ? "Trace" : "Traces");
+      const traces = graph.traces.map(t => String(t).replace("-", "−")).join(", ");
+      params.append(` · ${traceLabel} ${traces}`);
+    }
+    const count = graph.nodes.length;
+    get("counts").textContent = `${number.format(count)} ${count === 1 ? "vertex" : "vertices"} · ${number.format(kernels)} rational kernel${kernels === 1 ? "" : "s"}`;
     get("summary").textContent = graph.summary;
+    if (userSelected) get("announcement").textContent = `${graph.title}. Example ${index + 1} of ${family.graphs.length} in ${family.name}.`;
     clearSelection();
     fit();
   }
 
-  for (const example of graphs) {
-    const b = document.createElement("button");
-    b.className = "ig-field";
-    b.type = "button";
-    b.setAttribute("aria-label", `Field with ${example.field} elements`);
-    const sub = document.createElement("sub");
-    sub.textContent = example.field;
-    b.append("𝔽", sub);
-    b.addEventListener("click", () => loadGraph(example));
-    get("fields").append(b);
-    buttons.push(b);
+  function chooseFamily(chosen, userSelected) {
+    family = chosen;
+    exampleSelect.replaceChildren();
+    family.graphs.forEach(g => exampleSelect.add(new Option(g.title, g.id)));
+    familyButtons.forEach((button, i) => button.setAttribute("aria-pressed", String(families[i] === family)));
+    loadGraph(family.index, userSelected);
   }
+
+  for (const entry of families) {
+    entry.index = 0;
+    const button = document.createElement("button");
+    button.className = "ig-family";
+    button.type = "button";
+    button.textContent = entry.name;
+    const quantity = document.createElement("span");
+    quantity.className = "ig-quantity";
+    quantity.textContent = entry.graphs.length;
+    button.append(quantity);
+    button.setAttribute("aria-label", `${entry.name}, ${entry.graphs.length} examples`);
+    button.addEventListener("click", () => chooseFamily(entry, true));
+    get("families").append(button);
+    familyButtons.push(button);
+  }
+  exampleSelect.addEventListener("change", () => loadGraph(exampleSelect.selectedIndex, true));
+  previous.addEventListener("click", () => loadGraph(family.index - 1, true));
+  next.addEventListener("click", () => loadGraph(family.index + 1, true));
+  namedVertex.addEventListener("change", () => inspect(namedVertex.selectedIndex));
 
   function resize() {
     width = stage.clientWidth;
@@ -311,7 +396,10 @@
     schedule();
   }
   resize();
-  loadGraph(graphs[0]);
+  const requestedId = new URLSearchParams(window.location.search).get("graph");
+  const initial = families.find(f => f.graphs.some(g => g.id === requestedId)) ?? families[0];
+  initial.index = Math.max(0, initial.graphs.findIndex(g => g.id === requestedId));
+  chooseFamily(initial, false);
   if (window.ResizeObserver) new ResizeObserver(resize).observe(stage);
   else window.addEventListener("resize", resize);
   art.addEventListener("load", schedule);
