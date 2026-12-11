@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="707" height="446" viewBox="44 144 707 446" role="img" aria-label="Five vertices, every arrow"><title>Five vertices, every arrow</title><g stroke-linecap="round" stroke-linejoin="round"><rect x="0.00" y="0.00" width="1120.00" height="660.00" fill="#ffffff"/>
+<text x="40.00" y="32.00" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-style="normal" font-size="12" fill="#046c76" text-anchor="start">GLUED COMPONENTS   /   F₅₉</text>
+<text x="40.00" y="79.00" font-family="Georgia,serif" font-weight="normal" font-style="normal" font-size="38" fill="#182d3a" text-anchor="start">Five vertices, every arrow</text>
+<text x="41.00" y="110.00" font-family="Segoe UI,Arial,sans-serif" font-weight="normal" font-style="normal" font-size="16" fill="#536a75" text-anchor="start">The two one-vertex craters give one product vertex, P. Four glued vertices appear around it.</text>
+<path d="M40.00 127.00L1080.00 127.00" stroke="#cfdcdd" stroke-width="0.85" fill="none"></path>
+<path d="M393.00 225.00L666.00 293.00" stroke="#8998a2" stroke-width="1.80" fill="none"></path>
+<path d="M393.00 225.00L666.00 446.00" stroke="#8998a2" stroke-width="1.80" fill="none"></path>
+<path d="M393.00 509.00L666.00 293.00" stroke="#8998a2" stroke-width="1.80" fill="none"></path>
+<path d="M393.00 509.00L666.00 446.00" stroke="#8998a2" stroke-width="1.80" fill="none"></path>
+<path d="M170.22 374.06L396.22 230.06" stroke="#b46a0d" stroke-width="1.85" fill="none"></path>
+<polygon points="310.88,284.44 303.24,294.76 298.29,287.00" fill="#b46a0d"/>
+<text x="289.14" y="316.34" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-style="normal" font-size="14" fill="#b46a0d" text-anchor="middle">2</text>
+<path d="M389.78 219.94L163.78 363.94" stroke="#086677" stroke-width="1.85" fill="none"></path>
+<polygon points="249.12,309.56 256.76,299.24 261.71,307.00" fill="#086677"/>
+<text x="270.86" y="287.66" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-style="normal" font-size="14" fill="#086677" text-anchor="middle">1</text>
+<path d="M163.84 374.10L389.84 514.10" stroke="#b46a0d" stroke-width="1.85" fill="none"></path>
+<polygon points="304.54,461.26 291.92,458.85 296.76,451.03" fill="#b46a0d"/>
+<text x="271.05" y="458.45" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-style="normal" font-size="14" fill="#b46a0d" text-anchor="middle">2</text>
+<path d="M396.16 503.90L170.16 363.90" stroke="#086677" stroke-width="1.85" fill="none"></path>
+<polygon points="255.46,416.74 268.08,419.15 263.24,426.97" fill="#086677"/>
+<text x="288.95" y="429.55" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-style="normal" font-size="14" fill="#086677" text-anchor="middle">1</text>
+<path d="M159.85,372.85C111.20,407.75 111.20,330.25 159.85,365.15" fill="none" stroke="#536e77" stroke-width="2.20"></path>
+<text x="108.00" y="364.00" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-style="normal" font-size="14" fill="#324b59" text-anchor="start">×4</text>
+<path d="M389.15,217.85C354.25,169.20 431.75,169.20 396.85,217.85" fill="none" stroke="#536e77" stroke-width="2.20"></path>
+<text x="399.00" y="169.00" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-style="normal" font-size="14" fill="#324b59" text-anchor="start">×2</text>
+<path d="M396.85,516.15C431.75,564.80 354.25,564.80 389.15,516.15" fill="none" stroke="#536e77" stroke-width="2.20"></path>
+<text x="399.00" y="575.00" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-style="normal" font-size="14" fill="#324b59" text-anchor="start">×2</text>
+<circle cx="167.00" cy="369.00" r="11.00" fill="#086677" stroke="#ffffff" stroke-width="1.50"></circle>
+<text x="167.00" y="373.50" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-style="normal" font-size="12" fill="#ffffff" text-anchor="middle">P</text>
+<circle cx="393.00" cy="225.00" r="11.00" fill="#b46a0d" stroke="#ffffff" stroke-width="1.50"></circle>
+<text x="393.00" y="229.50" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-style="normal" font-size="12" fill="#ffffff" text-anchor="middle">A</text>
+<circle cx="393.00" cy="509.00" r="11.00" fill="#b46a0d" stroke="#ffffff" stroke-width="1.50"></circle>
+<text x="393.00" y="513.50" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-style="normal" font-size="12" fill="#ffffff" text-anchor="middle">B</text>
+<circle cx="666.00" cy="293.00" r="11.00" fill="#b04b72" stroke="#ffffff" stroke-width="1.50"></circle>
+<text x="666.00" y="297.50" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-style="normal" font-size="12" fill="#ffffff" text-anchor="middle">C</text>
+<circle cx="666.00" cy="446.00" r="11.00" fill="#b04b72" stroke="#ffffff" stroke-width="1.50"></circle>
+<text x="666.00" y="450.50" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-style="normal" font-size="12" fill="#ffffff" text-anchor="middle">D</text>
+<path d="M775.00 153.00L775.00 585.00" stroke="#cfdcdd" stroke-width="1.00" fill="none"></path>
+<text x="802.00" y="171.00" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-style="normal" font-size="13" fill="#046c76" text-anchor="start">ℓ = 3   ·   THICKNESS 2</text>
+<text x="802.00" y="229.00" font-family="Georgia,serif" font-weight="normal" font-style="normal" font-size="32" fill="#182d3a" text-anchor="start">22</text>
+<text x="802.00" y="249.00" font-family="Segoe UI,Arial,sans-serif" font-weight="normal" font-style="normal" font-size="14" fill="#536a75" text-anchor="start">arrows counted with multiplicity</text>
+<text x="802.00" y="315.00" font-family="Segoe UI,Arial,sans-serif" font-weight="normal" font-style="normal" font-size="16" fill="#324b59" text-anchor="start">P is the product. From P, two</text>
+<text x="802.00" y="338.00" font-family="Segoe UI,Arial,sans-serif" font-weight="normal" font-style="normal" font-size="16" fill="#324b59" text-anchor="start">kernels reach A, while one kernel</text>
+<text x="802.00" y="361.00" font-family="Segoe UI,Arial,sans-serif" font-weight="normal" font-style="normal" font-size="16" fill="#324b59" text-anchor="start">returns from A to P. The same</text>
+<text x="802.00" y="384.00" font-family="Segoe UI,Arial,sans-serif" font-weight="normal" font-style="normal" font-size="16" fill="#324b59" text-anchor="start">holds for B.</text>
+<text x="802.00" y="437.00" font-family="Segoe UI,Arial,sans-serif" font-weight="normal" font-style="normal" font-size="16" fill="#324b59" text-anchor="start">Each grey stroke gives one arrow</text>
+<text x="802.00" y="460.00" font-family="Segoe UI,Arial,sans-serif" font-weight="normal" font-style="normal" font-size="16" fill="#324b59" text-anchor="start">each way. The three loop labels</text>
+<text x="802.00" y="483.00" font-family="Segoe UI,Arial,sans-serif" font-weight="normal" font-style="normal" font-size="16" fill="#324b59" text-anchor="start">count kernels returning to the</text>
+<text x="802.00" y="506.00" font-family="Segoe UI,Arial,sans-serif" font-weight="normal" font-style="normal" font-size="16" fill="#324b59" text-anchor="start">same vertex.</text>
+<text x="802.00" y="539.00" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-style="normal" font-size="15" fill="#046c76" text-anchor="start">Layer sizes: 1, 2, 2.</text>
+<path d="M40.00 615.00L1080.00 615.00" stroke="#cfdcdd" stroke-width="0.85" fill="none"></path>
+<text x="40.00" y="640.00" font-family="Segoe UI,Arial,sans-serif" font-weight="normal" font-style="normal" font-size="12" fill="#536a75" text-anchor="start">Traces 6 and −15. Both elliptic volcanoes have depth zero and one crater vertex with two loops.</text>
+<text x="1080.00" y="640.00" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-style="normal" font-size="12" fill="#046c76" text-anchor="end">05</text></g></svg>

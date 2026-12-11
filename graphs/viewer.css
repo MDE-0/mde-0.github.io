@@ -1,0 +1,153 @@
+#graph-explorer {
+  --ig-ink: #202f32;
+  --ig-secondary: #4c5e62;
+  --ig-line: #d5dedf;
+  --ig-teal: #086677;
+  color: var(--ig-ink);
+}
+#graph-explorer [hidden] { display: none !important; }
+.ig-figure { margin: 0; }
+.ig-frame {
+  overflow: hidden;
+  border: 1px solid var(--ig-line);
+  border-radius: .65rem;
+  background: #fff;
+  color-scheme: light;
+}
+.ig-toolbar, .ig-footer, .ig-strip, .ig-vertex-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .45rem .8rem;
+}
+.ig-toolbar, .ig-footer { padding: .62rem .9rem; justify-content: space-between; }
+.ig-toolbar { border-bottom: 1px solid var(--ig-line); }
+.ig-fields { display: flex; align-items: center; gap: .35rem; }
+.ig-field-label, .ig-legend-title {
+  color: var(--ig-secondary);
+  font-size: .87rem;
+}
+.ig-field-label { margin-right: .32rem; }
+#graph-explorer button {
+  box-sizing: border-box;
+  min-height: 2.05rem;
+  padding: .23rem .62rem;
+  border: 1px solid transparent;
+  border-radius: .33rem;
+  font: inherit;
+  font-size: .91rem;
+  line-height: 1.25;
+  color: var(--ig-ink);
+  background: #fff;
+  cursor: pointer;
+}
+#graph-explorer button:hover:not(:disabled) { background: #edf4f4; }
+#graph-explorer button:focus-visible, #graph-explorer a:focus-visible,
+.ig-stage:focus-visible { outline: 2px solid var(--ig-teal); outline-offset: 2px; }
+#graph-explorer .ig-field {
+  min-width: 2.65rem; border-color: var(--ig-line);
+  font-family: "Cambria Math", "STIX Two Text", Georgia, serif; font-size: 1rem;
+}
+#graph-explorer .ig-field[aria-pressed="true"] {
+  background: #e7f2f2;
+  border-color: #76a4aa;
+  color: #064e59;
+}
+.ig-field sub { font-family: inherit; font-size: .78em; }
+#graph-explorer .ig-original { color: var(--ig-secondary); font-size: .86rem; }
+.ig-stage-wrap { position: relative; }
+.ig-stage {
+  position: relative;
+  height: clamp(17rem, 59vw, 24rem);
+  overflow: hidden;
+  touch-action: pan-y;
+  cursor: crosshair;
+  outline-offset: -3px !important;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.ig-stage[data-zoomed="true"] { touch-action: none; cursor: grab; }
+.ig-stage[data-dragging="true"] { cursor: grabbing; }
+.ig-art, .ig-overlay {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  max-width: none;
+  margin: 0;
+  pointer-events: none;
+}
+.ig-art { transform-origin: top left; }
+.ig-overlay { width: 100%; height: 100%; }
+.ig-stage[data-selected="true"] .ig-art { opacity: .28; }
+.ig-controls {
+  position: absolute;
+  right: .52rem;
+  bottom: .52rem;
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--ig-line);
+  border-radius: .38rem;
+  background: #fff;
+}
+#graph-explorer .ig-controls button { min-width: 2rem; padding: .24rem .47rem; }
+#graph-explorer .ig-controls button:disabled { color: #9aabad; cursor: default; }
+#graph-explorer .ig-controls .ig-fit { border-left: 1px solid var(--ig-line); border-radius: 0 .33rem .33rem 0; }
+.ig-footer { border-top: 1px solid var(--ig-line); }
+.ig-legend { display: flex; align-items: center; gap: .3rem .48rem; flex-wrap: wrap; }
+.ig-legend-item { display: inline-flex; align-items: center; gap: .18rem; font-size: .81rem; color: var(--ig-secondary); }
+.ig-legend-item i { width: .48rem; height: .48rem; border-radius: 100%; background: var(--dot); }
+#graph-explorer .ig-inspect, #graph-explorer .ig-clear {
+  text-decoration: underline; text-underline-offset: .18em; color: var(--ig-teal);
+}
+.ig-panel { padding: .65rem .9rem .8rem; background: #f4f8f8; border-top: 1px solid var(--ig-line); }
+.ig-vertex-head { justify-content: space-between; }
+.ig-vertex-title { color: var(--ig-ink); font-size: .99rem; }
+.ig-id {
+  box-sizing: border-box; width: 4.1rem; padding: .21rem .2rem .21rem .38rem;
+  border: 1px solid #aabec1; border-radius: .25rem; background: #fff;
+  color: var(--ig-ink); font: inherit; font-size: .94rem;
+}
+.ig-id:focus-visible { outline: 2px solid var(--ig-teal); outline-offset: 2px; }
+.ig-depth { color: var(--ig-secondary); font-size: .9rem; }
+.ig-kernels { margin: .1rem 0 .45rem; color: var(--ig-secondary); font-size: .9rem; }
+.ig-neighbours { display: flex; flex-wrap: wrap; gap: .35rem; }
+#graph-explorer .ig-target {
+  display: inline-flex;
+  align-items: center;
+  gap: .32rem;
+  min-height: 1.92rem;
+  padding: .22rem .52rem;
+  border: 1px solid #bacbcd;
+  border-radius: .32rem;
+  color: #184c52;
+  background: white;
+  font-size: .87rem;
+  line-height: 1.3;
+}
+#graph-explorer .ig-loop { color: var(--ig-secondary); background: #edf3f3; }
+.ig-target small { font-size: .8rem; color: var(--ig-secondary); }
+.ig-caption { margin-top: .55rem; font-size: .91rem; }
+.ig-caption p { margin: .16rem 0 0; }
+.ig-counts { font-variant-numeric: tabular-nums; font-weight: 600; }
+.ig-sr {
+  position: absolute; width: 1px; height: 1px; padding: 0;
+  margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+@media (prefers-color-scheme: dark) {
+  .ig-caption { color: var(--ink, #edeaee); }
+}
+@media (max-width: 32rem) {
+  .ig-toolbar, .ig-footer { padding: .5rem .6rem; gap: .35rem .7rem; }
+  .ig-field-label { margin-right: .08rem; }
+  #graph-explorer .ig-field { min-width: 2.25rem; padding: .2rem .4rem; }
+  .ig-stage { height: clamp(15.75rem, 67vw, 19rem); }
+  .ig-controls { bottom: .38rem; right: .38rem; }
+  .ig-legend { gap: .28rem; }
+  #graph-explorer .ig-inspect { padding: .1rem .22rem; }
+}
+@media print {
+  .ig-controls, .ig-inspect, .ig-panel { display: none; }
+  .ig-figure { break-inside: avoid; }
+  .ig-stage { height: 18rem; }
+}
