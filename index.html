@@ -5,9 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dhruv Gupta</title>
   <meta name="description" content="Dhruv Gupta’s research in algebraic number theory, with isogeny graphs, papers and talks.">
-  <link rel="stylesheet" href="graphs/viewer.css">
+  <link rel="stylesheet" href="graphs/viewer.css?v=2">
+  <link rel="stylesheet" href="graphs/atlas/atlas.css">
   <script defer src="graphs/graph-data.js"></script>
-  <script defer src="graphs/viewer.js"></script>
+  <script defer src="graphs/glued-examples.js"></script>
+  <script defer src="graphs/factors.js"></script>
+  <script defer src="graphs/powers.js"></script>
+  <script defer src="graphs/viewer.js?v=2"></script>
+  <script defer src="graphs/atlas/atlas.js"></script>
   <style>
     :root {
       color-scheme: light;
@@ -52,9 +57,9 @@
     .meta { color: var(--muted); margin-top: .15rem; }
     .resources { display: flex; flex-wrap: wrap; gap: .85rem; margin-top: .2rem; }
     .venue { margin-top: .12rem; }
-    details { margin-top: .35rem; }
+    article details { margin-top: .35rem; }
     summary { width: fit-content; cursor: pointer; }
-    details p { margin-top: .45rem; padding-left: .85rem; border-left: 2px solid var(--rule); }
+    article details p { margin-top: .45rem; padding-left: .85rem; border-left: 2px solid var(--rule); }
     @media (max-width: 30rem) {
       .entry-heading { display: grid; gap: .1rem; }
     }
@@ -76,15 +81,25 @@
   <main>
     <section class="gallery" aria-labelledby="graph-heading">
       <h2 id="graph-heading">Isogeny graphs</h2>
-      <p class="gallery-intro">Each vertex represents an abelian surface up to isomorphism. Follow a degree-three isogeny to see which surface you reach by taking a quotient.</p>
+      <p class="gallery-intro">Each vertex represents an elliptic curve or a higher-dimensional abelian variety up to isomorphism over a finite field. Select a vertex to follow a prime-degree isogeny. The weight of an arrow counts the kernels that give the same target.</p>
       <div id="graph-explorer"></div>
       <noscript>
         <figure class="graph-fallback">
           <img src="graphs/glued-f67-615.svg" alt="A four-armed component of the degree-three isogeny graph over the field of 67 elements.">
           <figcaption>615 abelian surfaces over the field of 67 elements.</figcaption>
         </figure>
-        <p class="resources"><a href="graphs/glued-f59-5-weighted.svg">5-vertex graph</a> <a href="graphs/glued-f463-1845.svg">1,845-vertex graph</a></p>
+        <p class="resources">
+          <a href="graphs/factors/star.svg">Four-spoke elliptic volcano</a>
+          <a href="graphs/powers/power-f47-n3-branch.svg">Branches through E&sup3;</a>
+          <a href="graphs/glued-f59-5-weighted.svg">5-vertex surface graph</a>
+          <a href="graphs/glued-f463-1845.svg">1,845-vertex surface graph</a>
+        </p>
       </noscript>
+      <details id="field-atlas">
+        <summary>Field atlas over &#x1D53D;<sub>463</sub> &middot; 532 product components</summary>
+        <div id="atlas-explorer"></div>
+        <noscript>The interactive atlas requires JavaScript.</noscript>
+      </details>
     </section>
     <section aria-labelledby="papers">
       <h2 id="papers">Papers</h2>
@@ -92,7 +107,7 @@
       <article>
         <div class="entry-heading">
           <h3>The solvability of the inverse volcano problem over non-prime finite fields</h3>
-          <time class="date" datetime="2026">2026</time>
+          <span class="date">Preprint &middot; <time datetime="2026">2026</time></span>
         </div>
         <p class="meta">With Alexandru Ghitza and Maximilian Kortge</p>
         <div class="resources">
