@@ -5,158 +5,128 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dhruv Gupta</title>
   <meta name="description" content="Dhruv Gupta’s research in algebraic number theory, with isogeny graphs, papers and talks.">
-  <link rel="stylesheet" href="graphs/viewer.css?v=2">
-  <link rel="stylesheet" href="graphs/atlas/atlas.css">
+  <link rel="stylesheet" href="archive.css">
+  <link rel="stylesheet" href="graphs/viewer.css?v=3">
+  <link rel="stylesheet" href="graphs/atlas/atlas.css?v=3">
   <script defer src="graphs/graph-data.js"></script>
   <script defer src="graphs/glued-examples.js"></script>
   <script defer src="graphs/factors.js"></script>
   <script defer src="graphs/powers.js"></script>
-  <script defer src="graphs/viewer.js?v=2"></script>
+  <script defer src="graphs/viewer.js?v=3"></script>
   <script defer src="graphs/atlas/atlas.js"></script>
-  <style>
-    :root {
-      color-scheme: light;
-      --page: #fff;
-      --ink: #222a2d;
-      --muted: #59666a;
-      --link: #366670;
-      --rule: #dadfdf;
-      font-family: "Source Sans 3", "Segoe UI", sans-serif;
-      line-height: 1.55;
-    }
-    * { box-sizing: border-box; }
-    body {
-      max-width: 54rem;
-      margin: 0 auto;
-      padding: clamp(1.75rem, 5vw, 4.25rem) clamp(1rem, 4vw, 2.5rem) 4rem;
-      color: var(--ink);
-      background: var(--page);
-      overflow-wrap: break-word;
-    }
-    h1, h2, h3, p { margin: 0; }
-    h1, h2 { font-family: "STIX Two Text", Georgia, serif; font-weight: 400; }
-    h1 { font-size: clamp(2.3rem, 5vw, 3.4rem); line-height: 1.05; letter-spacing: -.045em; }
-    h2 { font-size: clamp(1.55rem, 3.4vw, 1.95rem); letter-spacing: -.025em; line-height: 1.15; margin-bottom: .9rem; }
-    h3 { font-size: 1.04rem; font-weight: 600; line-height: 1.45; }
-    a, summary { color: var(--link); }
-    a { text-decoration-thickness: 1px; text-underline-offset: .18em; }
-    a:hover, summary:hover { text-decoration: underline; }
-    :focus-visible { outline: 2px solid var(--link); outline-offset: .2em; }
-    .masthead { display: flex; justify-content: space-between; align-items: baseline; gap: .65rem 1.75rem; flex-wrap: wrap; }
-    nav { display: flex; flex-wrap: wrap; gap: .5rem 1.15rem; align-items: baseline; }
-    nav a { font-size: .96rem; }
-    header > p { max-width: 68ch; margin-top: 1.25rem; line-height: 1.65; font-size: 1.05rem; }
-    main > section { margin-top: clamp(2.25rem, 5vw, 3.2rem); }
-    main > section:not(.gallery) { border-top: 1px solid var(--rule); padding-top: 1.4rem; }
-    article + article { margin-top: 1.2rem; }
-    .gallery-intro { max-width: 66ch; color: var(--muted); margin-bottom: 1.15rem; }
-    .graph-fallback { margin: 0; }
-    .graph-fallback img { width: 100%; max-height: 28rem; object-fit: contain; }
-    .entry-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
-    .date { flex: none; color: var(--muted); font-size: .92rem; }
-    .meta { color: var(--muted); margin-top: .15rem; }
-    .resources { display: flex; flex-wrap: wrap; gap: .85rem; margin-top: .2rem; }
-    .venue { margin-top: .12rem; }
-    article details { margin-top: .35rem; }
-    summary { width: fit-content; cursor: pointer; }
-    article details p { margin-top: .45rem; padding-left: .85rem; border-left: 2px solid var(--rule); }
-    @media (max-width: 30rem) {
-      .entry-heading { display: grid; gap: .1rem; }
-    }
-  </style>
+  <script defer src="archive.js"></script>
 </head>
 <body>
-  <header>
-    <div class="masthead">
-      <h1>Dhruv Gupta</h1>
-      <nav aria-label="Homepage links">
-        <a href="#papers">Papers</a>
-        <a href="#talks">Talks</a>
-        <a href="https://github.com/MDE-0">GitHub</a>
-        <a href="https://arxiv.org/abs/2604.11330">arXiv</a>
-      </nav>
-    </div>
-    <p>I&#8217;m a Machine Learning engineer intern at Xero and an undergraduate student studying pure mathematics and computing at the University of Melbourne. My main interest is currently in algebraic number theory.</p>
-  </header>
-  <main>
-    <section class="gallery" aria-labelledby="graph-heading">
-      <h2 id="graph-heading">Isogeny graphs</h2>
-      <p class="gallery-intro">Each vertex represents an elliptic curve or a higher-dimensional abelian variety up to isomorphism over a finite field. Select a vertex to follow a prime-degree isogeny. The weight of an arrow counts the kernels that give the same target.</p>
-      <div id="graph-explorer"></div>
-      <noscript>
-        <figure class="graph-fallback">
-          <img src="graphs/glued-f67-615.svg" alt="A four-armed component of the degree-three isogeny graph over the field of 67 elements.">
-          <figcaption>615 abelian surfaces over the field of 67 elements.</figcaption>
+  <a class="skip-link" href="#archive">Skip to archive</a>
+  <div class="page">
+    <header>
+      <div class="masthead">
+        <a class="wordmark" href="./">mde-0.github.io</a>
+        <nav aria-label="Site navigation">
+          <a href="#archive">Archive</a>
+          <a href="https://github.com/MDE-0">GitHub</a>
+          <a href="https://arxiv.org/abs/2604.11330">arXiv</a>
+        </nav>
+      </div>
+      <div class="introduction">
+        <div>
+          <h1>Dhruv Gupta</h1>
+          <p>I&#8217;m a Machine Learning engineer intern at Xero and an undergraduate student studying pure mathematics and computing at the University of Melbourne. My main interest is currently in algebraic number theory.</p>
+        </div>
+        <figure class="portrait">
+          <a href="?graph=f463#graph-heading" aria-label="Explore the isogeny graph with 1,845 vertices over the field of 463 elements">
+            <img src="f463-component.webp" alt="An isogeny graph with three branching lobes." fetchpriority="high">
+            <span>1,845 vertices over &#x1D53D;<sub>463</sub> <span aria-hidden="true">&#8599;</span></span>
+          </a>
         </figure>
-        <p class="resources">
-          <a href="graphs/factors/star.svg">Four-spoke elliptic volcano</a>
-          <a href="graphs/powers/power-f47-n3-branch.svg">Branches through E&sup3;</a>
-          <a href="graphs/glued-f59-5-weighted.svg">5-vertex surface graph</a>
-          <a href="graphs/glued-f463-1845.svg">1,845-vertex surface graph</a>
-        </p>
-      </noscript>
-      <details id="field-atlas">
-        <summary>Field atlas over &#x1D53D;<sub>463</sub> &middot; 532 product components</summary>
-        <div id="atlas-explorer"></div>
-        <noscript>The interactive atlas requires JavaScript.</noscript>
-      </details>
-    </section>
-    <section aria-labelledby="papers">
-      <h2 id="papers">Papers</h2>
-      <!-- Duplicate an article to add another paper. -->
-      <article>
-        <div class="entry-heading">
-          <h3>The solvability of the inverse volcano problem over non-prime finite fields</h3>
-          <span class="date">Preprint &middot; <time datetime="2026">2026</time></span>
-        </div>
-        <p class="meta">With Alexandru Ghitza and Maximilian Kortge</p>
-        <div class="resources">
-          <a href="https://arxiv.org/abs/2604.11330">arXiv:2604.11330</a>
-          <a href="https://github.com/mkorje/class-group-tabulation">Code</a>
-        </div>
-        <details>
-          <summary>Summary</summary>
-          <p>Which volcano-shaped graphs can occur as components of isogeny graphs of elliptic curves? This paper studies the question over finite fields of non-prime order.</p>
+      </div>
+    </header>
+    <main id="archive">
+      <nav class="index" aria-label="Archive topics">
+        <a href="#archive" aria-current="true">Everything</a>
+        <a href="#papers">Papers <small>1</small></a>
+        <a href="#talks">Talks <small>4</small></a>
+        <a href="#graph-heading">Graphs <small>25</small></a>
+      </nav>
+      <section class="shelf" data-shelf="papers" aria-labelledby="papers">
+        <h2 id="papers">Papers</h2>
+        <!-- Duplicate an article to add another paper. -->
+        <article>
+          <div class="entry-heading">
+            <h3>The solvability of the inverse volcano problem over non-prime finite fields</h3>
+            <span class="date">Preprint &middot; <time datetime="2026">2026</time></span>
+          </div>
+          <p class="meta">With Alexandru Ghitza and Maximilian Kortge</p>
+          <div class="resources">
+            <a href="https://arxiv.org/abs/2604.11330">arXiv:2604.11330</a>
+            <a href="https://github.com/mkorje/class-group-tabulation">Code</a>
+          </div>
+          <details>
+            <summary>Summary</summary>
+            <p>Which volcano-shaped graphs can occur as components of isogeny graphs of elliptic curves? This paper studies the question over finite fields of non-prime order.</p>
+          </details>
+        </article>
+      </section>
+      <section class="shelf" data-shelf="talks" aria-labelledby="talks">
+        <h2 id="talks">Talks</h2>
+        <article>
+          <div class="entry-heading">
+            <h3>Volcanoes that never erupt: a two-torsion obstruction</h3>
+            <time class="date" datetime="2026-12-01">1 Dec 2026</time>
+          </div>
+          <p class="venue">70th AustMS Annual Meeting, University of Western Australia</p>
+          <div class="resources">
+            <a href="slides/austms-2026.pdf">Slides (PDF, 17.4 MB)</a>
+            <a href="https://austms2026.org.au/wp-content/uploads/2026/12/conference-booklet-021226.pdf#page=154">Conference program</a>
+          </div>
+        </article>
+        <article>
+          <div class="entry-heading">
+            <h3>Isogeny graphs of elliptic curves</h3>
+            <time class="date" datetime="2025-03-17">17 Mar 2025</time>
+          </div>
+          <p><a href="https://aghitza.github.io/seminar/nuts2025.html">NUmber Theory Seminar</a>, University of Melbourne</p>
+          <p class="meta">Joint talk with Max Kortge and Alex Ghitza</p>
+        </article>
+        <article>
+          <div class="entry-heading">
+            <h3>Poincar&eacute; duality</h3>
+            <time class="date" datetime="2024-10-16">16 Oct 2024</time>
+          </div>
+          <p class="venue">Undergraduate Learning Seminar on de Rham Cohomology, University of Melbourne</p>
+        </article>
+        <article>
+          <div class="entry-heading">
+            <h3>The Poincar&eacute;&ndash;Hopf theorem</h3>
+            <time class="date" datetime="2024-10-09">9 Oct 2024</time>
+          </div>
+          <p class="venue">Undergraduate Learning Seminar on de Rham Cohomology, University of Melbourne</p>
+          <p class="meta">Joint talk with Kanta</p>
+        </article>
+      </section>
+      <section class="shelf gallery" data-shelf="graph-heading" aria-labelledby="graph-heading">
+        <h2 id="graph-heading">Isogeny graphs</h2>
+        <p class="gallery-intro">Each vertex represents an elliptic curve or a higher-dimensional abelian variety up to isomorphism over a finite field. Select a vertex to follow a prime-degree isogeny. The weight of an arrow counts the kernels that give the same target.</p>
+        <div id="graph-explorer"></div>
+        <noscript>
+          <figure class="graph-fallback">
+            <img src="graphs/glued-f67-615.svg" alt="A four-armed component of the degree-three isogeny graph over the field of 67 elements.">
+            <figcaption>615 abelian surfaces over the field of 67 elements.</figcaption>
+          </figure>
+          <p class="resources">
+            <a href="graphs/factors/star.svg">Four-spoke elliptic volcano</a>
+            <a href="graphs/powers/power-f47-n3-branch.svg">Branches through E&sup3;</a>
+            <a href="graphs/glued-f59-5-weighted.svg">5-vertex surface graph</a>
+            <a href="graphs/glued-f463-1845.svg">1,845-vertex surface graph</a>
+          </p>
+        </noscript>
+        <details id="field-atlas">
+          <summary>Field atlas over &#x1D53D;<sub>463</sub> &middot; 532 product components</summary>
+          <div id="atlas-explorer"></div>
+          <noscript>The interactive atlas requires JavaScript.</noscript>
         </details>
-      </article>
-    </section>
-    <section aria-labelledby="talks">
-      <h2 id="talks">Talks</h2>
-      <article>
-        <div class="entry-heading">
-          <h3>Volcanoes that never erupt: a two-torsion obstruction</h3>
-          <time class="date" datetime="2026-12-01">1 Dec 2026</time>
-        </div>
-        <p class="venue">70th AustMS Annual Meeting, University of Western Australia</p>
-        <div class="resources">
-          <a href="slides/austms-2026.pdf">Slides (PDF, 17.4 MB)</a>
-          <a href="https://austms2026.org.au/wp-content/uploads/2026/12/conference-booklet-021226.pdf#page=154">Conference program</a>
-        </div>
-      </article>
-      <article>
-        <div class="entry-heading">
-          <h3>Isogeny graphs of elliptic curves</h3>
-          <time class="date" datetime="2025-03-17">17 Mar 2025</time>
-        </div>
-        <p><a href="https://aghitza.github.io/seminar/nuts2025.html">NUmber Theory Seminar</a>, University of Melbourne</p>
-        <p class="meta">Joint talk with Max Kortge and Alex Ghitza</p>
-      </article>
-      <article>
-        <div class="entry-heading">
-          <h3>Poincar&eacute; duality</h3>
-          <time class="date" datetime="2024-10-16">16 Oct 2024</time>
-        </div>
-        <p class="venue">Undergraduate Learning Seminar on de Rham Cohomology, University of Melbourne</p>
-      </article>
-      <article>
-        <div class="entry-heading">
-          <h3>The Poincar&eacute;&ndash;Hopf theorem</h3>
-          <time class="date" datetime="2024-10-09">9 Oct 2024</time>
-        </div>
-        <p class="venue">Undergraduate Learning Seminar on de Rham Cohomology, University of Melbourne</p>
-        <p class="meta">Joint talk with Kanta</p>
-      </article>
-    </section>
-  </main>
+      </section>
+    </main>
+  </div>
 </body>
 </html>
