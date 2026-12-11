@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dhruv Gupta</title>
+  <meta name="description" content="Dhruv Gupta’s research in algebraic number theory, with isogeny graphs, papers and talks.">
+  <link rel="stylesheet" href="graphs/viewer.css">
+  <script defer src="graphs/graph-data.js"></script>
+  <script defer src="graphs/viewer.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+      --page: #fff;
+      --ink: #222a2d;
+      --muted: #59666a;
+      --link: #366670;
+      --rule: #dadfdf;
+      font-family: "Source Sans 3", "Segoe UI", sans-serif;
+      line-height: 1.55;
+    }
+    * { box-sizing: border-box; }
+    body {
+      max-width: 54rem;
+      margin: 0 auto;
+      padding: clamp(1.75rem, 5vw, 4.25rem) clamp(1rem, 4vw, 2.5rem) 4rem;
+      color: var(--ink);
+      background: var(--page);
+      overflow-wrap: break-word;
+    }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2 { font-family: "STIX Two Text", Georgia, serif; font-weight: 400; }
+    h1 { font-size: clamp(2.3rem, 5vw, 3.4rem); line-height: 1.05; letter-spacing: -.045em; }
+    h2 { font-size: clamp(1.55rem, 3.4vw, 1.95rem); letter-spacing: -.025em; line-height: 1.15; margin-bottom: .9rem; }
+    h3 { font-size: 1.04rem; font-weight: 600; line-height: 1.45; }
+    a, summary { color: var(--link); }
+    a { text-decoration-thickness: 1px; text-underline-offset: .18em; }
+    a:hover, summary:hover { text-decoration: underline; }
+    :focus-visible { outline: 2px solid var(--link); outline-offset: .2em; }
+    .masthead { display: flex; justify-content: space-between; align-items: baseline; gap: .65rem 1.75rem; flex-wrap: wrap; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1.15rem; align-items: baseline; }
+    nav a { font-size: .96rem; }
+    header > p { max-width: 68ch; margin-top: 1.25rem; line-height: 1.65; font-size: 1.05rem; }
+    main > section { margin-top: clamp(2.25rem, 5vw, 3.2rem); }
+    main > section:not(.gallery) { border-top: 1px solid var(--rule); padding-top: 1.4rem; }
+    article + article { margin-top: 1.2rem; }
+    .gallery-intro { max-width: 66ch; color: var(--muted); margin-bottom: 1.15rem; }
+    .graph-fallback { margin: 0; }
+    .graph-fallback img { width: 100%; max-height: 28rem; object-fit: contain; }
+    .entry-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+    .date { flex: none; color: var(--muted); font-size: .92rem; }
+    .meta { color: var(--muted); margin-top: .15rem; }
+    .resources { display: flex; flex-wrap: wrap; gap: .85rem; margin-top: .2rem; }
+    .venue { margin-top: .12rem; }
+    details { margin-top: .35rem; }
+    summary { width: fit-content; cursor: pointer; }
+    details p { margin-top: .45rem; padding-left: .85rem; border-left: 2px solid var(--rule); }
+    @media (max-width: 30rem) {
+      .entry-heading { display: grid; gap: .1rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="masthead">
+      <h1>Dhruv Gupta</h1>
+      <nav aria-label="Homepage links">
+        <a href="#papers">Papers</a>
+        <a href="#talks">Talks</a>
+        <a href="https://github.com/MDE-0">GitHub</a>
+        <a href="https://arxiv.org/abs/2604.11330">arXiv</a>
+      </nav>
+    </div>
+    <p>I&#8217;m a Machine Learning engineer intern at Xero and an undergraduate student studying pure mathematics and computing at the University of Melbourne. My main interest is currently in algebraic number theory.</p>
+  </header>
+  <main>
+    <section class="gallery" aria-labelledby="graph-heading">
+      <h2 id="graph-heading">Isogeny graphs</h2>
+      <p class="gallery-intro">Each vertex represents an abelian surface up to isomorphism. Follow a degree-three isogeny to see which surface you reach by taking a quotient.</p>
+      <div id="graph-explorer"></div>
+      <noscript>
+        <figure class="graph-fallback">
+          <img src="graphs/glued-f67-615.svg" alt="A four-armed component of the degree-three isogeny graph over the field of 67 elements.">
+          <figcaption>615 abelian surfaces over the field of 67 elements.</figcaption>
+        </figure>
+        <p class="resources"><a href="graphs/glued-f59-5-weighted.svg">5-vertex graph</a> <a href="graphs/glued-f463-1845.svg">1,845-vertex graph</a></p>
+      </noscript>
+    </section>
+    <section aria-labelledby="papers">
+      <h2 id="papers">Papers</h2>
+      <!-- Duplicate an article to add another paper. -->
+      <article>
+        <div class="entry-heading">
+          <h3>The solvability of the inverse volcano problem over non-prime finite fields</h3>
+          <time class="date" datetime="2026">2026</time>
+        </div>
+        <p class="meta">With Alexandru Ghitza and Maximilian Kortge</p>
+        <div class="resources">
+          <a href="https://arxiv.org/abs/2604.11330">arXiv:2604.11330</a>
+          <a href="https://github.com/mkorje/class-group-tabulation">Code</a>
+        </div>
+        <details>
+          <summary>Summary</summary>
+          <p>Which volcano-shaped graphs can occur as components of isogeny graphs of elliptic curves? This paper studies the question over finite fields of non-prime order.</p>
+        </details>
+      </article>
+    </section>
+    <section aria-labelledby="talks">
+      <h2 id="talks">Talks</h2>
+      <article>
+        <div class="entry-heading">
+          <h3>Volcanoes that never erupt: a two-torsion obstruction</h3>
+          <time class="date" datetime="2026-12-01">1 Dec 2026</time>
+        </div>
+        <p class="venue">70th AustMS Annual Meeting, University of Western Australia</p>
+        <div class="resources">
+          <a href="slides/austms-2026.pdf">Slides (PDF, 17.4 MB)</a>
+          <a href="https://austms2026.org.au/wp-content/uploads/2026/12/conference-booklet-021226.pdf#page=154">Conference program</a>
+        </div>
+      </article>
+      <article>
+        <div class="entry-heading">
+          <h3>Isogeny graphs of elliptic curves</h3>
+          <time class="date" datetime="2025-03-17">17 Mar 2025</time>
+        </div>
+        <p><a href="https://aghitza.github.io/seminar/nuts2025.html">NUmber Theory Seminar</a>, University of Melbourne</p>
+        <p class="meta">Joint talk with Max Kortge and Alex Ghitza</p>
+      </article>
+      <article>
+        <div class="entry-heading">
+          <h3>Poincar&eacute; duality</h3>
+          <time class="date" datetime="2024-10-16">16 Oct 2024</time>
+        </div>
+        <p class="venue">Undergraduate Learning Seminar on de Rham Cohomology, University of Melbourne</p>
+      </article>
+      <article>
+        <div class="entry-heading">
+          <h3>The Poincar&eacute;&ndash;Hopf theorem</h3>
+          <time class="date" datetime="2024-10-09">9 Oct 2024</time>
+        </div>
+        <p class="venue">Undergraduate Learning Seminar on de Rham Cohomology, University of Melbourne</p>
+        <p class="meta">Joint talk with Kanta</p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
