@@ -295,7 +295,8 @@
       const url = new URL(window.location.href);
       url.searchParams.set("graph", graph.id);
       url.hash = "graph-heading";
-      window.history.replaceState(window.history.state, "", url);
+      const archiveOverview = document.querySelector('.index a[aria-current="true"]')?.hash === "#archive";
+      window.history.replaceState({ ...window.history.state, archiveOverview }, "", url);
     }
     const [vx, vy, vw, vh] = graph.viewBox;
     art.style.width = `${vw}px`;
@@ -396,10 +397,16 @@
     schedule();
   }
   resize();
-  const requestedId = new URLSearchParams(window.location.search).get("graph");
-  const initial = families.find(f => f.graphs.some(g => g.id === requestedId)) ?? families[0];
-  initial.index = Math.max(0, initial.graphs.findIndex(g => g.id === requestedId));
-  chooseFamily(initial, false);
+  function restoreGraph() {
+    const id = new URLSearchParams(window.location.search).get("graph");
+    const chosen = families.find(f => f.graphs.some(g => g.id === id)) ?? families[0];
+    const index = Math.max(0, chosen.graphs.findIndex(g => g.id === id));
+    if (graph === chosen.graphs[index]) return;
+    chosen.index = index;
+    chooseFamily(chosen, false);
+  }
+  restoreGraph();
+  window.addEventListener("popstate", restoreGraph);
   if (window.ResizeObserver) new ResizeObserver(resize).observe(stage);
   else window.addEventListener("resize", resize);
   art.addEventListener("load", schedule);
