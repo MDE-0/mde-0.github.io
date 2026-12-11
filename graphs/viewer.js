@@ -17,7 +17,7 @@
 
   const colours = ["#086677", "#b46a0d", "#b04b72", "#6952a5", "#3681ba"];
   const factorNames = ["First factor", "Second factor"];
-  const factorColours = ["#087083", "#93456b"];
+  const defaultFactorColours = ["#087083", "#93456b"];
   const number = new Intl.NumberFormat("en-AU");
   const limit = (value, low, high) => Math.min(high, Math.max(low, value));
   const familyButtons = [];
@@ -45,6 +45,13 @@
         <div class="ig-product" hidden>
           <div class="ig-factors"></div>
           <p class="ig-product-guide"><strong>Product graph</strong> Select a vertex to see its two coordinates above.</p>
+        </div>
+        <div class="ig-drawings" hidden>
+          <div class="ig-drawing-row">
+            <div class="ig-drawing-options" role="group" aria-label="Product drawing"></div>
+            <label class="ig-copy-label">Highlight a copy <select class="ig-copy"></select></label>
+          </div>
+          <p class="ig-drawing-description"></p>
         </div>
         <div class="ig-stage-wrap">
           <div class="ig-stage" tabindex="0" role="group" aria-label="Explore the isogeny graph" aria-describedby="ig-help">
@@ -100,14 +107,16 @@
   const inspector = get("inspect");
   const minus = get("minus");
   const plus = get("plus");
-  let family, graph, frame, outgoing;
+  let family, graph, drawing, frame, outgoing;
+  let factorColours = defaultFactorColours;
+  const copySelect = get("copy");
   let factorViews = [];
   let width = 1, height = 1, scale = 1;
   let cx = 0, cy = 0, zoom = 1, selected = null, hover = null, pointer = null;
   let queued = false;
 
   function screenPoint(index) {
-    const [x, y] = graph.nodes[index];
+    const [x, y] = drawing.nodes[index];
     return [(x - cx) * scale + width / 2, (y - cy) * scale + height / 2];
   }
 
@@ -116,7 +125,7 @@
     let found = null;
     const worldX = cx + (x - width / 2) / scale;
     const worldY = cy + (y - height / 2) / scale;
-    graph.nodes.forEach(([nx, ny], index) => {
+    drawing.nodes.forEach(([nx, ny], index) => {
       const squared = ((nx - worldX) ** 2 + (ny - worldY) ** 2) * scale * scale;
       if (squared < minSquared) {
         minSquared = squared;
@@ -138,7 +147,7 @@
 
   function drawEdge(x, y, tx, ty, loop, axis, style) {
     const incidence = graph.edgeMode === "incidence";
-    const dashed = style === "dashed" || axis === 1;
+    const dashed = style === "dashed" || factorDashed(axis);
     pen.strokeStyle = factorColours[axis] ?? (family.kind === "product" || incidence ? "#474a44" : "#086677");
     pen.fillStyle = pen.strokeStyle;
     pen.lineWidth = 1.7;
@@ -168,10 +177,39 @@
     pen.fill();
   }
 
+  function drawCopy() {
+    const axis = drawing.fixedFactor;
+    const fixed = Number(copySelect.value);
+    const colour = factorColours[1 - axis];
+    const inCopy = index => graph.productCoordinates[index][axis] === fixed;
+    pen.strokeStyle = colour;
+    pen.lineWidth = 2.5;
+    if (factorDashed(1 - axis)) pen.setLineDash([5, 3]);
+    pen.beginPath();
+    for (const [source, target] of graph.edges) {
+      if (source > target || !inCopy(source) || !inCopy(target)) continue;
+      const [x, y] = screenPoint(source);
+      if (source === target) {
+        if (!graph.factors[1-axis].edges.some(([a, b]) => a === b && a === graph.productCoordinates[source][1-axis])) continue;
+        pen.moveTo(x + 7, y - 8);
+        pen.arc(x, y - 8, 7, 0, 2 * Math.PI);
+      } else {
+        const [tx, ty] = screenPoint(target);
+        pen.moveTo(x, y);
+        pen.lineTo(tx, ty);
+      }
+    }
+    pen.stroke();
+    pen.setLineDash([]);
+    graph.productCoordinates.forEach((_, index) => {
+      if (inCopy(index)) mark(...screenPoint(index), 4.4, colour);
+    });
+  }
+
   function draw() {
     queued = false;
     if (!graph) return;
-    const [vx, vy] = graph.viewBox;
+    const [vx, vy] = drawing.viewBox;
     const ratio = Math.min((width - 18) / frame.width, (height - 18) / frame.height);
     scale = Math.max(.01, ratio * zoom);
     const offsetX = (vx - cx) * scale + width / 2;
@@ -179,6 +217,7 @@
     art.style.transform = `translate(${offsetX}px, ${offsetY}px) scale(${scale})`;
     stage.dataset.zoomed = String(zoom > 1);
     stage.dataset.selected = String(selected !== null);
+    stage.dataset.copy = String(Boolean(graph.drawings && copySelect.value !== ""));
     minus.disabled = zoom <= 1;
     plus.disabled = zoom >= 12;
     const dpr = window.devicePixelRatio || 1;
@@ -189,6 +228,7 @@
     if (!pen) return;
     pen.setTransform(dpr, 0, 0, dpr, 0, 0);
     pen.clearRect(0, 0, width, height);
+    if (graph.drawings && copySelect.value !== "") drawCopy();
     if (selected !== null) {
       const [x, y] = screenPoint(selected);
       for (const [target, , style] of outgoing[selected]) {
@@ -199,7 +239,7 @@
         const [tx, ty] = screenPoint(target);
         mark(tx, ty, 4, layerColour(graph.nodes[target][2]));
       }
-      mark(x, y, 6, "#163b42");
+      mark(x, y, 6, graph.drawings ? "#98590a" : "#163b42");
     }
     if (hover !== null && hover !== selected) {
       const [x, y] = screenPoint(hover);
@@ -262,6 +302,10 @@
     return start[0] !== end[0] ? 0 : 1;
   }
 
+  function factorDashed(axis) {
+    return graph.factorDashes?.[axis] ?? (axis === 1);
+  }
+
   function makeSvg(name, attributes) {
     const element = document.createElementNS("http://www.w3.org/2000/svg", name);
     for (const [key, value] of Object.entries(attributes)) element.setAttribute(key, value);
@@ -278,6 +322,7 @@
       const figure = document.createElement("figure");
       figure.className = "ig-factor";
       figure.style.setProperty("--factor-colour", factorColours[axis]);
+      figure.style.setProperty("--factor-line", factorDashed(axis) ? "dashed" : "solid");
       const caption = document.createElement("figcaption");
       const name = document.createElement("span"), title = document.createElement("span");
       name.className = "ig-factor-name";
@@ -319,6 +364,7 @@
 
   function clearSelection() {
     selected = null;
+    copySelect.value = "";
     hover = null;
     panel.hidden = true;
     inspector.setAttribute("aria-expanded", "false");
@@ -326,14 +372,15 @@
     schedule();
   }
 
-  function inspect(index, focusInput = false) {
+  function inspect(index, focusInput = false, keepView = false) {
     if (index === null || !graph.nodes[index]) return;
     selected = index;
     hover = null;
     projectSelection(index);
-    const [x, y, depth] = graph.nodes[index];
+    if (graph.drawings && copySelect.value !== "") copySelect.value = String(graph.productCoordinates[index][drawing.fixedFactor]);
+    const [x, y] = drawing.nodes[index], depth = graph.nodes[index][2];
     const [sx, sy] = screenPoint(index);
-    if (sx < 16 || sx > width - 16 || sy < 16 || sy > height - 16) {
+    if (!keepView && (sx < 16 || sx > width - 16 || sy < 16 || sy > height - 16)) {
       cx = x;
       cy = y;
     }
@@ -365,6 +412,7 @@
       if (axis !== undefined) {
         chip.dataset.axis = axis;
         chip.style.setProperty("--factor-colour", factorColours[axis]);
+        chip.style.setProperty("--factor-line", factorDashed(axis) ? "dashed" : "solid");
       }
       chip.textContent = self ? `${label(target)} (loop)` : label(target);
       const multiplicity = document.createElement("small");
@@ -392,36 +440,87 @@
     schedule();
   }
 
-  function loadGraph(index, userSelected) {
+  function updateGraphUrl() {
+    if (!["https:", "http:"].includes(window.location.protocol)) return;
+    const url = new URL(window.location.href);
+    url.searchParams.set("graph", graph.id);
+    if (graph.drawings && drawing !== graph.drawings[0]) url.searchParams.set("drawing", drawing.id);
+    else url.searchParams.delete("drawing");
+    url.hash = "graph-heading";
+    const archiveOverview = document.querySelector('.index a[aria-current="true"]')?.hash === "#archive";
+    window.history.replaceState({ ...window.history.state, archiveOverview }, "", url);
+  }
+
+  function showDrawing(chosen, keepView = false) {
+    const previousZoom = zoom;
+    const highlightCopy = keepView && selected !== null && copySelect.value !== "";
+    drawing = chosen;
+    const [vx, vy, vw, vh] = drawing.viewBox;
+    art.style.width = `${vw}px`;
+    art.style.height = `${vh}px`;
+    art.alt = drawing.imageAlt ?? graph.imageAlt ?? `${graph.title}. Degree-${graph.ell} isogenies over the field with ${graph.field} elements.`;
+    art.src = drawing.image;
+    get("original").href = drawing.image;
+    frame = { x: vx, y: vy, width: vw, height: vh };
+    if (graph.fitToNodes ?? (originals.includes(graph) && graph.nodes.length > 10)) {
+      const xs = drawing.nodes.map(node => node[0]), ys = drawing.nodes.map(node => node[1]);
+      const x = Math.min(...xs) - 10, y = Math.min(...ys) - 10;
+      frame = { x, y, width: Math.max(...xs) - x + 10, height: Math.max(...ys) - y + 10 };
+    }
+    hover = null;
+    fit();
+    if (keepView && previousZoom > 1) {
+      zoom = previousZoom;
+      if (selected !== null) [cx, cy] = drawing.nodes[selected];
+    }
+    if (!graph.drawings) return;
+    const buttons = get("drawing-options").children;
+    graph.drawings.forEach((entry, i) => buttons[i].setAttribute("aria-pressed", String(entry === chosen)));
+    get("drawing-description").textContent = drawing.description;
+    copySelect.replaceChildren(new Option("All copies", ""));
+    const axis = drawing.fixedFactor;
+    graph.factors[axis].nodeLabels.forEach((label, i) => {
+      copySelect.add(new Option(`${axis === 0 ? "j₁" : "j₂"} = ${label.replace(/^j\s*=\s*/i, "")}`, String(i)));
+    });
+    copySelect.value = highlightCopy ? String(graph.productCoordinates[selected][axis]) : "";
+  }
+
+  function mountDrawings(requested) {
+    get("drawings").hidden = !graph.drawings;
+    get("product-guide").hidden = Boolean(graph.drawings);
+    stage.dataset.multiview = String(Boolean(graph.drawings));
+    const options = get("drawing-options");
+    options.replaceChildren();
+    for (const entry of graph.drawings ?? []) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = entry.label;
+      button.addEventListener("click", () => {
+        if (entry === drawing) return;
+        showDrawing(entry, true);
+        updateGraphUrl();
+        get("announcement").textContent = entry.label + (selected === null ? "." : `. Selected surface ${label(selected)}.`);
+      });
+      options.append(button);
+    }
+    showDrawing(graph.drawings?.find(entry => entry.id === requested) ?? graph.drawings?.[0] ?? graph);
+  }
+
+  function loadGraph(index, userSelected, requestedDrawing) {
     graph = family.graphs[index];
     family.index = index;
     exampleSelect.selectedIndex = index;
     previous.disabled = index === 0;
     next.disabled = index === family.graphs.length - 1;
-    if (userSelected && ["https:", "http:"].includes(window.location.protocol)) {
-      const url = new URL(window.location.href);
-      url.searchParams.set("graph", graph.id);
-      url.hash = "graph-heading";
-      const archiveOverview = document.querySelector('.index a[aria-current="true"]')?.hash === "#archive";
-      window.history.replaceState({ ...window.history.state, archiveOverview }, "", url);
-    }
-    const [vx, vy, vw, vh] = graph.viewBox;
-    art.style.width = `${vw}px`;
-    art.style.height = `${vh}px`;
-    art.alt = graph.imageAlt ?? `${graph.title}. Degree-${graph.ell} isogenies over the field with ${graph.field} elements.`;
-    art.src = graph.image;
+    factorColours = graph.factorColours ?? defaultFactorColours;
     mountFactors();
+    clearSelection();
+    mountDrawings(requestedDrawing);
+    if (userSelected) updateGraphUrl();
     const incidence = graph.edgeMode === "incidence";
     get("help-selection").textContent = incidence ? "Select a vertex to inspect the connections drawn on the slide." : "Select a vertex to inspect its outgoing kernels.";
     get("neighbours").setAttribute("aria-label", incidence ? "Follow a displayed connection" : "Follow an outgoing isogeny");
-    get("original").href = graph.image;
     get("original").textContent = graph.figureLinkLabel ?? "Original figure";
-    frame = { x: vx, y: vy, width: vw, height: vh };
-    if (graph.fitToNodes ?? (originals.includes(graph) && graph.nodes.length > 10)) {
-      const xs = graph.nodes.map(node => node[0]), ys = graph.nodes.map(node => node[1]);
-      const x = Math.min(...xs) - 10, y = Math.min(...ys) - 10;
-      frame = { x, y, width: Math.max(...xs) - x + 10, height: Math.max(...ys) - y + 10 };
-    }
     outgoing = graph.nodes.map(() => []);
     let kernels = 0;
     for (const [source, target, weight, style] of graph.edges) {
@@ -491,11 +590,10 @@
       credit.append(link);
     });
     if (userSelected) get("announcement").textContent = `${graph.title}. Example ${index + 1} of ${family.graphs.length} in ${family.name}.`;
-    clearSelection();
-    fit();
+    if (graph.initialVertex !== undefined) inspect(graph.initialVertex, false, true);
   }
 
-  function chooseFamily(chosen, userSelected) {
+  function chooseFamily(chosen, userSelected, requestedDrawing) {
     family = chosen;
     get("power-note").hidden = family.kind !== "power";
     get("power-pair").hidden = family.kind !== "power" ||
@@ -503,7 +601,7 @@
     exampleSelect.replaceChildren();
     family.graphs.forEach(g => exampleSelect.add(new Option(g.title, g.id)));
     familyButtons.forEach((button, i) => button.setAttribute("aria-pressed", String(families[i] === family)));
-    loadGraph(family.index, userSelected);
+    loadGraph(family.index, userSelected, requestedDrawing);
   }
 
   for (const entry of families) {
@@ -522,6 +620,13 @@
     familyButtons.push(button);
   }
   exampleSelect.addEventListener("change", () => loadGraph(exampleSelect.selectedIndex, true));
+  copySelect.addEventListener("change", () => {
+    if (copySelect.value === "") return schedule();
+    const axis = drawing.fixedFactor;
+    const other = graph.productCoordinates[selected ?? graph.initialVertex ?? 0][1 - axis];
+    const index = graph.productCoordinates.findIndex(pair => pair[axis] === Number(copySelect.value) && pair[1 - axis] === other);
+    inspect(index);
+  });
   previous.addEventListener("click", () => loadGraph(family.index - 1, true));
   next.addEventListener("click", () => loadGraph(family.index + 1, true));
   namedVertex.addEventListener("change", () => inspect(namedVertex.selectedIndex));
@@ -533,12 +638,18 @@
   }
   resize();
   function restoreGraph() {
-    const id = new URLSearchParams(window.location.search).get("graph");
+    const search = new URLSearchParams(window.location.search);
+    const id = search.get("graph") ?? "prod-f463-star-volcano";
     const chosen = families.find(f => f.graphs.some(g => g.id === id)) ?? families[0];
     const index = Math.max(0, chosen.graphs.findIndex(g => g.id === id));
-    if (graph === chosen.graphs[index]) return;
+    const requested = search.get("drawing");
+    if (graph === chosen.graphs[index]) {
+      const target = graph.drawings?.find(entry => entry.id === requested) ?? graph.drawings?.[0];
+      if (target && drawing !== target) showDrawing(target, true);
+      return;
+    }
     chosen.index = index;
-    chooseFamily(chosen, false);
+    chooseFamily(chosen, false, requested);
   }
   restoreGraph();
   window.addEventListener("popstate", restoreGraph);

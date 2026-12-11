@@ -6,15 +6,17 @@
   <title>Dhruv Gupta</title>
   <meta name="description" content="Dhruv Gupta’s research in algebraic number theory, with isogeny graphs, papers and talks.">
   <link rel="stylesheet" href="archive.css">
-  <link rel="stylesheet" href="graphs/viewer.css?v=4">
+  <link rel="stylesheet" href="graphs/viewer.css?v=5">
   <link rel="stylesheet" href="graphs/atlas/atlas.css?v=3">
   <script defer src="graphs/graph-data.js"></script>
   <script defer src="graphs/glued-examples.js"></script>
   <script defer src="graphs/factors.js"></script>
   <script defer src="graphs/products.js"></script>
+  <script defer src="graphs/example33.js"></script>
+  <script defer src="graphs/product-layouts.js"></script>
   <script defer src="graphs/powers.js?v=2"></script>
   <script defer src="graphs/slide-examples.js"></script>
-  <script defer src="graphs/viewer.js?v=4"></script>
+  <script defer src="graphs/viewer.js?v=5"></script>
   <script defer src="graphs/atlas/atlas.js"></script>
   <script defer src="archive.js"></script>
 </head>
@@ -48,7 +50,7 @@
         <a href="#archive" aria-current="true">Everything</a>
         <a href="#papers">Papers <small>1</small></a>
         <a href="#talks">Talks <small>4</small></a>
-        <a href="#graph-heading">Graphs <small>36</small></a>
+        <a href="#graph-heading">Graphs <small>37</small></a>
       </nav>
       <section class="shelf" data-shelf="papers" aria-labelledby="papers">
         <h2 id="papers">Papers</h2>
@@ -108,14 +110,15 @@
       </section>
       <section class="shelf gallery" data-shelf="graph-heading" aria-labelledby="graph-heading">
         <h2 id="graph-heading">Isogeny graphs</h2>
-        <p class="gallery-intro">Start with <a href="?graph=prod-square#graph-heading">a square made from two elliptic volcanoes</a>. Each corner is a pair of curves. Follow an edge to change one curve and keep the other fixed. For a different picture, explore <a href="?graph=kortge-f41-slide14#graph-heading">Max Kortge&rsquo;s elliptic-square example</a> from his AustMS talk.</p>
+        <p class="gallery-intro">The <a href="?graph=prod-f463-star-volcano#graph-heading">45-vertex product over &#x1D53D;<sub>463</sub></a> can be drawn as nine stars or five volcanoes. Pick a surface and switch drawings to see where it lands. You can also explore <a href="?graph=prod-square#graph-heading">a four-vertex product</a> or <a href="?graph=kortge-f41-slide14#graph-heading">Max Kortge&rsquo;s elliptic-square example</a>.</p>
         <div id="graph-explorer"></div>
         <noscript>
           <figure class="graph-fallback">
-            <img src="graphs/glued-f67-615.svg" alt="A four-armed component of the degree-three isogeny graph over the field of 67 elements.">
-            <figcaption>615 abelian surfaces over the field of 67 elements.</figcaption>
+            <img src="graphs/products/example33-nine-stars.svg" alt="Nine blue four-spoke stars connected by red edges. The gold ring marks the surface with coordinates (329, 286).">
+            <figcaption>Example 3.3 has 45 product surfaces and 81 edges. <a href="graphs/products/example33-five-volcanoes.svg">See the same surfaces arranged in five volcanoes.</a></figcaption>
           </figure>
           <p class="resources">
+            <a href="graphs/glued-f67-615.svg">615-vertex surface graph</a>
             <a href="graphs/products/square.svg">Two elliptic volcanoes forming a square</a>
             <a href="graphs/factors/star.svg">Four-spoke elliptic volcano</a>
             <a href="graphs/powers/power-f47-n3-branch.svg">Branches through E&sup3;</a>

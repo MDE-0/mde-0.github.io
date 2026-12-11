@@ -80,7 +80,7 @@
   font: .875rem/1.45 var(--ig-mono);
   color: var(--ig-muted);
 }
-#graph-explorer :is(.ig-example, .ig-named-vertex, .ig-id) {
+#graph-explorer :is(.ig-example, .ig-named-vertex, .ig-id, .ig-copy) {
   background-color: var(--ig-plate);
   border: 1px solid var(--ig-stroke);
   max-width: 100%;
@@ -116,15 +116,26 @@
   display: inline-block;
   width: 1.2em;
   flex: none;
-  border-top: 2px solid var(--factor-colour);
+  border-top: 2px var(--factor-line, solid) var(--factor-colour);
 }
-.ig-factor + .ig-factor .ig-factor-name::before, #graph-explorer .ig-target[data-axis="1"]::before { border-top-style: dashed; }
 .ig-factor-title { display: block; margin-top: .15rem; font: 1.05rem/1.3 var(--ig-serif); }
 .ig-factor svg { width: 100%; height: clamp(5.8rem, 20vw, 8.2rem); display: block; }
 .ig-coordinate { margin: 0; text-align: center; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
 .ig-coordinate:empty { min-height: 1.4em; }
 .ig-product-guide { margin: .55rem 0; font: .94rem/1.4 var(--ig-serif); color: var(--ig-muted); }
 .ig-product-guide strong { margin-right: .5em; color: var(--ig-ink); font: .86rem/1.4 var(--ig-mono); }
+.ig-drawings { padding-block: .8rem; }
+.ig-drawing-row, .ig-drawing-options, .ig-copy-label { display: flex; align-items: center; flex-wrap: wrap; }
+.ig-drawing-row { justify-content: space-between; gap: .6rem 1rem; }
+.ig-drawing-options { gap: .18rem; }
+#graph-explorer .ig-drawing-options button { border: 1px solid var(--ig-rule); }
+#graph-explorer .ig-drawing-options button[aria-pressed="true"] {
+  color: var(--ig-plate);
+  background: var(--ig-petrol);
+  border-color: var(--ig-petrol);
+}
+.ig-copy-label { gap: .5rem; color: var(--ig-muted); font: .82rem/1.4 var(--ig-mono); }
+.ig-drawing-description { margin: .55rem 0 0; color: var(--ig-muted); font: 1rem/1.45 var(--ig-serif); }
 .ig-stage-wrap { position: relative; isolation: isolate; border-block: 1px solid var(--ig-rule); }
 .ig-stage {
   position: relative;
@@ -150,6 +161,8 @@
 .ig-art { transform-origin: top left; mix-blend-mode: multiply; }
 .ig-overlay { width: 100%; height: 100%; }
 .ig-stage[data-selected="true"] .ig-art { opacity: .28; }
+.ig-stage[data-multiview="true"][data-selected="true"] .ig-art { opacity: .88; }
+.ig-stage[data-multiview="true"][data-copy="true"] .ig-art { opacity: .24; }
 .ig-controls {
   position: absolute;
   right: .6rem;

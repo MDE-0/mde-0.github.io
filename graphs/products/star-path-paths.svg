@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 365" width="740" height="365" role="img" aria-labelledby="t d">
+<title id="t">Five looped paths</title>
+<desc id="d">Fix the first curve to see a three-vertex path. Each path has two self-kernels at its middle vertex, where the second curve has j = 62. Solid teal edges change the first curve and dashed plum edges change the second.</desc>
+<line x1="370" y1="175" x2="113" y2="85" stroke="#087083" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round"/>
+<line x1="370" y1="175" x2="627" y2="85" stroke="#087083" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round"/>
+<line x1="370" y1="175" x2="627" y2="265" stroke="#087083" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round"/>
+<line x1="370" y1="175" x2="113" y2="265" stroke="#087083" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round"/>
+<line x1="370.3" y1="138.5" x2="113.3" y2="48.5" stroke="#087083" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round"/>
+<line x1="370.3" y1="138.5" x2="627.3" y2="48.5" stroke="#087083" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round"/>
+<line x1="370.3" y1="138.5" x2="627.3" y2="228.5" stroke="#087083" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round"/>
+<line x1="370.3" y1="138.5" x2="113.3" y2="228.5" stroke="#087083" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round"/>
+<line x1="369.7" y1="211.5" x2="112.7" y2="121.5" stroke="#087083" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round"/>
+<line x1="369.7" y1="211.5" x2="626.7" y2="121.5" stroke="#087083" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round"/>
+<line x1="369.7" y1="211.5" x2="626.7" y2="301.5" stroke="#087083" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round"/>
+<line x1="369.7" y1="211.5" x2="112.7" y2="301.5" stroke="#087083" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round"/>
+<path d="M 373 173 C 386 149, 403 171, 374 176" fill="none" stroke="#93456b" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="388" y="158" text-anchor="middle" font-family="Georgia,serif" font-size="10.5" fill="#93456b" stroke="#fffdf8" stroke-width="2.5" paint-order="stroke">×2</text>
+<line x1="370" y1="175" x2="370.3" y2="138.5" stroke="#93456b" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="370" y1="175" x2="369.7" y2="211.5" stroke="#93456b" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M 116 83 C 129 59, 146 81, 117 86" fill="none" stroke="#93456b" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="131" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="10.5" fill="#93456b" stroke="#fffdf8" stroke-width="2.5" paint-order="stroke">×2</text>
+<line x1="113" y1="85" x2="113.3" y2="48.5" stroke="#93456b" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="113" y1="85" x2="112.7" y2="121.5" stroke="#93456b" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M 630 83 C 643 59, 660 81, 631 86" fill="none" stroke="#93456b" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="645" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="10.5" fill="#93456b" stroke="#fffdf8" stroke-width="2.5" paint-order="stroke">×2</text>
+<line x1="627" y1="85" x2="627.3" y2="48.5" stroke="#93456b" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="627" y1="85" x2="626.7" y2="121.5" stroke="#93456b" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M 630 263 C 643 239, 660 261, 631 266" fill="none" stroke="#93456b" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="645" y="248" text-anchor="middle" font-family="Georgia,serif" font-size="10.5" fill="#93456b" stroke="#fffdf8" stroke-width="2.5" paint-order="stroke">×2</text>
+<line x1="627" y1="265" x2="627.3" y2="228.5" stroke="#93456b" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="627" y1="265" x2="626.7" y2="301.5" stroke="#93456b" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M 116 263 C 129 239, 146 261, 117 266" fill="none" stroke="#93456b" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="131" y="248" text-anchor="middle" font-family="Georgia,serif" font-size="10.5" fill="#93456b" stroke="#fffdf8" stroke-width="2.5" paint-order="stroke">×2</text>
+<line x1="113" y1="265" x2="113.3" y2="228.5" stroke="#93456b" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="113" y1="265" x2="112.7" y2="301.5" stroke="#93456b" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="370" cy="175" r="4.6" stroke="#93456b" stroke-width="1.6" fill="#93456b"/>
+<circle cx="370.3" cy="138.5" r="4.1" stroke="#93456b" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="369.7" cy="211.5" r="4.1" stroke="#93456b" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="113" cy="85" r="4.6" stroke="#93456b" stroke-width="1.6" fill="#93456b"/>
+<circle cx="113.3" cy="48.5" r="4.1" stroke="#93456b" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="112.7" cy="121.5" r="4.1" stroke="#93456b" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="627" cy="85" r="4.6" stroke="#93456b" stroke-width="1.6" fill="#93456b"/>
+<circle cx="627.3" cy="48.5" r="4.1" stroke="#93456b" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="626.7" cy="121.5" r="4.1" stroke="#93456b" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="627" cy="265" r="4.6" stroke="#93456b" stroke-width="1.6" fill="#93456b"/>
+<circle cx="627.3" cy="228.5" r="4.1" stroke="#93456b" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="626.7" cy="301.5" r="4.1" stroke="#93456b" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="113" cy="265" r="4.6" stroke="#93456b" stroke-width="1.6" fill="#93456b"/>
+<circle cx="113.3" cy="228.5" r="4.1" stroke="#93456b" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="112.7" cy="301.5" r="4.1" stroke="#93456b" stroke-width="1.6" fill="#fffdf8"/>
+<text x="370" y="244" fill="#087083" stroke="#fffdf8" stroke-width="4" stroke-linejoin="round" paint-order="stroke" text-anchor="middle" font-family="Georgia,serif" font-size="17">j₁ = 42</text>
+<text x="113" y="29" fill="#087083" stroke="#fffdf8" stroke-width="4" stroke-linejoin="round" paint-order="stroke" text-anchor="middle" font-family="Georgia,serif" font-size="17">j₁ = 33</text>
+<text x="627" y="29" fill="#087083" stroke="#fffdf8" stroke-width="4" stroke-linejoin="round" paint-order="stroke" text-anchor="middle" font-family="Georgia,serif" font-size="17">j₁ = 35</text>
+<text x="627" y="330" fill="#087083" stroke="#fffdf8" stroke-width="4" stroke-linejoin="round" paint-order="stroke" text-anchor="middle" font-family="Georgia,serif" font-size="17">j₁ = 51</text>
+<text x="113" y="330" fill="#087083" stroke="#fffdf8" stroke-width="4" stroke-linejoin="round" paint-order="stroke" text-anchor="middle" font-family="Georgia,serif" font-size="17">j₁ = 57</text>
+</svg>
