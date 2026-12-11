@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 390" width="600" height="390" role="img" aria-labelledby="title desc">
+<title id="title">A ramified crater</title>
+<desc id="desc">Rational 3-isogenies over the field with 271 elements. Vertex labels are j-invariants. Each line joins dual isogenies. A single horizontal isogeny joins the two crater curves in each direction. Each also has three descending isogenies.</desc>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M220.00 195.00L380.00 195.00" stroke="#498d97" stroke-width="2.8"/>
+<path d="M220.00 195.00L85.00 89.00" stroke="#ada998" stroke-width="1.9"/>
+<path d="M220.00 195.00L85.00 195.00" stroke="#ada998" stroke-width="1.9"/>
+<path d="M220.00 195.00L85.00 301.00" stroke="#ada998" stroke-width="1.9"/>
+<path d="M380.00 195.00L515.00 89.00" stroke="#ada998" stroke-width="1.9"/>
+<path d="M380.00 195.00L515.00 195.00" stroke="#ada998" stroke-width="1.9"/>
+<path d="M380.00 195.00L515.00 301.00" stroke="#ada998" stroke-width="1.9"/>
+</g><g font-family="Georgia,serif" font-size="16" text-anchor="middle" fill="#20393e">
+<g><circle cx="220.00" cy="195.00" r="17" fill="#e3f3f2" stroke="#086677" stroke-width="1.8"/><text x="220.00" y="200.00">93</text></g>
+<g><circle cx="380.00" cy="195.00" r="17" fill="#e3f3f2" stroke="#086677" stroke-width="1.8"/><text x="380.00" y="200.00">178</text></g>
+<g><circle cx="85.00" cy="89.00" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="85.00" y="94.00">52</text></g>
+<g><circle cx="85.00" cy="195.00" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="85.00" y="200.00">53</text></g>
+<g><circle cx="85.00" cy="301.00" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="85.00" y="306.00">121</text></g>
+<g><circle cx="515.00" cy="89.00" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="515.00" y="94.00">156</text></g>
+<g><circle cx="515.00" cy="195.00" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="515.00" y="200.00">188</text></g>
+<g><circle cx="515.00" cy="301.00" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="515.00" y="306.00">195</text></g>
+</g></svg>

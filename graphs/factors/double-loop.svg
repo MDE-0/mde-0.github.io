@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 390" width="600" height="390" role="img" aria-labelledby="title desc">
+<title id="title">Two loops and two levels</title>
+<desc id="desc">Rational 3-isogenies over the field with 463 elements. Vertex labels are j-invariants. Each line joins dual isogenies. At j = 105, two different kernels give a quotient isomorphic to the original curve. The other two kernels start branches, each ending in three floor curves.</desc>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 288.00 78.00 C 246.00 23.00, 354.00 23.00, 312.00 78.00" stroke="#398591" stroke-width="2.6"/>
+<text x="334.00" y="51.00" fill="#295057" font-size="15" font-family="Georgia,serif">&#215;2</text>
+<path d="M300.00 89.00L164.00 201.00" stroke="#ada998" stroke-width="1.9"/>
+<path d="M300.00 89.00L436.00 201.00" stroke="#ada998" stroke-width="1.9"/>
+<path d="M164.00 201.00L83.00 299.00" stroke="#b49ba7" stroke-width="1.9"/>
+<path d="M164.00 201.00L164.00 329.00" stroke="#b49ba7" stroke-width="1.9"/>
+<path d="M164.00 201.00L245.00 299.00" stroke="#b49ba7" stroke-width="1.9"/>
+<path d="M436.00 201.00L355.00 299.00" stroke="#b49ba7" stroke-width="1.9"/>
+<path d="M436.00 201.00L436.00 329.00" stroke="#b49ba7" stroke-width="1.9"/>
+<path d="M436.00 201.00L517.00 299.00" stroke="#b49ba7" stroke-width="1.9"/>
+</g><g font-family="Georgia,serif" font-size="16" text-anchor="middle" fill="#20393e">
+<g><circle cx="300.00" cy="89.00" r="17" fill="#e3f3f2" stroke="#086677" stroke-width="1.8"/><text x="300.00" y="94.00">105</text></g>
+<g><circle cx="164.00" cy="201.00" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="164.00" y="206.00">101</text></g>
+<g><circle cx="436.00" cy="201.00" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="436.00" y="206.00">343</text></g>
+<g><circle cx="83.00" cy="299.00" r="17" fill="#f6e6ed" stroke="#b04b72" stroke-width="1.8"/><text x="83.00" y="304.00">37</text></g>
+<g><circle cx="355.00" cy="299.00" r="17" fill="#f6e6ed" stroke="#b04b72" stroke-width="1.8"/><text x="355.00" y="304.00">156</text></g>
+<g><circle cx="436.00" cy="329.00" r="17" fill="#f6e6ed" stroke="#b04b72" stroke-width="1.8"/><text x="436.00" y="334.00">288</text></g>
+<g><circle cx="517.00" cy="299.00" r="17" fill="#f6e6ed" stroke="#b04b72" stroke-width="1.8"/><text x="517.00" y="304.00">360</text></g>
+<g><circle cx="164.00" cy="329.00" r="17" fill="#f6e6ed" stroke="#b04b72" stroke-width="1.8"/><text x="164.00" y="334.00">373</text></g>
+<g><circle cx="245.00" cy="299.00" r="17" fill="#f6e6ed" stroke="#b04b72" stroke-width="1.8"/><text x="245.00" y="304.00">420</text></g>
+</g></svg>
