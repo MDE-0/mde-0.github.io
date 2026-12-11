@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="296" height="296" viewBox="0 0 296 296" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">A seven-vertex cycle</title>
+<desc id="desc">Starting at E⁵, the two prime ideals above 3 move one step in opposite directions around the cycle. Each step has weight 121.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M148 42 L230.87 81.91" fill="none" stroke="#146976" stroke-width="2.3"/>
+<polygon points="206.84 70.34 202.09 64.06 198.97 70.54" fill="#146976"/>
+<polygon points="172.03 53.57 176.78 59.85 179.9 53.37" fill="#146976"/>
+<text x="195.94" y="48.44" fill="#146976" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×121</text>
+<path d="M65.13 81.91 L148 42" fill="none" stroke="#146976" stroke-width="2.3"/>
+<polygon points="123.97 53.57 116.1 53.37 119.22 59.85" fill="#146976"/>
+<polygon points="89.16 70.34 97.03 70.54 93.91 64.06" fill="#146976"/>
+<text x="100.06" y="48.44" fill="#146976" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×121</text>
+<path d="M230.87 81.91 L251.34 171.59" fill="none" stroke="#146976" stroke-width="2.3"/>
+<polygon points="245.4 145.58 247.36 137.96 240.34 139.56" fill="#146976"/>
+<polygon points="236.81 107.92 234.85 115.54 241.87 113.94" fill="#146976"/>
+<text x="263.53" y="121.63" fill="#146976" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×121</text>
+<path d="M251.34 171.59 L193.99 243.5" fill="none" stroke="#146976" stroke-width="2.3"/>
+<polygon points="210.62 222.65 217.8 219.42 212.17 214.93" fill="#146976"/>
+<polygon points="234.71 192.44 227.53 195.67 233.16 200.16" fill="#146976"/>
+<text x="240.65" y="221.89" fill="#146976" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×121</text>
+<path d="M193.99 243.5 L102.01 243.5" fill="none" stroke="#146976" stroke-width="2.3"/>
+<polygon points="128.68 243.5 135.68 247.1 135.68 239.9" fill="#146976"/>
+<polygon points="167.32 243.5 160.32 239.9 160.32 247.1" fill="#146976"/>
+<text x="148" y="258.5" fill="#146976" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×121</text>
+<path d="M102.01 243.5 L44.66 171.59" fill="none" stroke="#146976" stroke-width="2.3"/>
+<polygon points="61.29 192.44 62.84 200.16 68.47 195.67" fill="#146976"/>
+<polygon points="85.38 222.65 83.83 214.93 78.2 219.42" fill="#146976"/>
+<text x="55.35" y="221.89" fill="#146976" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×121</text>
+<path d="M44.66 171.59 L65.13 81.91" fill="none" stroke="#146976" stroke-width="2.3"/>
+<polygon points="59.19 107.92 54.13 113.94 61.15 115.54" fill="#146976"/>
+<polygon points="50.6 145.58 55.66 139.56 48.64 137.96" fill="#146976"/>
+<text x="32.47" y="121.63" fill="#146976" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×121</text>
+<circle cx="148" cy="42" r="17" fill="white" stroke="#086677" stroke-width="1"/>
+<circle cx="148" cy="42" r="13.4" fill="#086677" stroke="white" stroke-width="1.5"/>
+<text x="148" y="42.25" fill="white" font-size="14" font-weight="600" text-anchor="middle" dy=".33em">E⁵</text>
+<circle cx="230.87" cy="81.91" r="13.4" fill="#086677" stroke="white" stroke-width="1.5"/>
+<text x="230.87" y="82.16" fill="white" font-size="14" font-weight="600" text-anchor="middle" dy=".33em">1</text>
+<circle cx="251.34" cy="171.59" r="13.4" fill="#086677" stroke="white" stroke-width="1.5"/>
+<text x="251.34" y="171.84" fill="white" font-size="14" font-weight="600" text-anchor="middle" dy=".33em">2</text>
+<circle cx="193.99" cy="243.5" r="13.4" fill="#086677" stroke="white" stroke-width="1.5"/>
+<text x="193.99" y="243.75" fill="white" font-size="14" font-weight="600" text-anchor="middle" dy=".33em">3</text>
+<circle cx="102.01" cy="243.5" r="13.4" fill="#086677" stroke="white" stroke-width="1.5"/>
+<text x="102.01" y="243.75" fill="white" font-size="14" font-weight="600" text-anchor="middle" dy=".33em">4</text>
+<circle cx="44.66" cy="171.59" r="13.4" fill="#086677" stroke="white" stroke-width="1.5"/>
+<text x="44.66" y="171.84" fill="white" font-size="14" font-weight="600" text-anchor="middle" dy=".33em">5</text>
+<circle cx="65.13" cy="81.91" r="13.4" fill="#086677" stroke="white" stroke-width="1.5"/>
+<text x="65.13" y="82.16" fill="white" font-size="14" font-weight="600" text-anchor="middle" dy=".33em">6</text>
+</svg>

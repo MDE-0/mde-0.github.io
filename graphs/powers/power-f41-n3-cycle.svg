@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="175" viewBox="0 0 330 175" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">A two-vertex cycle</title>
+<desc id="desc">Both prime directions lead from E³ to vertex 1. Their weights add to 26, and all 26 kernels at vertex 1 lead back.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M72 90 L258 90" fill="none" stroke="#146976" stroke-width="2.3"/>
+<polygon points="204.06 90 197.06 86.4 197.06 93.6" fill="#146976"/>
+<polygon points="125.94 90 132.94 93.6 132.94 86.4" fill="#146976"/>
+<text x="165" y="75" fill="#146976" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×26</text>
+<circle cx="72" cy="90" r="17" fill="white" stroke="#086677" stroke-width="1"/>
+<circle cx="72" cy="90" r="13.4" fill="#086677" stroke="white" stroke-width="1.5"/>
+<text x="72" y="90.25" fill="white" font-size="14" font-weight="600" text-anchor="middle" dy=".33em">E³</text>
+<circle cx="258" cy="90" r="13.4" fill="#086677" stroke="white" stroke-width="1.5"/>
+<text x="258" y="90.25" fill="white" font-size="14" font-weight="600" text-anchor="middle" dy=".33em">1</text>
+</svg>

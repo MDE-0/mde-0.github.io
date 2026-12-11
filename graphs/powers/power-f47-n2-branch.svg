@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="338" height="260" viewBox="0 0 338 260" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">Three branches from E²</title>
+<desc id="desc">For the curve y² = x³ + x − 1, three distinct vertices share the deepest profile (1, 1). Each receives 2 kernels from the junction, and sends 3 back.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M42 130 Q96 107 150 130" fill="none" stroke="#146976" stroke-width="2.15"/>
+<polygon points="96 118.5 89 114.9 89 122.1" fill="#146976"/>
+<text x="96" y="105" fill="#146976" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×15</text>
+<path d="M150 130 Q96 153 42 130" fill="none" stroke="#95512a" stroke-width="2.15"/>
+<polygon points="96 141.5 103 145.1 103 137.9" fill="#95512a"/>
+<text x="96" y="155" fill="#95512a" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×1</text>
+<path d="M150 130 Q210.27 62.34 296 33" fill="none" stroke="#146976" stroke-width="2.15"/>
+<polygon points="216.64 71.92 208.81 72.8 212.8 78.79" fill="#146976"/>
+<text x="238.37" y="41.28" fill="#146976" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×2</text>
+<path d="M296 33 Q235.73 100.66 150 130" fill="none" stroke="#95512a" stroke-width="2.15"/>
+<polygon points="229.36 91.08 237.19 90.2 233.2 84.21" fill="#95512a"/>
+<text x="266.03" y="82.92" fill="#95512a" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×3</text>
+<path d="M150 130 Q223 107 296 130" fill="none" stroke="#146976" stroke-width="2.15"/>
+<polygon points="223 118.5 216 114.9 216 122.1" fill="#146976"/>
+<text x="223" y="105" fill="#146976" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×2</text>
+<path d="M296 130 Q223 153 150 130" fill="none" stroke="#95512a" stroke-width="2.15"/>
+<polygon points="223 141.5 230 145.1 230 137.9" fill="#95512a"/>
+<text x="223" y="155" fill="#95512a" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×3</text>
+<path d="M150 130 Q235.73 159.34 296 227" fill="none" stroke="#146976" stroke-width="2.15"/>
+<polygon points="229.36 168.92 225.53 162.05 221.54 168.05" fill="#146976"/>
+<text x="266.03" y="177.08" fill="#146976" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×2</text>
+<path d="M296 227 Q210.27 197.66 150 130" fill="none" stroke="#95512a" stroke-width="2.15"/>
+<polygon points="216.64 188.08 220.47 194.95 224.46 188.95" fill="#95512a"/>
+<text x="238.37" y="218.72" fill="#95512a" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×3</text>
+<circle cx="42" cy="130" r="17" fill="white" stroke="#086677" stroke-width="1"/>
+<circle cx="42" cy="130" r="13.4" fill="#086677" stroke="white" stroke-width="1.5"/>
+<text x="42" y="130.25" fill="white" font-size="14" font-weight="600" text-anchor="middle" dy=".33em">E²</text>
+<circle cx="150" cy="130" r="13.4" fill="#9a5419" stroke="white" stroke-width="1.5"/>
+<text x="150" y="130.25" fill="white" font-size="14" font-weight="600" text-anchor="middle" dy=".33em">1</text>
+<circle cx="296" cy="33" r="13.4" fill="#a8446a" stroke="white" stroke-width="1.5"/>
+<text x="296" y="33.25" fill="white" font-size="14" font-weight="600" text-anchor="middle" dy=".33em">2</text>
+<circle cx="296" cy="130" r="13.4" fill="#a8446a" stroke="white" stroke-width="1.5"/>
+<text x="296" y="130.25" fill="white" font-size="14" font-weight="600" text-anchor="middle" dy=".33em">3</text>
+<circle cx="296" cy="227" r="13.4" fill="#a8446a" stroke="white" stroke-width="1.5"/>
+<text x="296" y="227.25" fill="white" font-size="14" font-weight="600" text-anchor="middle" dy=".33em">4</text>
+</svg>

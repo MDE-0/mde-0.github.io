@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="556" height="160" viewBox="0 0 556 160" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">A path through E⁴</title>
+<desc id="desc">All 255 nonzero 2-torsion points of E⁴ give the same next vertex. At that vertex, one kernel returns to E⁴ and 126 move one step farther along the path.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M44 80 Q102.5 57 161 80" fill="none" stroke="#146976" stroke-width="2.15"/>
+<polygon points="102.5 68.5 95.5 64.9 95.5 72.1" fill="#146976"/>
+<text x="102.5" y="55" fill="#146976" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×255</text>
+<path d="M161 80 Q102.5 103 44 80" fill="none" stroke="#95512a" stroke-width="2.15"/>
+<polygon points="102.5 91.5 109.5 95.1 109.5 87.9" fill="#95512a"/>
+<text x="102.5" y="105" fill="#95512a" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×1</text>
+<path d="M161 80 Q219.5 57 278 80" fill="none" stroke="#146976" stroke-width="2.15"/>
+<polygon points="219.5 68.5 212.5 64.9 212.5 72.1" fill="#146976"/>
+<text x="219.5" y="55" fill="#146976" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×126</text>
+<path d="M278 80 Q219.5 103 161 80" fill="none" stroke="#95512a" stroke-width="2.15"/>
+<polygon points="219.5 91.5 226.5 95.1 226.5 87.9" fill="#95512a"/>
+<text x="219.5" y="105" fill="#95512a" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×3</text>
+<path d="M278 80 Q336.5 57 395 80" fill="none" stroke="#146976" stroke-width="2.15"/>
+<polygon points="336.5 68.5 329.5 64.9 329.5 72.1" fill="#146976"/>
+<text x="336.5" y="55" fill="#146976" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×60</text>
+<path d="M395 80 Q336.5 103 278 80" fill="none" stroke="#95512a" stroke-width="2.15"/>
+<polygon points="336.5 91.5 343.5 95.1 343.5 87.9" fill="#95512a"/>
+<text x="336.5" y="105" fill="#95512a" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×7</text>
+<path d="M395 80 Q453.5 57 512 80" fill="none" stroke="#146976" stroke-width="2.15"/>
+<polygon points="453.5 68.5 446.5 64.9 446.5 72.1" fill="#146976"/>
+<text x="453.5" y="55" fill="#146976" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×24</text>
+<path d="M512 80 Q453.5 103 395 80" fill="none" stroke="#95512a" stroke-width="2.15"/>
+<polygon points="453.5 91.5 460.5 95.1 460.5 87.9" fill="#95512a"/>
+<text x="453.5" y="105" fill="#95512a" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×15</text>
+<circle cx="44" cy="80" r="17" fill="white" stroke="#086677" stroke-width="1"/>
+<circle cx="44" cy="80" r="13.4" fill="#086677" stroke="white" stroke-width="1.5"/>
+<text x="44" y="80.25" fill="white" font-size="14" font-weight="600" text-anchor="middle" dy=".33em">E⁴</text>
+<circle cx="161" cy="80" r="13.4" fill="#9a5419" stroke="white" stroke-width="1.5"/>
+<text x="161" y="80.25" fill="white" font-size="14" font-weight="600" text-anchor="middle" dy=".33em">1</text>
+<circle cx="278" cy="80" r="13.4" fill="#a8446a" stroke="white" stroke-width="1.5"/>
+<text x="278" y="80.25" fill="white" font-size="14" font-weight="600" text-anchor="middle" dy=".33em">2</text>
+<circle cx="395" cy="80" r="13.4" fill="#69549b" stroke="white" stroke-width="1.5"/>
+<text x="395" y="80.25" fill="white" font-size="14" font-weight="600" text-anchor="middle" dy=".33em">3</text>
+<circle cx="512" cy="80" r="13.4" fill="#326e9d" stroke="white" stroke-width="1.5"/>
+<text x="512" y="80.25" fill="white" font-size="14" font-weight="600" text-anchor="middle" dy=".33em">4</text>
+</svg>
