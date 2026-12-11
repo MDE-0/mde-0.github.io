@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 390" width="600" height="390" role="img" aria-labelledby="title desc">
+<title id="title">A six-vertex crater</title>
+<desc id="desc">Rational 3-isogenies over the field with 463 elements. Vertex labels are j-invariants. Each line joins dual isogenies. Six crater curves form a cycle, with two floor curves hanging from each one. Taking a step from the floor always returns to its parent.</desc>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M300.00 114.00L399.59 154.50" stroke="#498d97" stroke-width="2.8"/>
+<path d="M300.00 114.00L200.41 154.50" stroke="#498d97" stroke-width="2.8"/>
+<path d="M300.00 114.00L253.84 44.37" stroke="#ada998" stroke-width="1.9"/>
+<path d="M300.00 114.00L346.16 44.37" stroke="#ada998" stroke-width="1.9"/>
+<path d="M399.59 154.50L399.59 235.50" stroke="#498d97" stroke-width="2.8"/>
+<path d="M399.59 154.50L464.98 91.95" stroke="#ada998" stroke-width="1.9"/>
+<path d="M399.59 154.50L511.13 147.41" stroke="#ada998" stroke-width="1.9"/>
+<path d="M399.59 235.50L300.00 276.00" stroke="#498d97" stroke-width="2.8"/>
+<path d="M399.59 235.50L511.13 242.59" stroke="#ada998" stroke-width="1.9"/>
+<path d="M399.59 235.50L464.98 298.05" stroke="#ada998" stroke-width="1.9"/>
+<path d="M300.00 276.00L200.41 235.50" stroke="#498d97" stroke-width="2.8"/>
+<path d="M300.00 276.00L346.16 345.63" stroke="#ada998" stroke-width="1.9"/>
+<path d="M300.00 276.00L253.84 345.63" stroke="#ada998" stroke-width="1.9"/>
+<path d="M200.41 235.50L200.41 154.50" stroke="#498d97" stroke-width="2.8"/>
+<path d="M200.41 235.50L135.02 298.05" stroke="#ada998" stroke-width="1.9"/>
+<path d="M200.41 235.50L88.87 242.59" stroke="#ada998" stroke-width="1.9"/>
+<path d="M200.41 154.50L88.87 147.41" stroke="#ada998" stroke-width="1.9"/>
+<path d="M200.41 154.50L135.02 91.95" stroke="#ada998" stroke-width="1.9"/>
+</g><g font-family="Georgia,serif" font-size="16" text-anchor="middle" fill="#20393e">
+<g><circle cx="300.00" cy="114.00" r="17" fill="#e3f3f2" stroke="#086677" stroke-width="1.8"/><text x="300.00" y="119.00">84</text></g>
+<g><circle cx="399.59" cy="154.50" r="17" fill="#e3f3f2" stroke="#086677" stroke-width="1.8"/><text x="399.59" y="159.50">86</text></g>
+<g><circle cx="399.59" cy="235.50" r="17" fill="#e3f3f2" stroke="#086677" stroke-width="1.8"/><text x="399.59" y="240.50">358</text></g>
+<g><circle cx="300.00" cy="276.00" r="17" fill="#e3f3f2" stroke="#086677" stroke-width="1.8"/><text x="300.00" y="281.00">352</text></g>
+<g><circle cx="200.41" cy="235.50" r="17" fill="#e3f3f2" stroke="#086677" stroke-width="1.8"/><text x="200.41" y="240.50">393</text></g>
+<g><circle cx="200.41" cy="154.50" r="17" fill="#e3f3f2" stroke="#086677" stroke-width="1.8"/><text x="200.41" y="159.50">149</text></g>
+<g><circle cx="135.02" cy="298.05" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="135.02" y="303.05">13</text></g>
+<g><circle cx="511.13" cy="242.59" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="511.13" y="247.59">59</text></g>
+<g><circle cx="88.87" cy="147.41" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="88.87" y="152.41">73</text></g>
+<g><circle cx="88.87" cy="242.59" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="88.87" y="247.59">90</text></g>
+<g><circle cx="464.98" cy="91.95" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="464.98" y="96.95">92</text></g>
+<g><circle cx="135.02" cy="91.95" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="135.02" y="96.95">236</text></g>
+<g><circle cx="464.98" cy="298.05" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="464.98" y="303.05">269</text></g>
+<g><circle cx="346.16" cy="345.63" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="346.16" y="350.63">282</text></g>
+<g><circle cx="253.84" cy="345.63" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="253.84" y="350.63">303</text></g>
+<g><circle cx="511.13" cy="147.41" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="511.13" y="152.41">335</text></g>
+<g><circle cx="253.84" cy="44.37" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="253.84" y="49.37">443</text></g>
+<g><circle cx="346.16" cy="44.37" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="346.16" y="49.37">458</text></g>
+</g></svg>

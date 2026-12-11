@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 390" width="600" height="390" role="img" aria-labelledby="title desc">
+<title id="title">The four-spoke star</title>
+<desc id="desc">Rational 3-isogenies over the field with 463 elements. Vertex labels are j-invariants. Each line joins dual isogenies. The curve with j = 329 has four rational kernels of order three. Each quotient lies on the floor and has just one way back up.</desc>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M300.00 195.00L300.00 67.00" stroke="#ada998" stroke-width="1.9"/>
+<path d="M300.00 195.00L476.00 195.00" stroke="#ada998" stroke-width="1.9"/>
+<path d="M300.00 195.00L300.00 323.00" stroke="#ada998" stroke-width="1.9"/>
+<path d="M300.00 195.00L124.00 195.00" stroke="#ada998" stroke-width="1.9"/>
+</g><g font-family="Georgia,serif" font-size="16" text-anchor="middle" fill="#20393e">
+<g><circle cx="300.00" cy="195.00" r="17" fill="#e3f3f2" stroke="#086677" stroke-width="1.8"/><text x="300.00" y="200.00">329</text></g>
+<g><circle cx="300.00" cy="67.00" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="300.00" y="72.00">94</text></g>
+<g><circle cx="476.00" cy="195.00" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="476.00" y="200.00">138</text></g>
+<g><circle cx="300.00" cy="323.00" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="300.00" y="328.00">235</text></g>
+<g><circle cx="124.00" cy="195.00" r="17" fill="#faf0dc" stroke="#b46a0d" stroke-width="1.8"/><text x="124.00" y="200.00">442</text></g>
+</g></svg>
