@@ -16,10 +16,10 @@
 <text x="266.03" y="82.92" fill="#95512a" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×3</text>
 <path d="M150 130 Q223 107 296 130" fill="none" stroke="#146976" stroke-width="2.15"/>
 <polygon points="223 118.5 216 114.9 216 122.1" fill="#146976"/>
-<text x="223" y="105" fill="#146976" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×2</text>
+<text x="252.2" y="105" fill="#146976" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×2</text>
 <path d="M296 130 Q223 153 150 130" fill="none" stroke="#95512a" stroke-width="2.15"/>
 <polygon points="223 141.5 230 145.1 230 137.9" fill="#95512a"/>
-<text x="223" y="155" fill="#95512a" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×3</text>
+<text x="252.2" y="155" fill="#95512a" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×3</text>
 <path d="M150 130 Q235.73 159.34 296 227" fill="none" stroke="#146976" stroke-width="2.15"/>
 <polygon points="229.36 168.92 225.53 162.05 221.54 168.05" fill="#146976"/>
 <text x="266.03" y="177.08" fill="#146976" font-size="15" font-weight="600" text-anchor="middle" dy=".33em" stroke="white" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">×2</text>
