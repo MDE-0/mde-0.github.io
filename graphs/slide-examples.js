@@ -1,0 +1,26 @@
+// Endpoint pairs transcribed from the current published PDF, page 47.
+// In incidence mode the third column is a display placeholder, not a kernel count.
+window.ISOGENY_SLIDE_EXAMPLES = [{
+  id: "kortge-f41-slide14",
+  title: "The 28 vertices on Kortge’s slide",
+  field: 41,
+  dimension: 2,
+  ell: 2,
+  traces: [],
+  edgeMode: "incidence",
+  legendTitle: "",
+  scopeLabel: "Geometric surface classes with models over 𝔽₄₁ · ℓ = 2",
+  relationshipLabel: "28 vertices · 6 components · 27 solid connections and 1 dashed",
+  summary: "The 22 numbered vertices in the main component are joined by cyclic 2-isogenies. Below them, a dashed line joins two more surfaces over an extension of 𝔽₄₁. Four vertices stand alone.",
+  explanation: "Each surface is geometrically isogenous to the square of an ordinary elliptic curve. The main component has exactly the same 27 unweighted connections as the computed 22-vertex example over 𝔽₄₁². The slide records geometric classes admitting models over 𝔽₄₁. The computation counts rational kernels over 𝔽₄₁². The numbers on this redraw identify vertices for navigation. The slide gives no arrowheads or kernel multiplicities here.",
+  credit: {"label": "Max Kortge · AustMS 2026, slide 14", "url": "https://mkor.je/files/austms-2026.pdf#page=47"},
+  figureLinkLabel: "Open the redraw",
+  image: "graphs/powers/kortge-f41-slide14.svg",
+  imageAlt: "Numbered graph with a symmetrical 22-vertex component, a separate dashed pair and four isolated vertices.",
+  viewBox: [0, 0, 745, 366],
+  fitToNodes: false,
+  nodes: [[302, 42, 0], [443, 42, 0], [302, 111, 0], [443, 111, 0], [218, 135, 0], [527, 135, 0], [131, 91, 0], [614, 91, 0], [302, 245, 0], [443, 245, 0], [218, 215, 0], [527, 215, 0], [131, 253, 0], [614, 253, 0], [253, 183, 0], [492, 183, 0], [180, 187, 0], [565, 187, 0], [663, 220, 0], [82, 220, 0], [80, 272, 0], [665, 272, 0], [234, 332, 0], [285, 332, 0], [391, 332, 0], [445, 332, 0], [499, 332, 0], [553, 332, 0]],
+  nodeLabels: ["Vertex 1", "Vertex 2", "Vertex 3", "Vertex 4", "Vertex 5", "Vertex 6", "Vertex 7", "Vertex 8", "Vertex 9", "Vertex 10", "Vertex 11", "Vertex 12", "Vertex 13", "Vertex 14", "Vertex 15", "Vertex 16", "Vertex 17", "Vertex 18", "Vertex 19", "Vertex 20", "Vertex 21", "Vertex 22", "Vertex 23", "Vertex 24", "Vertex 25", "Vertex 26", "Vertex 27", "Vertex 28"],
+  nodeDetails: ["In the 22-vertex connected component.", "In the 22-vertex connected component.", "In the 22-vertex connected component.", "In the 22-vertex connected component.", "In the 22-vertex connected component.", "In the 22-vertex connected component.", "In the 22-vertex connected component.", "In the 22-vertex connected component.", "In the 22-vertex connected component.", "In the 22-vertex connected component.", "In the 22-vertex connected component.", "In the 22-vertex connected component.", "In the 22-vertex connected component.", "In the 22-vertex connected component.", "In the 22-vertex connected component.", "In the 22-vertex connected component.", "In the 22-vertex connected component.", "In the 22-vertex connected component.", "In the 22-vertex connected component.", "In the 22-vertex connected component.", "In the 22-vertex connected component.", "In the 22-vertex connected component.", "In the two-vertex component. Its dashed connection is defined over an extension of 𝔽₄₁.", "In the two-vertex component. Its dashed connection is defined over an extension of 𝔽₄₁.", "An isolated vertex in this diagram.", "An isolated vertex in this diagram.", "An isolated vertex in this diagram.", "An isolated vertex in this diagram."],
+  edges: [[0, 1, 1, "solid"], [0, 2, 1, "solid"], [1, 3, 1, "solid"], [2, 3, 1, "solid"], [2, 4, 1, "solid"], [2, 6, 1, "solid"], [2, 8, 1, "solid"], [3, 5, 1, "solid"], [3, 7, 1, "solid"], [3, 9, 1, "solid"], [4, 10, 1, "solid"], [5, 11, 1, "solid"], [6, 12, 1, "solid"], [7, 13, 1, "solid"], [8, 9, 1, "solid"], [8, 10, 1, "solid"], [8, 12, 1, "solid"], [9, 11, 1, "solid"], [9, 13, 1, "solid"], [10, 14, 1, "solid"], [10, 16, 1, "solid"], [11, 15, 1, "solid"], [11, 17, 1, "solid"], [12, 19, 1, "solid"], [12, 20, 1, "solid"], [13, 18, 1, "solid"], [13, 21, 1, "solid"], [22, 23, 1, "dashed"]],
+}];

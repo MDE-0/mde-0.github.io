@@ -6,7 +6,8 @@
   const families = [
     { name: "Glued surfaces", kind: "glued", graphs: [...originals, ...(window.ISOGENY_GLUED_EXAMPLES ?? [])] },
     { name: "Elliptic curves", kind: "elliptic", graphs: window.ISOGENY_FACTOR_EXAMPLES ?? [] },
-    { name: "Elliptic powers", kind: "power", graphs: window.ISOGENY_POWER_EXAMPLES ?? [] }
+    { name: "Cartesian products", kind: "product", graphs: window.ISOGENY_PRODUCT_EXAMPLES ?? [] },
+    { name: "Elliptic powers", kind: "power", graphs: [...(window.ISOGENY_POWER_EXAMPLES ?? []), ...(window.ISOGENY_SLIDE_EXAMPLES ?? [])] }
   ].filter(family => family.graphs.length);
   if (!host) return;
   if (!families.length) {
@@ -15,6 +16,8 @@
   }
 
   const colours = ["#086677", "#b46a0d", "#b04b72", "#6952a5", "#3681ba"];
+  const factorNames = ["First factor", "Second factor"];
+  const factorColours = ["#087083", "#93456b"];
   const number = new Intl.NumberFormat("en-AU");
   const limit = (value, low, high) => Math.min(high, Math.max(low, value));
   const familyButtons = [];
@@ -24,6 +27,11 @@
       <span class="ig-announcement ig-sr" role="status"></span>
       <div class="ig-frame">
         <div class="ig-families" role="group" aria-label="Graph families"></div>
+        <aside class="ig-power-note" hidden aria-labelledby="ig-power-title">
+          <h3 id="ig-power-title">Why these graphs differ</h3>
+          <p>In the threefold example over 𝔽₄₁, the elliptic curve has trace 12 and 3 splits in its endomorphism field. The resulting cycle has just two vertices and 26 rational kernels in each direction. Max Kortge’s <a href="https://mkor.je/files/austms-2026.pdf#page=47">slide 14</a> shows surfaces geometrically isogenous to E² at the ramified prime 2. Dashes on the slide mark isogenies that require a field extension. <a href="https://mkor.je/files/austms-2026.pdf#page=48">Slide 15</a> adds a principal polarisation and uses (2,2)-isogenies.</p>
+          <p class="ig-power-pair" hidden><a href="?graph=kortge-f41-slide14#graph-heading">Kortge’s 22-vertex component</a> and the <a href="?graph=power-f1681-ramified#graph-heading">weighted example over 𝔽₄₁²</a> have the same pattern of neighbours once you forget edge directions and kernel multiplicities.</p>
+        </aside>
         <div class="ig-toolbar">
           <div class="ig-picker">
             <label for="ig-example">Example</label>
@@ -34,12 +42,16 @@
             <button type="button" class="ig-next" aria-label="Next example">Next</button>
           </div>
         </div>
+        <div class="ig-product" hidden>
+          <div class="ig-factors"></div>
+          <p class="ig-product-guide"><strong>Product graph</strong> Select a vertex to see its two coordinates above.</p>
+        </div>
         <div class="ig-stage-wrap">
           <div class="ig-stage" tabindex="0" role="group" aria-label="Explore the isogeny graph" aria-describedby="ig-help">
             <img class="ig-art" draggable="false" alt="">
             <canvas class="ig-overlay" aria-hidden="true"></canvas>
           </div>
-          <span id="ig-help" class="ig-sr">Select a vertex to inspect its outgoing kernels. Press Enter to inspect the vertex nearest the centre. When zoomed in, drag or use the arrow keys to pan. Press Escape to clear the selection.</span>
+          <span id="ig-help" class="ig-sr"><span class="ig-help-selection"></span> Press Enter to inspect the vertex nearest the centre. When zoomed in, drag or use the arrow keys to pan. Press Escape to clear the selection.</span>
           <div class="ig-controls" role="group" aria-label="Graph view">
             <button type="button" class="ig-minus" aria-label="Zoom out" title="Zoom out">−</button>
             <button type="button" class="ig-plus" aria-label="Zoom in" title="Zoom in">+</button>
@@ -69,6 +81,8 @@
         <div class="ig-caption-head"><p class="ig-parameters"></p><a class="ig-original">Open figure</a></div>
         <p class="ig-counts"></p>
         <p class="ig-summary"></p>
+        <p class="ig-explanation" hidden></p>
+        <p class="ig-credit" hidden></p>
       </figcaption>
     </figure>`;
 
@@ -87,6 +101,7 @@
   const minus = get("minus");
   const plus = get("plus");
   let family, graph, frame, outgoing;
+  let factorViews = [];
   let width = 1, height = 1, scale = 1;
   let cx = 0, cy = 0, zoom = 1, selected = null, hover = null, pointer = null;
   let queued = false;
@@ -121,14 +136,18 @@
     pen.stroke();
   }
 
-  function arrow(x, y, tx, ty, loop) {
-    pen.strokeStyle = "#086677";
-    pen.fillStyle = "#086677";
+  function drawEdge(x, y, tx, ty, loop, axis, style) {
+    const incidence = graph.edgeMode === "incidence";
+    const dashed = style === "dashed" || axis === 1;
+    pen.strokeStyle = factorColours[axis] ?? (family.kind === "product" || incidence ? "#474a44" : "#086677");
+    pen.fillStyle = pen.strokeStyle;
     pen.lineWidth = 1.7;
     pen.beginPath();
     if (loop) {
-      pen.arc(x, y - 8, 7, 0, 2 * Math.PI);
+      if (dashed) pen.setLineDash([4, 2]);
+      pen.arc(x, y + (dashed ? 8 : -8), 7, 0, 2 * Math.PI);
       pen.stroke();
+      if (dashed) pen.setLineDash([]);
       return;
     }
     const distance = Math.hypot(tx - x, ty - y);
@@ -136,8 +155,10 @@
     const ux = (tx - x) / distance, uy = (ty - y) / distance;
     pen.moveTo(x, y);
     pen.lineTo(tx, ty);
+    if (dashed) pen.setLineDash([5, 3]);
     pen.stroke();
-    if (distance < 17) return;
+    if (dashed) pen.setLineDash([]);
+    if (distance < 17 || incidence) return;
     const headX = tx - 5 * ux, headY = ty - 5 * uy;
     pen.beginPath();
     pen.moveTo(headX, headY);
@@ -170,9 +191,9 @@
     pen.clearRect(0, 0, width, height);
     if (selected !== null) {
       const [x, y] = screenPoint(selected);
-      for (const [target] of outgoing[selected]) {
+      for (const [target, , style] of outgoing[selected]) {
         const [tx, ty] = screenPoint(target);
-        arrow(x, y, tx, ty, target === selected);
+        drawEdge(x, y, tx, ty, target === selected, movingFactor(selected, target), style);
       }
       for (const [target] of outgoing[selected]) {
         const [tx, ty] = screenPoint(target);
@@ -235,11 +256,73 @@
     return "";
   }
 
+  function movingFactor(source, target) {
+    if (!graph.productCoordinates || source === target) return;
+    const start = graph.productCoordinates[source], end = graph.productCoordinates[target];
+    return start[0] !== end[0] ? 0 : 1;
+  }
+
+  function makeSvg(name, attributes) {
+    const element = document.createElementNS("http://www.w3.org/2000/svg", name);
+    for (const [key, value] of Object.entries(attributes)) element.setAttribute(key, value);
+    return element;
+  }
+
+  function mountFactors() {
+    const section = get("product"), row = get("factors");
+    row.replaceChildren();
+    factorViews = [];
+    section.hidden = !graph.productCoordinates;
+    if (section.hidden) return;
+    graph.factors.forEach((factor, axis) => {
+      const figure = document.createElement("figure");
+      figure.className = "ig-factor";
+      figure.style.setProperty("--factor-colour", factorColours[axis]);
+      const caption = document.createElement("figcaption");
+      const name = document.createElement("span"), title = document.createElement("span");
+      name.className = "ig-factor-name";
+      name.textContent = factor.title;
+      title.className = "ig-factor-title";
+      title.textContent = `Trace ${String(factor.trace).replace("-", "−")}`;
+      caption.append(name, title);
+
+      const [x, y, w, h] = factor.viewBox;
+      const diagram = makeSvg("svg", {
+        viewBox: factor.viewBox.join(" "), role: "img",
+        "aria-label": factor.imageAlt ?? `${factor.title}, ${factor.nodes.length} vertices`
+      });
+      const image = makeSvg("image", {x, y, width: w, height: h, href: factor.image});
+      const ring = makeSvg("g", {visibility: "hidden", fill: "none"});
+      const radius = Math.min(w, h) * .105;
+      for (const [stroke, thickness] of [["white", 5], [factorColours[axis], 2.5]]) {
+        ring.append(makeSvg("circle", {r: radius, stroke, "stroke-width": thickness, "vector-effect": "non-scaling-stroke"}));
+      }
+      diagram.append(image, ring);
+      const coordinate = document.createElement("p");
+      coordinate.className = "ig-coordinate";
+      figure.append(caption, diagram, coordinate);
+      row.append(figure);
+      factorViews.push({factor, ring, coordinate});
+    });
+  }
+
+  function projectSelection(index) {
+    factorViews.forEach(({factor, ring, coordinate}, axis) => {
+      ring.setAttribute("visibility", index === null ? "hidden" : "visible");
+      coordinate.textContent = "";
+      if (index === null) return;
+      const vertex = graph.productCoordinates[index][axis], [x, y] = factor.nodes[vertex];
+      ring.setAttribute("transform", `translate(${x},${y})`);
+      coordinate.textContent = factor.nodeLabels[vertex];
+    });
+  }
+
   function clearSelection() {
     selected = null;
     hover = null;
     panel.hidden = true;
     inspector.setAttribute("aria-expanded", "false");
+    projectSelection(null);
     schedule();
   }
 
@@ -247,6 +330,7 @@
     if (index === null || !graph.nodes[index]) return;
     selected = index;
     hover = null;
+    projectSelection(index);
     const [x, y, depth] = graph.nodes[index];
     const [sx, sy] = screenPoint(index);
     if (sx < 16 || sx > width - 16 || sy < 16 || sy > height - 16) {
@@ -262,21 +346,44 @@
     detail.textContent = graph.nodeDetails?.[index] ?? "";
     detail.hidden = !detail.textContent;
     const targets = outgoing[index];
-    const total = targets.reduce((sum, [, weight]) => sum + weight, 0);
-    get("kernels").textContent = `${total} outgoing kernel${total === 1 ? "" : "s"} to ${targets.length} target${targets.length === 1 ? "" : "s"}.`;
+    const incidence = graph.edgeMode === "incidence";
+    if (incidence) {
+      const dashed = targets.filter(([, , style]) => style === "dashed").length;
+      get("kernels").textContent = `${targets.length} displayed connection${targets.length === 1 ? "" : "s"} (${targets.length - dashed} solid, ${dashed} dashed).`;
+    } else {
+      const total = targets.reduce((sum, [, weight]) => sum + weight, 0);
+      const kernelType = graph.productCoordinates ? "coordinate kernel" : "kernel";
+      get("kernels").textContent = `${total} outgoing ${kernelType}${total === 1 ? "" : "s"} to ${targets.length} target${targets.length === 1 ? "" : "s"}.`;
+    }
     const neighbours = get("neighbours");
     neighbours.replaceChildren();
-    for (const [target, weight] of targets) {
+    for (const [target, weight, style] of targets) {
       const self = index === target;
       const chip = document.createElement(self ? "span" : "button");
       chip.className = self ? "ig-target ig-loop" : "ig-target";
+      const axis = movingFactor(index, target);
+      if (axis !== undefined) {
+        chip.dataset.axis = axis;
+        chip.style.setProperty("--factor-colour", factorColours[axis]);
+      }
       chip.textContent = self ? `${label(target)} (loop)` : label(target);
       const multiplicity = document.createElement("small");
-      multiplicity.textContent = `×${weight}`;
+      multiplicity.textContent = incidence ? style : `×${weight}`;
       chip.append(multiplicity);
+      if (self && graph.productCoordinates) {
+        const parts = [];
+        graph.factors.forEach((factor, axis) => {
+          const coordinate = graph.productCoordinates[index][axis];
+          const loop = factor.edges.find(([from, to]) => from === coordinate && to === coordinate);
+          if (loop) parts.push(`${factorNames[axis].toLowerCase()} ×${loop[2]}`);
+        });
+        if (parts.length) multiplicity.textContent += ` (${parts.join(", ")})`;
+      }
       if (!self) {
         chip.type = "button";
-        chip.setAttribute("aria-label", `Visit vertex ${label(target)}, ${weight} kernel${weight === 1 ? "" : "s"}`);
+        const change = axis === undefined ? "" : `, changing the ${factorNames[axis].toLowerCase()}`;
+        const relation = incidence ? `${style} connection` : `${weight} kernel${weight === 1 ? "" : "s"}${change}`;
+        chip.setAttribute("aria-label", `Visit ${label(target)}, ${relation}`);
         chip.addEventListener("click", event => inspect(target, event.detail === 0));
       }
       neighbours.append(chip);
@@ -303,6 +410,10 @@
     art.style.height = `${vh}px`;
     art.alt = graph.imageAlt ?? `${graph.title}. Degree-${graph.ell} isogenies over the field with ${graph.field} elements.`;
     art.src = graph.image;
+    mountFactors();
+    const incidence = graph.edgeMode === "incidence";
+    get("help-selection").textContent = incidence ? "Select a vertex to inspect the connections drawn on the slide." : "Select a vertex to inspect its outgoing kernels.";
+    get("neighbours").setAttribute("aria-label", incidence ? "Follow a displayed connection" : "Follow an outgoing isogeny");
     get("original").href = graph.image;
     get("original").textContent = graph.figureLinkLabel ?? "Original figure";
     frame = { x: vx, y: vy, width: vw, height: vh };
@@ -313,9 +424,10 @@
     }
     outgoing = graph.nodes.map(() => []);
     let kernels = 0;
-    for (const [source, target, weight] of graph.edges) {
-      outgoing[source].push([target, weight]);
-      kernels += weight;
+    for (const [source, target, weight, style] of graph.edges) {
+      outgoing[source].push([target, weight, style]);
+      if (incidence && source !== target) outgoing[target].push([source, weight, style]);
+      if (!incidence) kernels += weight;
     }
     vertexInput.max = graph.nodes.length - 1;
     namedVertex.replaceChildren();
@@ -342,22 +454,42 @@
       legend.append(item);
     }
     const params = get("parameters");
-    const field = document.createElement("span");
-    field.setAttribute("aria-label", `Field with ${graph.field} elements`);
-    const sub = document.createElement("sub");
-    sub.textContent = graph.field;
-    field.append("𝔽", sub);
-    params.replaceChildren(field);
-    params.append(` · Degree ${graph.ell}`);
-    if (family.kind === "power" && graph.dimension) params.append(` · Dimension ${graph.dimension}`);
-    if (graph.traces?.length) {
-      const traceLabel = graph.traceLabel ?? (family.kind === "power" ? "Trace of E" : graph.traces.length === 1 ? "Trace" : "Traces");
-      const traces = graph.traces.map(t => String(t).replace("-", "−")).join(", ");
-      params.append(` · ${traceLabel} ${traces}`);
+    if (graph.scopeLabel) {
+      params.textContent = graph.scopeLabel;
+    } else {
+      const field = document.createElement("span");
+      field.setAttribute("aria-label", `Field with ${graph.field} elements`);
+      const sub = document.createElement("sub");
+      sub.textContent = graph.field;
+      field.append("𝔽", sub);
+      params.replaceChildren(field);
+      params.append(` · Degree ${graph.ell}`);
+      if (family.kind === "power" && graph.dimension) params.append(` · Dimension ${graph.dimension}`);
+      if (graph.traces?.length) {
+        const traceLabel = graph.traceLabel ?? (family.kind === "power" ? "Trace of E" : graph.traces.length === 1 ? "Trace" : "Traces");
+        const traces = graph.traces.map(t => String(t).replace("-", "−")).join(", ");
+        params.append(` · ${traceLabel} ${traces}`);
+      }
     }
     const count = graph.nodes.length;
-    get("counts").textContent = `${number.format(count)} ${count === 1 ? "vertex" : "vertices"} · ${number.format(kernels)} rational kernel${kernels === 1 ? "" : "s"}`;
+    const kernelType = graph.productCoordinates ? "rational coordinate kernel" : "rational kernel";
+    get("counts").textContent = graph.relationshipLabel ?? (incidence ? `${number.format(count)} displayed vertices` :
+      `${number.format(count)} ${count === 1 ? "vertex" : "vertices"} · ${number.format(kernels)} ${kernelType}${kernels === 1 ? "" : "s"}`);
     get("summary").textContent = graph.summary;
+    const explanation = get("explanation");
+    explanation.textContent = graph.explanation ?? "";
+    explanation.hidden = !explanation.textContent;
+    const credit = get("credit");
+    credit.replaceChildren();
+    const sources = [graph.credit, graph.methodLink].filter(Boolean);
+    credit.hidden = sources.length === 0;
+    sources.forEach((source, index) => {
+      if (index > 0) credit.append(" · ");
+      const link = document.createElement("a");
+      link.textContent = source.label;
+      link.href = source.url;
+      credit.append(link);
+    });
     if (userSelected) get("announcement").textContent = `${graph.title}. Example ${index + 1} of ${family.graphs.length} in ${family.name}.`;
     clearSelection();
     fit();
@@ -365,6 +497,9 @@
 
   function chooseFamily(chosen, userSelected) {
     family = chosen;
+    get("power-note").hidden = family.kind !== "power";
+    get("power-pair").hidden = family.kind !== "power" ||
+      !["kortge-f41-slide14", "power-f1681-ramified"].every(id => family.graphs.some(record => record.id === id));
     exampleSelect.replaceChildren();
     family.graphs.forEach(g => exampleSelect.add(new Option(g.title, g.id)));
     familyButtons.forEach((button, i) => button.setAttribute("aria-pressed", String(families[i] === family)));
