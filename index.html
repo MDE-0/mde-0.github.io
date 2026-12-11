@@ -6,13 +6,15 @@
   <title>Dhruv Gupta</title>
   <meta name="description" content="Dhruv Gupta’s research in algebraic number theory, with isogeny graphs, papers and talks.">
   <link rel="stylesheet" href="archive.css">
-  <link rel="stylesheet" href="graphs/viewer.css?v=3">
+  <link rel="stylesheet" href="graphs/viewer.css?v=4">
   <link rel="stylesheet" href="graphs/atlas/atlas.css?v=3">
   <script defer src="graphs/graph-data.js"></script>
   <script defer src="graphs/glued-examples.js"></script>
   <script defer src="graphs/factors.js"></script>
-  <script defer src="graphs/powers.js"></script>
-  <script defer src="graphs/viewer.js?v=3"></script>
+  <script defer src="graphs/products.js"></script>
+  <script defer src="graphs/powers.js?v=2"></script>
+  <script defer src="graphs/slide-examples.js"></script>
+  <script defer src="graphs/viewer.js?v=4"></script>
   <script defer src="graphs/atlas/atlas.js"></script>
   <script defer src="archive.js"></script>
 </head>
@@ -46,7 +48,7 @@
         <a href="#archive" aria-current="true">Everything</a>
         <a href="#papers">Papers <small>1</small></a>
         <a href="#talks">Talks <small>4</small></a>
-        <a href="#graph-heading">Graphs <small>25</small></a>
+        <a href="#graph-heading">Graphs <small>36</small></a>
       </nav>
       <section class="shelf" data-shelf="papers" aria-labelledby="papers">
         <h2 id="papers">Papers</h2>
@@ -106,7 +108,7 @@
       </section>
       <section class="shelf gallery" data-shelf="graph-heading" aria-labelledby="graph-heading">
         <h2 id="graph-heading">Isogeny graphs</h2>
-        <p class="gallery-intro">Each vertex represents an elliptic curve or a higher-dimensional abelian variety up to isomorphism over a finite field. Select a vertex to follow a prime-degree isogeny. The weight of an arrow counts the kernels that give the same target.</p>
+        <p class="gallery-intro">Start with <a href="?graph=prod-square#graph-heading">a square made from two elliptic volcanoes</a>. Each corner is a pair of curves. Follow an edge to change one curve and keep the other fixed. For a different picture, explore <a href="?graph=kortge-f41-slide14#graph-heading">Max Kortge&rsquo;s elliptic-square example</a> from his AustMS talk.</p>
         <div id="graph-explorer"></div>
         <noscript>
           <figure class="graph-fallback">
@@ -114,6 +116,7 @@
             <figcaption>615 abelian surfaces over the field of 67 elements.</figcaption>
           </figure>
           <p class="resources">
+            <a href="graphs/products/square.svg">Two elliptic volcanoes forming a square</a>
             <a href="graphs/factors/star.svg">Four-spoke elliptic volcano</a>
             <a href="graphs/powers/power-f47-n3-branch.svg">Branches through E&sup3;</a>
             <a href="graphs/glued-f59-5-weighted.svg">5-vertex surface graph</a>
