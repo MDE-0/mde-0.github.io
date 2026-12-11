@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 390" width="600" height="390" role="img" aria-labelledby="title desc">
+<title id="title">A square from two edges</title><desc id="desc">Each elliptic factor has just one neighbour. Change the first factor and then the second: the two possible orders reach the same opposite corner. Solid teal edges change the first factor. Dashed plum edges change the second factor.</desc>
+<text x="39.00" y="35.00" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="16">j₂</text>
+<text x="85.00" y="35.00" text-anchor="middle" fill="#087083" font-family="Georgia,serif" font-size="16">j₁</text>
+<text x="167.00" y="35.00" text-anchor="middle" fill="#087083" font-family="Georgia,serif" font-size="14">14</text>
+<text x="460.00" y="35.00" text-anchor="middle" fill="#087083" font-family="Georgia,serif" font-size="14">188</text>
+<text x="39.00" y="105.00" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="14">62</text>
+<text x="39.00" y="305.00" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="14">267</text>
+<path d="M167.00,100.00 L460.00,100.00" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.00,300.00 L460.00,300.00" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.00,100.00 L167.00,300.00" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M460.00,100.00 L460.00,300.00" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="167.00" cy="100.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="167.00" cy="300.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="460.00" cy="100.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="460.00" cy="300.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+</svg>

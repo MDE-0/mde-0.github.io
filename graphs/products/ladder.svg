@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 390" width="600" height="390" role="img" aria-labelledby="title desc">
+<title id="title">A ladder with loops</title><desc id="desc">Two descending isogenies leave the crater of the first factor, and two horizontal kernels return to it. The second factor joins the two copies of this three-vertex graph. Solid teal edges change the first factor. Dashed plum edges change the second factor.</desc>
+<text x="39.00" y="35.00" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="16">j₂</text>
+<text x="85.00" y="35.00" text-anchor="middle" fill="#087083" font-family="Georgia,serif" font-size="16">j₁</text>
+<text x="120.00" y="35.00" text-anchor="middle" fill="#087083" font-family="Georgia,serif" font-size="14">21</text>
+<text x="324.50" y="35.00" text-anchor="middle" fill="#087083" font-family="Georgia,serif" font-size="14">62</text>
+<text x="529.00" y="35.00" text-anchor="middle" fill="#087083" font-family="Georgia,serif" font-size="14">48</text>
+<text x="39.00" y="105.00" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="14">6</text>
+<text x="39.00" y="305.00" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="14">30</text>
+<path d="M324.50,100.00 L120.00,100.00" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324.50,300.00 L120.00,300.00" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324.50,100.00 L529.00,100.00" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324.50,300.00 L529.00,300.00" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324.50,100.00 L324.50,300.00" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120.00,100.00 L120.00,300.00" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M529.00,100.00 L529.00,300.00" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M322.50,96.00 C291.50,57.00 342.50,58.00 327.50,96.00" fill="none" stroke="#087083" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="311.50" y="68.00" text-anchor="middle" fill="#087083" font-family="Georgia,serif" font-size="10">×2</text>
+<path d="M322.50,296.00 C291.50,257.00 342.50,258.00 327.50,296.00" fill="none" stroke="#087083" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="311.50" y="268.00" text-anchor="middle" fill="#087083" font-family="Georgia,serif" font-size="10">×2</text>
+<circle cx="324.50" cy="100.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="324.50" cy="300.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="120.00" cy="100.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="120.00" cy="300.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="529.00" cy="100.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="529.00" cy="300.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+</svg>

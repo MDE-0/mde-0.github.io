@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 156" width="240" height="156" role="img" aria-labelledby="title desc">
+<title id="title">Second elliptic factor</title><desc id="desc">Elliptic curves with Frobenius trace 32 over the field with 463 elements, joined by degree-3 isogenies. Labels are j-invariants.</desc>
+<path d="M120.00,54.00 L151.18,90.00" fill="none" stroke="#93456b" stroke-width="1.6" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120.00,54.00 L88.82,90.00" fill="none" stroke="#93456b" stroke-width="1.6" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120.00,54.00 L75.96,22.76" fill="none" stroke="#93456b" stroke-width="1.6" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120.00,54.00 L164.04,22.76" fill="none" stroke="#93456b" stroke-width="1.6" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M151.18,90.00 L88.82,90.00" fill="none" stroke="#93456b" stroke-width="1.6" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M151.18,90.00 L216.87,81.24" fill="none" stroke="#93456b" stroke-width="1.6" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M151.18,90.00 L172.83,130.00" fill="none" stroke="#93456b" stroke-width="1.6" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M88.82,90.00 L67.17,130.00" fill="none" stroke="#93456b" stroke-width="1.6" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M88.82,90.00 L23.13,81.24" fill="none" stroke="#93456b" stroke-width="1.6" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="120.00" cy="54.00" r="10" fill="#fff" stroke="#93456b" stroke-width="1.5"/>
+<text x="120.00" y="57.80" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="10.5">286</text>
+<circle cx="151.18" cy="90.00" r="10" fill="#fff" stroke="#93456b" stroke-width="1.5"/>
+<text x="151.18" y="93.80" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="10.5">381</text>
+<circle cx="88.82" cy="90.00" r="10" fill="#fff" stroke="#93456b" stroke-width="1.5"/>
+<text x="88.82" y="93.80" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="10.5">455</text>
+<circle cx="75.96" cy="22.76" r="10" fill="#fff" stroke="#93456b" stroke-width="1.5"/>
+<text x="75.96" y="26.56" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="10.5">141</text>
+<circle cx="164.04" cy="22.76" r="10" fill="#fff" stroke="#93456b" stroke-width="1.5"/>
+<text x="164.04" y="26.56" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="10.5">293</text>
+<circle cx="216.87" cy="81.24" r="10" fill="#fff" stroke="#93456b" stroke-width="1.5"/>
+<text x="216.87" y="85.04" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="10.5">127</text>
+<circle cx="172.83" cy="130.00" r="10" fill="#fff" stroke="#93456b" stroke-width="1.5"/>
+<text x="172.83" y="133.80" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="10.5">153</text>
+<circle cx="67.17" cy="130.00" r="10" fill="#fff" stroke="#93456b" stroke-width="1.5"/>
+<text x="67.17" y="133.80" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="10.5">6</text>
+<circle cx="23.13" cy="81.24" r="10" fill="#fff" stroke="#93456b" stroke-width="1.5"/>
+<text x="23.13" y="85.04" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="10.5">316</text>
+</svg>

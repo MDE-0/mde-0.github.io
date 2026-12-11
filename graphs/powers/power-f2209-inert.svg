@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="435" viewBox="0 0 990 435" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif">
+<title id="title">Four conductor slices over 𝔽₄₇²</title><desc id="desc">Follow E² across four slices. Within a slice, changing the second elliptic factor can split one class into several. Moving across slices keeps that factor fixed. Each connection has kernels in both directions. Its title gives both weights.</desc>
+<rect width="990" height="435" fill="#fff"/>
+<polygon points="24.00,79.12 66.00,90.88 66.00,125.88 24.00,114.12" stroke="#176777" stroke-opacity=".26" stroke-width=".9" fill="#176777" fill-opacity=".04"/>
+<text x="26.00" y="73.12" fill="#176777" font-size="15" text-anchor="start">a = 0</text>
+<polygon points="102.00,50.24 236.00,87.76 236.00,204.76 102.00,167.24" stroke="#a2562c" stroke-opacity=".26" stroke-width=".9" fill="#a2562c" fill-opacity=".04"/>
+<text x="104.00" y="44.24" fill="#a2562c" font-size="15" text-anchor="start">a = 1</text>
+<polygon points="268.50,28.58 521.50,99.42 521.50,298.42 268.50,227.58" stroke="#855279" stroke-opacity=".26" stroke-width=".9" fill="#855279" fill-opacity=".04"/>
+<text x="270.50" y="22.58" fill="#855279" font-size="15" text-anchor="start">a = 2</text>
+<polygon points="544.00,23.88 952.00,138.12 952.00,419.12 544.00,304.88" stroke="#4e708f" stroke-opacity=".26" stroke-width=".9" fill="#4e708f" fill-opacity=".04"/>
+<text x="546.00" y="17.88" fill="#4e708f" font-size="15" text-anchor="start">a = 3</text>
+<g><title>#0 → #1: 15 kernels. #1 → #0: 1 kernels.</title><path d="M45.0 100.0 L169.0 84.0" fill="none" stroke="#517e88" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#1 → #2: 2 kernels. #2 → #1: 3 kernels.</title><path d="M169.0 84.0 L124.33 153.49" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#1 → #3: 2 kernels. #3 → #1: 3 kernels.</title><path d="M169.0 84.0 L169.0 166.0" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#1 → #4: 2 kernels. #4 → #1: 3 kernels.</title><path d="M169.0 84.0 L213.67 178.51" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#1 → #5: 8 kernels. #5 → #1: 1 kernels.</title><path d="M169.0 84.0 L395.0 79.0" fill="none" stroke="#517e88" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#2 → #6: 12 kernels. #6 → #2: 1 kernels.</title><path d="M124.33 153.49 L310.67 137.39" fill="none" stroke="#517e88" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#3 → #7: 12 kernels. #7 → #3: 1 kernels.</title><path d="M169.0 166.0 L395.0 161.0" fill="none" stroke="#517e88" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#4 → #8: 12 kernels. #8 → #4: 1 kernels.</title><path d="M213.67 178.51 L479.33 184.61" fill="none" stroke="#517e88" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#5 → #6: 2 kernels. #6 → #5: 2 kernels.</title><path d="M395.0 79.0 L310.67 137.39" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#5 → #7: 2 kernels. #7 → #5: 2 kernels.</title><path d="M395.0 79.0 L395.0 161.0" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#5 → #8: 2 kernels. #8 → #5: 2 kernels.</title><path d="M395.0 79.0 L479.33 184.61" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#5 → #15: 8 kernels. #15 → #5: 1 kernels.</title><path d="M395.0 79.0 L748.0 96.0" fill="none" stroke="#517e88" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#6 → #9: 2 kernels. #9 → #6: 3 kernels.</title><path d="M310.67 137.39 L289.58 213.48" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#6 → #10: 2 kernels. #10 → #6: 3 kernels.</title><path d="M310.67 137.39 L331.75 225.29" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#6 → #16: 8 kernels. #16 → #6: 1 kernels.</title><path d="M310.67 137.39 L612.0 139.92" fill="none" stroke="#517e88" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#7 → #11: 2 kernels. #11 → #7: 3 kernels.</title><path d="M395.0 161.0 L373.92 237.1" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#7 → #12: 2 kernels. #12 → #7: 3 kernels.</title><path d="M395.0 161.0 L416.08 248.9" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#7 → #17: 8 kernels. #17 → #7: 1 kernels.</title><path d="M395.0 161.0 L748.0 178.0" fill="none" stroke="#517e88" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#8 → #13: 2 kernels. #13 → #8: 3 kernels.</title><path d="M479.33 184.61 L458.25 260.71" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#8 → #14: 2 kernels. #14 → #8: 3 kernels.</title><path d="M479.33 184.61 L500.42 272.52" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#8 → #18: 8 kernels. #18 → #8: 1 kernels.</title><path d="M479.33 184.61 L884.0 216.08" fill="none" stroke="#517e88" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#9 → #19: 12 kernels. #19 → #9: 1 kernels.</title><path d="M289.58 213.48 L578.0 212.4" fill="none" stroke="#517e88" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#10 → #20: 12 kernels. #20 → #10: 1 kernels.</title><path d="M331.75 225.29 L646.0 231.44" fill="none" stroke="#517e88" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#11 → #21: 12 kernels. #21 → #11: 1 kernels.</title><path d="M373.92 237.1 L714.0 250.48" fill="none" stroke="#517e88" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#12 → #22: 12 kernels. #22 → #12: 1 kernels.</title><path d="M416.08 248.9 L782.0 269.52" fill="none" stroke="#517e88" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#13 → #23: 12 kernels. #23 → #13: 1 kernels.</title><path d="M458.25 260.71 L850.0 288.56" fill="none" stroke="#517e88" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#14 → #24: 12 kernels. #24 → #14: 1 kernels.</title><path d="M500.42 272.52 L918.0 307.6" fill="none" stroke="#517e88" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#15 → #16: 2 kernels. #16 → #15: 2 kernels.</title><path d="M748.0 96.0 L612.0 139.92" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#15 → #17: 2 kernels. #17 → #15: 2 kernels.</title><path d="M748.0 96.0 L748.0 178.0" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#15 → #18: 2 kernels. #18 → #15: 2 kernels.</title><path d="M748.0 96.0 L884.0 216.08" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#16 → #19: 2 kernels. #19 → #16: 2 kernels.</title><path d="M612.0 139.92 L578.0 212.4" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#16 → #20: 2 kernels. #20 → #16: 2 kernels.</title><path d="M612.0 139.92 L646.0 231.44" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#17 → #21: 2 kernels. #21 → #17: 2 kernels.</title><path d="M748.0 178.0 L714.0 250.48" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#17 → #22: 2 kernels. #22 → #17: 2 kernels.</title><path d="M748.0 178.0 L782.0 269.52" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#18 → #23: 2 kernels. #23 → #18: 2 kernels.</title><path d="M884.0 216.08 L850.0 288.56" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#18 → #24: 2 kernels. #24 → #18: 2 kernels.</title><path d="M884.0 216.08 L918.0 307.6" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#19 → #25: 2 kernels. #25 → #19: 3 kernels.</title><path d="M578.0 212.4 L561.0 289.64" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#19 → #26: 2 kernels. #26 → #19: 3 kernels.</title><path d="M578.0 212.4 L595.0 299.16" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#20 → #27: 2 kernels. #27 → #20: 3 kernels.</title><path d="M646.0 231.44 L629.0 308.68" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#20 → #28: 2 kernels. #28 → #20: 3 kernels.</title><path d="M646.0 231.44 L663.0 318.2" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#21 → #29: 2 kernels. #29 → #21: 3 kernels.</title><path d="M714.0 250.48 L697.0 327.72" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#21 → #30: 2 kernels. #30 → #21: 3 kernels.</title><path d="M714.0 250.48 L731.0 337.24" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#22 → #31: 2 kernels. #31 → #22: 3 kernels.</title><path d="M782.0 269.52 L765.0 346.76" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#22 → #32: 2 kernels. #32 → #22: 3 kernels.</title><path d="M782.0 269.52 L799.0 356.28" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#23 → #33: 2 kernels. #33 → #23: 3 kernels.</title><path d="M850.0 288.56 L833.0 365.8" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#23 → #34: 2 kernels. #34 → #23: 3 kernels.</title><path d="M850.0 288.56 L867.0 375.32" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#24 → #35: 2 kernels. #35 → #24: 3 kernels.</title><path d="M918.0 307.6 L901.0 384.84" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<g><title>#24 → #36: 2 kernels. #36 → #24: 3 kernels.</title><path d="M918.0 307.6 L935.0 394.36" fill="none" stroke="#656861" stroke-width="1.45" stroke-opacity="0.7"/>
+</g>
+<circle cx="45.0" cy="100.0" r="5.4" fill="#176777" stroke="white" stroke-width="1.7"><title>38 × 38 · depths (0, 0)</title></circle>
+<circle cx="169.0" cy="84.0" r="5.4" fill="#a2562c" stroke="white" stroke-width="1.7"><title>11 × 38 · depths (1, 0)</title></circle>
+<circle cx="124.33" cy="153.49" r="5.4" fill="#a2562c" stroke="white" stroke-width="1.7"><title>11 × 11 · depths (1, 1)</title></circle>
+<circle cx="169.0" cy="166.0" r="5.4" fill="#a2562c" stroke="white" stroke-width="1.7"><title>11 × 28 · depths (1, 1)</title></circle>
+<circle cx="213.67" cy="178.51" r="5.4" fill="#a2562c" stroke="white" stroke-width="1.7"><title>11 × 30 · depths (1, 1)</title></circle>
+<circle cx="395.0" cy="79.0" r="5.4" fill="#855279" stroke="white" stroke-width="1.7"><title>31 + 19u × 38 · depths (2, 0)</title></circle>
+<circle cx="310.67" cy="137.39" r="5.4" fill="#855279" stroke="white" stroke-width="1.7"><title>31 + 19u × 11 · depths (2, 1)</title></circle>
+<circle cx="395.0" cy="161.0" r="5.4" fill="#855279" stroke="white" stroke-width="1.7"><title>31 + 19u × 28 · depths (2, 1)</title></circle>
+<circle cx="479.33" cy="184.61" r="5.4" fill="#855279" stroke="white" stroke-width="1.7"><title>31 + 19u × 30 · depths (2, 1)</title></circle>
+<circle cx="289.58" cy="213.48" r="5.4" fill="#855279" stroke="white" stroke-width="1.7"><title>31 + 19u × 31 + 19u · depths (2, 2)</title></circle>
+<circle cx="331.75" cy="225.29" r="5.4" fill="#855279" stroke="white" stroke-width="1.7"><title>31 + 19u × 31 + 28u · depths (2, 2)</title></circle>
+<circle cx="373.92" cy="237.1" r="5.4" fill="#855279" stroke="white" stroke-width="1.7"><title>31 + 19u × 5 + 5u · depths (2, 2)</title></circle>
+<circle cx="416.08" cy="248.9" r="5.4" fill="#855279" stroke="white" stroke-width="1.7"><title>31 + 19u × 5 + 42u · depths (2, 2)</title></circle>
+<circle cx="458.25" cy="260.71" r="5.4" fill="#855279" stroke="white" stroke-width="1.7"><title>31 + 19u × 32 + 6u · depths (2, 2)</title></circle>
+<circle cx="500.42" cy="272.52" r="5.4" fill="#855279" stroke="white" stroke-width="1.7"><title>31 + 19u × 32 + 41u · depths (2, 2)</title></circle>
+<circle cx="748.0" cy="96.0" r="5.4" fill="#4e708f" stroke="white" stroke-width="1.7"><title>6 + 41u × 38 · depths (3, 0)</title></circle>
+<circle cx="612.0" cy="139.92" r="5.4" fill="#4e708f" stroke="white" stroke-width="1.7"><title>6 + 41u × 11 · depths (3, 1)</title></circle>
+<circle cx="748.0" cy="178.0" r="5.4" fill="#4e708f" stroke="white" stroke-width="1.7"><title>6 + 41u × 28 · depths (3, 1)</title></circle>
+<circle cx="884.0" cy="216.08" r="5.4" fill="#4e708f" stroke="white" stroke-width="1.7"><title>6 + 41u × 30 · depths (3, 1)</title></circle>
+<circle cx="578.0" cy="212.4" r="5.4" fill="#4e708f" stroke="white" stroke-width="1.7"><title>6 + 41u × 31 + 19u · depths (3, 2)</title></circle>
+<circle cx="646.0" cy="231.44" r="5.4" fill="#4e708f" stroke="white" stroke-width="1.7"><title>6 + 41u × 31 + 28u · depths (3, 2)</title></circle>
+<circle cx="714.0" cy="250.48" r="5.4" fill="#4e708f" stroke="white" stroke-width="1.7"><title>6 + 41u × 5 + 5u · depths (3, 2)</title></circle>
+<circle cx="782.0" cy="269.52" r="5.4" fill="#4e708f" stroke="white" stroke-width="1.7"><title>6 + 41u × 5 + 42u · depths (3, 2)</title></circle>
+<circle cx="850.0" cy="288.56" r="5.4" fill="#4e708f" stroke="white" stroke-width="1.7"><title>6 + 41u × 32 + 6u · depths (3, 2)</title></circle>
+<circle cx="918.0" cy="307.6" r="5.4" fill="#4e708f" stroke="white" stroke-width="1.7"><title>6 + 41u × 32 + 41u · depths (3, 2)</title></circle>
+<circle cx="561.0" cy="289.64" r="5.4" fill="#4e708f" stroke="white" stroke-width="1.7"><title>6 + 41u × 6 + 41u · depths (3, 3)</title></circle>
+<circle cx="595.0" cy="299.16" r="5.4" fill="#4e708f" stroke="white" stroke-width="1.7"><title>6 + 41u × 40 + 31u · depths (3, 3)</title></circle>
+<circle cx="629.0" cy="308.68" r="5.4" fill="#4e708f" stroke="white" stroke-width="1.7"><title>6 + 41u × 6 + 6u · depths (3, 3)</title></circle>
+<circle cx="663.0" cy="318.2" r="5.4" fill="#4e708f" stroke="white" stroke-width="1.7"><title>6 + 41u × 40 + 16u · depths (3, 3)</title></circle>
+<circle cx="697.0" cy="327.72" r="5.4" fill="#4e708f" stroke="white" stroke-width="1.7"><title>6 + 41u × 25 + 11u · depths (3, 3)</title></circle>
+<circle cx="731.0" cy="337.24" r="5.4" fill="#4e708f" stroke="white" stroke-width="1.7"><title>6 + 41u × 27 + 25u · depths (3, 3)</title></circle>
+<circle cx="765.0" cy="346.76" r="5.4" fill="#4e708f" stroke="white" stroke-width="1.7"><title>6 + 41u × 25 + 36u · depths (3, 3)</title></circle>
+<circle cx="799.0" cy="356.28" r="5.4" fill="#4e708f" stroke="white" stroke-width="1.7"><title>6 + 41u × 27 + 22u · depths (3, 3)</title></circle>
+<circle cx="833.0" cy="365.8" r="5.4" fill="#4e708f" stroke="white" stroke-width="1.7"><title>6 + 41u × 42u · depths (3, 3)</title></circle>
+<circle cx="867.0" cy="375.32" r="5.4" fill="#4e708f" stroke="white" stroke-width="1.7"><title>6 + 41u × 32 + 15u · depths (3, 3)</title></circle>
+<circle cx="901.0" cy="384.84" r="5.4" fill="#4e708f" stroke="white" stroke-width="1.7"><title>6 + 41u × 5u · depths (3, 3)</title></circle>
+<circle cx="935.0" cy="394.36" r="5.4" fill="#4e708f" stroke="white" stroke-width="1.7"><title>6 + 41u × 32 + 32u · depths (3, 3)</title></circle>
+</svg>

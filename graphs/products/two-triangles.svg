@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 390" width="600" height="390" role="img" aria-labelledby="title desc">
+<title id="title">Two copies of a volcano</title><desc id="desc">Each column is the nine-vertex volcano with a triangular crater. The horizontal edges identify matching second-factor curves across the two copies. Solid teal edges change the first factor. Dashed plum edges change the second factor.</desc>
+<text x="39.00" y="35.00" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="16">j₂</text>
+<text x="85.00" y="35.00" text-anchor="middle" fill="#087083" font-family="Georgia,serif" font-size="16">j₁</text>
+<text x="167.00" y="35.00" text-anchor="middle" fill="#087083" font-family="Georgia,serif" font-size="14">14</text>
+<text x="460.00" y="35.00" text-anchor="middle" fill="#087083" font-family="Georgia,serif" font-size="14">188</text>
+<text x="39.00" y="83.00" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="14">141</text>
+<text x="39.00" y="116.38" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="14">286</text>
+<text x="39.00" y="149.75" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="14">293</text>
+<text x="39.00" y="183.12" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="14">127</text>
+<text x="39.00" y="216.50" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="14">381</text>
+<text x="39.00" y="249.88" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="14">153</text>
+<text x="39.00" y="283.25" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="14">6</text>
+<text x="39.00" y="316.62" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="14">455</text>
+<text x="39.00" y="350.00" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="14">316</text>
+<path d="M167.00,111.38 L460.00,111.38" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.00,211.50 L460.00,211.50" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.00,311.62 L460.00,311.62" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.00,78.00 L460.00,78.00" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.00,144.75 L460.00,144.75" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.00,178.12 L460.00,178.12" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.00,244.88 L460.00,244.88" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.00,278.25 L460.00,278.25" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.00,345.00 L460.00,345.00" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.00,111.38 C118.50,135.41 118.50,187.47 167.00,211.50" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M460.00,111.38 C508.50,135.41 508.50,187.47 460.00,211.50" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.00,111.38 C105.00,159.44 105.00,263.56 167.00,311.62" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M460.00,111.38 C522.00,159.44 522.00,263.56 460.00,311.62" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.00,111.38 L167.00,78.00" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M460.00,111.38 L460.00,78.00" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.00,111.38 L167.00,144.75" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M460.00,111.38 L460.00,144.75" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.00,211.50 C118.50,235.53 118.50,287.60 167.00,311.62" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M460.00,211.50 C508.50,235.53 508.50,287.60 460.00,311.62" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.00,211.50 L167.00,178.12" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M460.00,211.50 L460.00,178.12" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.00,211.50 L167.00,244.88" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M460.00,211.50 L460.00,244.88" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.00,311.62 L167.00,278.25" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M460.00,311.62 L460.00,278.25" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.00,311.62 L167.00,345.00" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M460.00,311.62 L460.00,345.00" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="167.00" cy="111.38" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="167.00" cy="211.50" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="167.00" cy="311.62" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="167.00" cy="78.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="167.00" cy="144.75" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="167.00" cy="178.12" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="167.00" cy="244.88" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="167.00" cy="278.25" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="167.00" cy="345.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="460.00" cy="111.38" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="460.00" cy="211.50" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="460.00" cy="311.62" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="460.00" cy="78.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="460.00" cy="144.75" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="460.00" cy="178.12" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="460.00" cy="244.88" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="460.00" cy="278.25" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="460.00" cy="345.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+</svg>

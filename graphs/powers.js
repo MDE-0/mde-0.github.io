@@ -3,6 +3,8 @@
 window.ISOGENY_POWER_EXAMPLES = [
   {
     id: "power-f11-n2-cycle",
+    explanation: "The abvar-isog-inverse computation follows the two prime ideals above 3 in the CM field of discriminant −8. Their action on the determinant class gives the cycle. The layout was drawn for this gallery.",
+    credit: {label: "Source data · abvar-isog-inverse", url: "graphs/powers/elliptic-powers.json"},
     title: "One vertex and eight loops",
     label: "E² over 𝔽11",
     field: 11,
@@ -24,6 +26,8 @@ window.ISOGENY_POWER_EXAMPLES = [
   },
   {
     id: "power-f41-n3-cycle",
+    explanation: "The abvar-isog-inverse computation follows the two prime ideals above 3 in the CM field of discriminant −20. Their action on the determinant class gives the cycle. The layout was drawn for this gallery.",
+    credit: {label: "Source data · abvar-isog-inverse", url: "graphs/powers/elliptic-powers.json"},
     title: "A two-vertex cycle",
     label: "E³ over 𝔽41",
     field: 41,
@@ -45,6 +49,8 @@ window.ISOGENY_POWER_EXAMPLES = [
   },
   {
     id: "power-f101-n2-cycle",
+    explanation: "The abvar-isog-inverse computation follows the two prime ideals above 3 in the CM field of discriminant −23. Their action on the determinant class gives the cycle. The layout was drawn for this gallery.",
+    credit: {label: "Source data · abvar-isog-inverse", url: "graphs/powers/elliptic-powers.json"},
     title: "A triangle of surfaces",
     label: "E² over 𝔽101",
     field: 101,
@@ -66,6 +72,8 @@ window.ISOGENY_POWER_EXAMPLES = [
   },
   {
     id: "power-f23-n3-cycle",
+    explanation: "The abvar-isog-inverse computation follows the two prime ideals above 3 in the CM field of discriminant −56. Their action on the determinant class gives the cycle. The layout was drawn for this gallery.",
+    credit: {label: "Source data · abvar-isog-inverse", url: "graphs/powers/elliptic-powers.json"},
     title: "A four-vertex cycle",
     label: "E³ over 𝔽23",
     field: 23,
@@ -87,6 +95,8 @@ window.ISOGENY_POWER_EXAMPLES = [
   },
   {
     id: "power-f197-n4-cycle",
+    explanation: "The abvar-isog-inverse computation follows the two prime ideals above 3 in the CM field of discriminant −47. Their action on the determinant class gives the cycle. The layout was drawn for this gallery.",
+    credit: {label: "Source data · abvar-isog-inverse", url: "graphs/powers/elliptic-powers.json"},
     title: "A five-vertex cycle",
     label: "E⁴ over 𝔽197",
     field: 197,
@@ -108,6 +118,8 @@ window.ISOGENY_POWER_EXAMPLES = [
   },
   {
     id: "power-f293-n5-cycle",
+    explanation: "The abvar-isog-inverse computation follows the two prime ideals above 3 in the CM field of discriminant −71. Their action on the determinant class gives the cycle. The layout was drawn for this gallery.",
+    credit: {label: "Source data · abvar-isog-inverse", url: "graphs/powers/elliptic-powers.json"},
     title: "A seven-vertex cycle",
     label: "E⁵ over 𝔽293",
     field: 293,
@@ -129,6 +141,8 @@ window.ISOGENY_POWER_EXAMPLES = [
   },
   {
     id: "power-f7-n2-path",
+    explanation: "The abvar-isog-inverse computation counts Frobenius-stable lines in the 2-torsion. For CM discriminant −3, the extra units identify the three determinant choices at the last profile. The layout was drawn for this gallery.",
+    credit: {label: "Source data · abvar-isog-inverse", url: "graphs/powers/elliptic-powers.json"},
     title: "A path through E²",
     label: "E² over 𝔽7",
     field: 7,
@@ -150,6 +164,8 @@ window.ISOGENY_POWER_EXAMPLES = [
   },
   {
     id: "power-f7-n3-path",
+    explanation: "The abvar-isog-inverse computation counts Frobenius-stable lines in the 2-torsion. For CM discriminant −3, the extra units identify the three determinant choices at the last profile. The layout was drawn for this gallery.",
+    credit: {label: "Source data · abvar-isog-inverse", url: "graphs/powers/elliptic-powers.json"},
     title: "A path through E³",
     label: "E³ over 𝔽7",
     field: 7,
@@ -171,6 +187,8 @@ window.ISOGENY_POWER_EXAMPLES = [
   },
   {
     id: "power-f7-n4-path",
+    explanation: "The abvar-isog-inverse computation counts Frobenius-stable lines in the 2-torsion. For CM discriminant −3, the extra units identify the three determinant choices at the last profile. The layout was drawn for this gallery.",
+    credit: {label: "Source data · abvar-isog-inverse", url: "graphs/powers/elliptic-powers.json"},
     title: "A path through E⁴",
     label: "E⁴ over 𝔽7",
     field: 7,
@@ -192,6 +210,8 @@ window.ISOGENY_POWER_EXAMPLES = [
   },
   {
     id: "power-f47-n2-branch",
+    explanation: "The abvar-isog-inverse computation counts Frobenius-stable lines in the 2-torsion. For CM discriminant −11, three distinct determinant classes occur at the last profile. The layout was drawn for this gallery.",
+    credit: {label: "Source data · abvar-isog-inverse", url: "graphs/powers/elliptic-powers.json"},
     title: "Three branches from E²",
     label: "E² over 𝔽47",
     field: 47,
@@ -213,6 +233,8 @@ window.ISOGENY_POWER_EXAMPLES = [
   },
   {
     id: "power-f47-n3-branch",
+    explanation: "The abvar-isog-inverse computation counts Frobenius-stable lines in the 2-torsion. For CM discriminant −11, three distinct determinant classes occur at the last profile. The layout was drawn for this gallery.",
+    credit: {label: "Source data · abvar-isog-inverse", url: "graphs/powers/elliptic-powers.json"},
     title: "Three branches from E³",
     label: "E³ over 𝔽47",
     field: 47,
@@ -234,6 +256,8 @@ window.ISOGENY_POWER_EXAMPLES = [
   },
   {
     id: "power-f47-n4-branch",
+    explanation: "The abvar-isog-inverse computation counts Frobenius-stable lines in the 2-torsion. For CM discriminant −11, three distinct determinant classes occur at the last profile. The layout was drawn for this gallery.",
+    credit: {label: "Source data · abvar-isog-inverse", url: "graphs/powers/elliptic-powers.json"},
     title: "Three branches from E⁴",
     label: "E⁴ over 𝔽47",
     field: 47,
@@ -254,3 +278,79 @@ window.ISOGENY_POWER_EXAMPLES = [
     layerNames: ["0 depth-one summands", "1 depth-one summand", "2 depth-one summands", "3 depth-one summands", "4 depth-one summands"]
   }
 ];
+
+// Finite-field companions, with elliptic factors computed from Phi_2.
+window.ISOGENY_POWER_EXAMPLES.push(
+  {
+    id: "power-f41-ramified",
+    title: "Two crater classes over 𝔽₄₁",
+    field: 41,
+    dimension: 2,
+    ell: 2,
+    traces: [2],
+    traceLabel: "Elliptic trace",
+    summary: "At E², twelve rational kernels descend and three reach the other crater class. The numbers beside each arrowhead count kernels going towards it.",
+    explanation: "Max Kortge’s AustMS talk features the elliptic crater with j = 11 and 39. Here E has equation y² = x³ + x + 11 and trace 2. Keeping this Frobenius and its rational order-two kernels gives eight surface classes. Vertex labels list the j-invariants of the two elliptic factors. These diagrams independently implement the conductor-pair description studied by Alexandru Ghitza, Dhruv Gupta and Max Kortge.",
+    credit: {"label": "Max Kortge · related AustMS slides", "url": "https://mkor.je/files/austms-2026.pdf#page=47"},
+    methodLink: {"label": "Reproduce the finite-field graphs (Python)", "url": "graphs/powers/finite-surfaces.py"},
+    viewBox: [0, 0, 500, 285],
+    nodes: [[146, 43, 0], [354, 43, 0], [146, 133, 1], [354, 133, 1], [83, 230, 1], [195, 230, 1], [305, 230, 1], [417, 230, 1]],
+    nodeLabels: ["11 × 11", "11 × 39", "20 × 11", "20 × 39", "20 × 20", "20 × 21", "20 × 9", "20 × 17"],
+    nodeDetails: ["Conductor depths (0, 0). The elliptic factors have j-invariants 11 and 11.", "Conductor depths (0, 0). The elliptic factors have j-invariants 11 and 39.", "Conductor depths (1, 0). The elliptic factors have j-invariants 20 and 11.", "Conductor depths (1, 0). The elliptic factors have j-invariants 20 and 39.", "Conductor depths (1, 1). The elliptic factors have j-invariants 20 and 20.", "Conductor depths (1, 1). The elliptic factors have j-invariants 20 and 21.", "Conductor depths (1, 1). The elliptic factors have j-invariants 20 and 9.", "Conductor depths (1, 1). The elliptic factors have j-invariants 20 and 17."],
+    edges: [[0, 1, 3], [0, 2, 12], [1, 0, 3], [1, 3, 12], [2, 0, 1], [2, 3, 2], [2, 4, 2], [2, 5, 2], [3, 1, 1], [3, 2, 2], [3, 6, 2], [3, 7, 2], [4, 2, 3], [5, 2, 3], [6, 3, 3], [7, 3, 3]],
+    image: "graphs/powers/power-f41-ramified.svg",
+    imageAlt: "Two crater classes over 𝔽₄₁. The 8 unpolarised surface classes are connected by rational degree-two isogenies.",
+    figureLinkLabel: "Open diagram",
+    legendTitle: "Maximum conductor depth",
+    layerColors: ["#176777", "#a2562c"],
+    layerNames: ["Maximum conductor depth 0", "Maximum conductor depth 1"]
+  },
+  {
+    id: "power-f1681-ramified",
+    title: "A second floor over 𝔽₄₁²",
+    field: 1681,
+    dimension: 2,
+    ell: 2,
+    traces: [-78],
+    traceLabel: "Elliptic trace",
+    summary: "A second conductor depth becomes accessible after extending the field. The eight classes over 𝔽₄₁ sit in slices a = 0 and a = 1. The new slice adds fourteen.",
+    explanation: "Over the quadratic extension, the same curve y² = x³ + x + 11 has elliptic trace −78 and its Frobenius order has conductor 4. This gives 22 rational surface classes. Max Kortge’s slide 14 uses geometric isomorphism classes admitting models over 𝔽₄₁ and includes arrows defined over extensions. These diagrams independently implement the conductor-pair description studied by Alexandru Ghitza, Dhruv Gupta and Max Kortge.",
+    credit: {"label": "Max Kortge · related AustMS slides", "url": "https://mkor.je/files/austms-2026.pdf#page=47"},
+    methodLink: {"label": "Reproduce the finite-field graphs (Python)", "url": "graphs/powers/finite-surfaces.py"},
+    viewBox: [0, 0, 755, 330],
+    nodes: [[38.5, 76.42, 0], [85.5, 89.58, 0], [198.0, 58.56, 1], [294.0, 85.44, 1], [174.0, 130.84, 1], [222.0, 144.28, 1], [270.0, 157.72, 1], [318.0, 171.16, 1], [466.0, 64.92, 2], [638.0, 113.08, 2], [423.0, 131.88, 2], [509.0, 155.96, 2], [595.0, 180.04, 2], [681.0, 204.12, 2], [401.5, 204.86, 2], [444.5, 216.9, 2], [487.5, 228.94, 2], [530.5, 240.98, 2], [573.5, 253.02, 2], [616.5, 265.06, 2], [659.5, 277.1, 2], [702.5, 289.14, 2]],
+    nodeLabels: ["11 × 11", "11 × 39", "20 × 11", "20 × 39", "20 × 20", "20 × 21", "20 × 9", "20 × 17", "38 + 3u × 11", "38 + 3u × 39", "38 + 3u × 20", "38 + 3u × 21", "38 + 3u × 9", "38 + 3u × 17", "38 + 3u × 38 + 3u", "38 + 3u × 38 + 38u", "38 + 3u × 32 + 6u", "38 + 3u × 32 + 35u", "38 + 3u × 33 + 9u", "38 + 3u × 33 + 32u", "38 + 3u × 7 + 16u", "38 + 3u × 7 + 25u"],
+    nodeDetails: ["Conductor depths (0, 0). The elliptic factors have j-invariants 11 and 11. Field basis u² = 3.", "Conductor depths (0, 0). The elliptic factors have j-invariants 11 and 39. Field basis u² = 3.", "Conductor depths (1, 0). The elliptic factors have j-invariants 20 and 11. Field basis u² = 3.", "Conductor depths (1, 0). The elliptic factors have j-invariants 20 and 39. Field basis u² = 3.", "Conductor depths (1, 1). The elliptic factors have j-invariants 20 and 20. Field basis u² = 3.", "Conductor depths (1, 1). The elliptic factors have j-invariants 20 and 21. Field basis u² = 3.", "Conductor depths (1, 1). The elliptic factors have j-invariants 20 and 9. Field basis u² = 3.", "Conductor depths (1, 1). The elliptic factors have j-invariants 20 and 17. Field basis u² = 3.", "Conductor depths (2, 0). The elliptic factors have j-invariants 38 + 3u and 11. Field basis u² = 3.", "Conductor depths (2, 0). The elliptic factors have j-invariants 38 + 3u and 39. Field basis u² = 3.", "Conductor depths (2, 1). The elliptic factors have j-invariants 38 + 3u and 20. Field basis u² = 3.", "Conductor depths (2, 1). The elliptic factors have j-invariants 38 + 3u and 21. Field basis u² = 3.", "Conductor depths (2, 1). The elliptic factors have j-invariants 38 + 3u and 9. Field basis u² = 3.", "Conductor depths (2, 1). The elliptic factors have j-invariants 38 + 3u and 17. Field basis u² = 3.", "Conductor depths (2, 2). The elliptic factors have j-invariants 38 + 3u and 38 + 3u. Field basis u² = 3.", "Conductor depths (2, 2). The elliptic factors have j-invariants 38 + 3u and 38 + 38u. Field basis u² = 3.", "Conductor depths (2, 2). The elliptic factors have j-invariants 38 + 3u and 32 + 6u. Field basis u² = 3.", "Conductor depths (2, 2). The elliptic factors have j-invariants 38 + 3u and 32 + 35u. Field basis u² = 3.", "Conductor depths (2, 2). The elliptic factors have j-invariants 38 + 3u and 33 + 9u. Field basis u² = 3.", "Conductor depths (2, 2). The elliptic factors have j-invariants 38 + 3u and 33 + 32u. Field basis u² = 3.", "Conductor depths (2, 2). The elliptic factors have j-invariants 38 + 3u and 7 + 16u. Field basis u² = 3.", "Conductor depths (2, 2). The elliptic factors have j-invariants 38 + 3u and 7 + 25u. Field basis u² = 3."],
+    edges: [[0, 1, 3], [0, 2, 12], [1, 0, 3], [1, 3, 12], [2, 0, 1], [2, 3, 2], [2, 4, 2], [2, 5, 2], [2, 8, 8], [3, 1, 1], [3, 2, 2], [3, 6, 2], [3, 7, 2], [3, 9, 8], [4, 2, 3], [4, 10, 12], [5, 2, 3], [5, 11, 12], [6, 3, 3], [6, 12, 12], [7, 3, 3], [7, 13, 12], [8, 2, 1], [8, 9, 2], [8, 10, 2], [8, 11, 2], [9, 3, 1], [9, 8, 2], [9, 12, 2], [9, 13, 2], [10, 4, 1], [10, 8, 2], [10, 14, 2], [10, 15, 2], [11, 5, 1], [11, 8, 2], [11, 16, 2], [11, 17, 2], [12, 6, 1], [12, 9, 2], [12, 18, 2], [12, 19, 2], [13, 7, 1], [13, 9, 2], [13, 20, 2], [13, 21, 2], [14, 10, 3], [15, 10, 3], [16, 11, 3], [17, 11, 3], [18, 12, 3], [19, 12, 3], [20, 13, 3], [21, 13, 3]],
+    image: "graphs/powers/power-f1681-ramified.svg",
+    imageAlt: "A second floor over 𝔽₄₁². The 22 unpolarised surface classes are connected by rational degree-two isogenies.",
+    figureLinkLabel: "Open diagram",
+    legendTitle: "Maximum conductor depth",
+    layerColors: ["#176777", "#a2562c", "#855279"],
+    layerNames: ["Maximum conductor depth 0", "Maximum conductor depth 1", "Maximum conductor depth 2"]
+  },
+  {
+    id: "power-f2209-inert",
+    title: "Four conductor slices over 𝔽₄₇²",
+    field: 2209,
+    dimension: 2,
+    ell: 2,
+    traces: [50],
+    traceLabel: "Elliptic trace",
+    summary: "Follow E² across four slices. Within a slice, changing the second elliptic factor can split one class into several. Moving across slices keeps that factor fixed.",
+    explanation: "Start with the three-branch surface over 𝔽₄₇ from this gallery. After quadratic extension, E has trace 50 and its Frobenius order has conductor 24. The 2-part of this conductor is 8. The four slices contain 1, 4, 10 and 22 rational surface classes, respectively. These diagrams independently implement the conductor-pair description studied by Alexandru Ghitza, Dhruv Gupta and Max Kortge.",
+    credit: {"label": "Max Kortge · related AustMS slides", "url": "https://mkor.je/files/austms-2026.pdf#page=47"},
+    methodLink: {"label": "Reproduce the finite-field graphs (Python)", "url": "graphs/powers/finite-surfaces.py"},
+    viewBox: [0, 0, 990, 435],
+    nodes: [[45.0, 100.0, 0], [169.0, 84.0, 1], [124.33, 153.49, 1], [169.0, 166.0, 1], [213.67, 178.51, 1], [395.0, 79.0, 2], [310.67, 137.39, 2], [395.0, 161.0, 2], [479.33, 184.61, 2], [289.58, 213.48, 2], [331.75, 225.29, 2], [373.92, 237.1, 2], [416.08, 248.9, 2], [458.25, 260.71, 2], [500.42, 272.52, 2], [748.0, 96.0, 3], [612.0, 139.92, 3], [748.0, 178.0, 3], [884.0, 216.08, 3], [578.0, 212.4, 3], [646.0, 231.44, 3], [714.0, 250.48, 3], [782.0, 269.52, 3], [850.0, 288.56, 3], [918.0, 307.6, 3], [561.0, 289.64, 3], [595.0, 299.16, 3], [629.0, 308.68, 3], [663.0, 318.2, 3], [697.0, 327.72, 3], [731.0, 337.24, 3], [765.0, 346.76, 3], [799.0, 356.28, 3], [833.0, 365.8, 3], [867.0, 375.32, 3], [901.0, 384.84, 3], [935.0, 394.36, 3]],
+    nodeLabels: ["38 × 38", "11 × 38", "11 × 11", "11 × 28", "11 × 30", "31 + 19u × 38", "31 + 19u × 11", "31 + 19u × 28", "31 + 19u × 30", "31 + 19u × 31 + 19u", "31 + 19u × 31 + 28u", "31 + 19u × 5 + 5u", "31 + 19u × 5 + 42u", "31 + 19u × 32 + 6u", "31 + 19u × 32 + 41u", "6 + 41u × 38", "6 + 41u × 11", "6 + 41u × 28", "6 + 41u × 30", "6 + 41u × 31 + 19u", "6 + 41u × 31 + 28u", "6 + 41u × 5 + 5u", "6 + 41u × 5 + 42u", "6 + 41u × 32 + 6u", "6 + 41u × 32 + 41u", "6 + 41u × 6 + 41u", "6 + 41u × 40 + 31u", "6 + 41u × 6 + 6u", "6 + 41u × 40 + 16u", "6 + 41u × 25 + 11u", "6 + 41u × 27 + 25u", "6 + 41u × 25 + 36u", "6 + 41u × 27 + 22u", "6 + 41u × 42u", "6 + 41u × 32 + 15u", "6 + 41u × 5u", "6 + 41u × 32 + 32u"],
+    nodeDetails: ["Conductor depths (0, 0). The elliptic factors have j-invariants 38 and 38. Field basis u² = 5.", "Conductor depths (1, 0). The elliptic factors have j-invariants 11 and 38. Field basis u² = 5.", "Conductor depths (1, 1). The elliptic factors have j-invariants 11 and 11. Field basis u² = 5.", "Conductor depths (1, 1). The elliptic factors have j-invariants 11 and 28. Field basis u² = 5.", "Conductor depths (1, 1). The elliptic factors have j-invariants 11 and 30. Field basis u² = 5.", "Conductor depths (2, 0). The elliptic factors have j-invariants 31 + 19u and 38. Field basis u² = 5.", "Conductor depths (2, 1). The elliptic factors have j-invariants 31 + 19u and 11. Field basis u² = 5.", "Conductor depths (2, 1). The elliptic factors have j-invariants 31 + 19u and 28. Field basis u² = 5.", "Conductor depths (2, 1). The elliptic factors have j-invariants 31 + 19u and 30. Field basis u² = 5.", "Conductor depths (2, 2). The elliptic factors have j-invariants 31 + 19u and 31 + 19u. Field basis u² = 5.", "Conductor depths (2, 2). The elliptic factors have j-invariants 31 + 19u and 31 + 28u. Field basis u² = 5.", "Conductor depths (2, 2). The elliptic factors have j-invariants 31 + 19u and 5 + 5u. Field basis u² = 5.", "Conductor depths (2, 2). The elliptic factors have j-invariants 31 + 19u and 5 + 42u. Field basis u² = 5.", "Conductor depths (2, 2). The elliptic factors have j-invariants 31 + 19u and 32 + 6u. Field basis u² = 5.", "Conductor depths (2, 2). The elliptic factors have j-invariants 31 + 19u and 32 + 41u. Field basis u² = 5.", "Conductor depths (3, 0). The elliptic factors have j-invariants 6 + 41u and 38. Field basis u² = 5.", "Conductor depths (3, 1). The elliptic factors have j-invariants 6 + 41u and 11. Field basis u² = 5.", "Conductor depths (3, 1). The elliptic factors have j-invariants 6 + 41u and 28. Field basis u² = 5.", "Conductor depths (3, 1). The elliptic factors have j-invariants 6 + 41u and 30. Field basis u² = 5.", "Conductor depths (3, 2). The elliptic factors have j-invariants 6 + 41u and 31 + 19u. Field basis u² = 5.", "Conductor depths (3, 2). The elliptic factors have j-invariants 6 + 41u and 31 + 28u. Field basis u² = 5.", "Conductor depths (3, 2). The elliptic factors have j-invariants 6 + 41u and 5 + 5u. Field basis u² = 5.", "Conductor depths (3, 2). The elliptic factors have j-invariants 6 + 41u and 5 + 42u. Field basis u² = 5.", "Conductor depths (3, 2). The elliptic factors have j-invariants 6 + 41u and 32 + 6u. Field basis u² = 5.", "Conductor depths (3, 2). The elliptic factors have j-invariants 6 + 41u and 32 + 41u. Field basis u² = 5.", "Conductor depths (3, 3). The elliptic factors have j-invariants 6 + 41u and 6 + 41u. Field basis u² = 5.", "Conductor depths (3, 3). The elliptic factors have j-invariants 6 + 41u and 40 + 31u. Field basis u² = 5.", "Conductor depths (3, 3). The elliptic factors have j-invariants 6 + 41u and 6 + 6u. Field basis u² = 5.", "Conductor depths (3, 3). The elliptic factors have j-invariants 6 + 41u and 40 + 16u. Field basis u² = 5.", "Conductor depths (3, 3). The elliptic factors have j-invariants 6 + 41u and 25 + 11u. Field basis u² = 5.", "Conductor depths (3, 3). The elliptic factors have j-invariants 6 + 41u and 27 + 25u. Field basis u² = 5.", "Conductor depths (3, 3). The elliptic factors have j-invariants 6 + 41u and 25 + 36u. Field basis u² = 5.", "Conductor depths (3, 3). The elliptic factors have j-invariants 6 + 41u and 27 + 22u. Field basis u² = 5.", "Conductor depths (3, 3). The elliptic factors have j-invariants 6 + 41u and 42u. Field basis u² = 5.", "Conductor depths (3, 3). The elliptic factors have j-invariants 6 + 41u and 32 + 15u. Field basis u² = 5.", "Conductor depths (3, 3). The elliptic factors have j-invariants 6 + 41u and 5u. Field basis u² = 5.", "Conductor depths (3, 3). The elliptic factors have j-invariants 6 + 41u and 32 + 32u. Field basis u² = 5."],
+    edges: [[0, 1, 15], [1, 0, 1], [1, 2, 2], [1, 3, 2], [1, 4, 2], [1, 5, 8], [2, 1, 3], [2, 6, 12], [3, 1, 3], [3, 7, 12], [4, 1, 3], [4, 8, 12], [5, 1, 1], [5, 6, 2], [5, 7, 2], [5, 8, 2], [5, 15, 8], [6, 2, 1], [6, 5, 2], [6, 9, 2], [6, 10, 2], [6, 16, 8], [7, 3, 1], [7, 5, 2], [7, 11, 2], [7, 12, 2], [7, 17, 8], [8, 4, 1], [8, 5, 2], [8, 13, 2], [8, 14, 2], [8, 18, 8], [9, 6, 3], [9, 19, 12], [10, 6, 3], [10, 20, 12], [11, 7, 3], [11, 21, 12], [12, 7, 3], [12, 22, 12], [13, 8, 3], [13, 23, 12], [14, 8, 3], [14, 24, 12], [15, 5, 1], [15, 16, 2], [15, 17, 2], [15, 18, 2], [16, 6, 1], [16, 15, 2], [16, 19, 2], [16, 20, 2], [17, 7, 1], [17, 15, 2], [17, 21, 2], [17, 22, 2], [18, 8, 1], [18, 15, 2], [18, 23, 2], [18, 24, 2], [19, 9, 1], [19, 16, 2], [19, 25, 2], [19, 26, 2], [20, 10, 1], [20, 16, 2], [20, 27, 2], [20, 28, 2], [21, 11, 1], [21, 17, 2], [21, 29, 2], [21, 30, 2], [22, 12, 1], [22, 17, 2], [22, 31, 2], [22, 32, 2], [23, 13, 1], [23, 18, 2], [23, 33, 2], [23, 34, 2], [24, 14, 1], [24, 18, 2], [24, 35, 2], [24, 36, 2], [25, 19, 3], [26, 19, 3], [27, 20, 3], [28, 20, 3], [29, 21, 3], [30, 21, 3], [31, 22, 3], [32, 22, 3], [33, 23, 3], [34, 23, 3], [35, 24, 3], [36, 24, 3]],
+    image: "graphs/powers/power-f2209-inert.svg",
+    imageAlt: "Four conductor slices over 𝔽₄₇². The 37 unpolarised surface classes are connected by rational degree-two isogenies.",
+    figureLinkLabel: "Open diagram",
+    legendTitle: "Maximum conductor depth",
+    layerColors: ["#176777", "#a2562c", "#855279", "#4e708f"],
+    layerNames: ["Maximum conductor depth 0", "Maximum conductor depth 1", "Maximum conductor depth 2", "Maximum conductor depth 3"]
+  }
+);
