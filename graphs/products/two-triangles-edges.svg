@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 365" width="740" height="365" role="img" aria-labelledby="t d">
+<title id="t">Nine edges</title>
+<desc id="d">Fix the second curve to see an edge between the two first-factor classes. Nine such edges sit at the vertices of the larger volcano. Solid teal edges change the first curve and dashed plum edges change the second.</desc>
+<line x1="351.2" y1="146" x2="169.2" y2="226" stroke="#93456b" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="351.2" y1="146" x2="531.2" y2="236" stroke="#93456b" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="351.2" y1="146" x2="235.2" y2="57" stroke="#93456b" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="351.2" y1="146" x2="463.2" y2="50" stroke="#93456b" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="169.2" y1="226" x2="531.2" y2="236" stroke="#93456b" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="169.2" y1="226" x2="42.2" y2="171" stroke="#93456b" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="169.2" y1="226" x2="114.2" y2="312" stroke="#93456b" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="531.2" y1="236" x2="657.2" y2="173" stroke="#93456b" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="531.2" y1="236" x2="591.2" y2="315" stroke="#93456b" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="388.8" y1="154" x2="206.8" y2="234" stroke="#93456b" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="388.8" y1="154" x2="568.8" y2="244" stroke="#93456b" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="388.8" y1="154" x2="272.8" y2="65" stroke="#93456b" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="388.8" y1="154" x2="500.8" y2="58" stroke="#93456b" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="206.8" y1="234" x2="568.8" y2="244" stroke="#93456b" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="206.8" y1="234" x2="79.8" y2="179" stroke="#93456b" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="206.8" y1="234" x2="151.8" y2="320" stroke="#93456b" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="568.8" y1="244" x2="694.8" y2="181" stroke="#93456b" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="568.8" y1="244" x2="628.8" y2="323" stroke="#93456b" stroke-opacity="0.57" stroke-width="1.55" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="351.2" y1="146" x2="388.8" y2="154" stroke="#087083" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round"/>
+<line x1="169.2" y1="226" x2="206.8" y2="234" stroke="#087083" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round"/>
+<line x1="531.2" y1="236" x2="568.8" y2="244" stroke="#087083" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round"/>
+<line x1="235.2" y1="57" x2="272.8" y2="65" stroke="#087083" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round"/>
+<line x1="463.2" y1="50" x2="500.8" y2="58" stroke="#087083" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round"/>
+<line x1="42.2" y1="171" x2="79.8" y2="179" stroke="#087083" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round"/>
+<line x1="114.2" y1="312" x2="151.8" y2="320" stroke="#087083" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round"/>
+<line x1="657.2" y1="173" x2="694.8" y2="181" stroke="#087083" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round"/>
+<line x1="591.2" y1="315" x2="628.8" y2="323" stroke="#087083" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round"/>
+<circle cx="351.2" cy="146" r="4.1" stroke="#087083" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="169.2" cy="226" r="4.1" stroke="#087083" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="531.2" cy="236" r="4.1" stroke="#087083" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="235.2" cy="57" r="4.1" stroke="#087083" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="463.2" cy="50" r="4.1" stroke="#087083" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="42.2" cy="171" r="4.1" stroke="#087083" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="114.2" cy="312" r="4.1" stroke="#087083" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="657.2" cy="173" r="4.1" stroke="#087083" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="591.2" cy="315" r="4.1" stroke="#087083" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="388.8" cy="154" r="4.1" stroke="#087083" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="206.8" cy="234" r="4.1" stroke="#087083" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="568.8" cy="244" r="4.1" stroke="#087083" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="272.8" cy="65" r="4.1" stroke="#087083" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="500.8" cy="58" r="4.1" stroke="#087083" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="79.8" cy="179" r="4.1" stroke="#087083" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="151.8" cy="320" r="4.1" stroke="#087083" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="694.8" cy="181" r="4.1" stroke="#087083" stroke-width="1.6" fill="#fffdf8"/>
+<circle cx="628.8" cy="323" r="4.1" stroke="#087083" stroke-width="1.6" fill="#fffdf8"/>
+<text x="370" y="119" fill="#93456b" stroke="#fffdf8" stroke-width="4" stroke-linejoin="round" paint-order="stroke" text-anchor="middle" font-family="Georgia,serif" font-size="17">j₂ = 286</text>
+<text x="188" y="195" fill="#93456b" stroke="#fffdf8" stroke-width="4" stroke-linejoin="round" paint-order="stroke" text-anchor="middle" font-family="Georgia,serif" font-size="17">j₂ = 381</text>
+<text x="550" y="206" fill="#93456b" stroke="#fffdf8" stroke-width="4" stroke-linejoin="round" paint-order="stroke" text-anchor="middle" font-family="Georgia,serif" font-size="17">j₂ = 455</text>
+<text x="248" y="31" fill="#93456b" stroke="#fffdf8" stroke-width="4" stroke-linejoin="round" paint-order="stroke" text-anchor="middle" font-family="Georgia,serif" font-size="17">j₂ = 141</text>
+<text x="486" y="24" fill="#93456b" stroke="#fffdf8" stroke-width="4" stroke-linejoin="round" paint-order="stroke" text-anchor="middle" font-family="Georgia,serif" font-size="17">j₂ = 293</text>
+<text x="59" y="144" fill="#93456b" stroke="#fffdf8" stroke-width="4" stroke-linejoin="round" paint-order="stroke" text-anchor="middle" font-family="Georgia,serif" font-size="17">j₂ = 127</text>
+<text x="129" y="348" fill="#93456b" stroke="#fffdf8" stroke-width="4" stroke-linejoin="round" paint-order="stroke" text-anchor="middle" font-family="Georgia,serif" font-size="17">j₂ = 153</text>
+<text x="676" y="146" fill="#93456b" stroke="#fffdf8" stroke-width="4" stroke-linejoin="round" paint-order="stroke" text-anchor="middle" font-family="Georgia,serif" font-size="17">j₂ = 6</text>
+<text x="616" y="351" fill="#93456b" stroke="#fffdf8" stroke-width="4" stroke-linejoin="round" paint-order="stroke" text-anchor="middle" font-family="Georgia,serif" font-size="17">j₂ = 316</text>
+</svg>
