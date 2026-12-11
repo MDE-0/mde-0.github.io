@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 156" width="240" height="156" role="img" aria-labelledby="title desc">
+<title id="title">Second elliptic factor</title><desc id="desc">Elliptic curves with Frobenius trace 2 over the field with 463 elements, joined by degree-3 isogenies. Labels are j-invariants.</desc>
+<path d="M51.00,78.00 L189.00,78.00" fill="none" stroke="#93456b" stroke-width="1.6" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="51.00" cy="78.00" r="12" fill="#fff" stroke="#93456b" stroke-width="1.5"/>
+<text x="51.00" y="81.80" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="12">62</text>
+<circle cx="189.00" cy="78.00" r="12" fill="#fff" stroke="#93456b" stroke-width="1.5"/>
+<text x="189.00" y="81.80" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="12">267</text>
+</svg>

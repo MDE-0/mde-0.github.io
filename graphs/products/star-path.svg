@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 390" width="600" height="390" role="img" aria-labelledby="title desc">
+<title id="title">Three copies of a star</title><desc id="desc">Each row contains the four-spoke star of the first factor. The middle row carries the second factor’s pair of loops. These fifteen products form the unglued comparison for the 615-vertex example. Solid teal edges change the first factor. Dashed plum edges change the second factor.</desc>
+<text x="39.00" y="35.00" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="16">j₂</text>
+<text x="85.00" y="35.00" text-anchor="middle" fill="#087083" font-family="Georgia,serif" font-size="16">j₁</text>
+<text x="120.00" y="35.00" text-anchor="middle" fill="#087083" font-family="Georgia,serif" font-size="14">33</text>
+<text x="222.25" y="35.00" text-anchor="middle" fill="#087083" font-family="Georgia,serif" font-size="14">35</text>
+<text x="324.50" y="35.00" text-anchor="middle" fill="#087083" font-family="Georgia,serif" font-size="14">42</text>
+<text x="426.75" y="35.00" text-anchor="middle" fill="#087083" font-family="Georgia,serif" font-size="14">51</text>
+<text x="529.00" y="35.00" text-anchor="middle" fill="#087083" font-family="Georgia,serif" font-size="14">57</text>
+<text x="39.00" y="87.00" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="14">21</text>
+<text x="39.00" y="203.50" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="14">62</text>
+<text x="39.00" y="320.00" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="14">48</text>
+<path d="M324.50,198.50 C273.38,156.50 171.12,156.50 120.00,198.50" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324.50,82.00 C273.38,40.00 171.12,40.00 120.00,82.00" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324.50,315.00 C273.38,273.00 171.12,273.00 120.00,315.00" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324.50,198.50 L222.25,198.50" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324.50,82.00 L222.25,82.00" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324.50,315.00 L222.25,315.00" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324.50,198.50 L426.75,198.50" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324.50,82.00 L426.75,82.00" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324.50,315.00 L426.75,315.00" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324.50,198.50 C375.62,156.50 477.88,156.50 529.00,198.50" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324.50,82.00 C375.62,40.00 477.88,40.00 529.00,82.00" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324.50,315.00 C375.62,273.00 477.88,273.00 529.00,315.00" fill="none" stroke="#087083" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324.50,198.50 L324.50,82.00" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120.00,198.50 L120.00,82.00" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M222.25,198.50 L222.25,82.00" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M426.75,198.50 L426.75,82.00" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M529.00,198.50 L529.00,82.00" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324.50,198.50 L324.50,315.00" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120.00,198.50 L120.00,315.00" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M222.25,198.50 L222.25,315.00" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M426.75,198.50 L426.75,315.00" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M529.00,198.50 L529.00,315.00" fill="none" stroke="#93456b" stroke-width="2.0" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M327.50,203.50 C363.50,234.50 320.50,244.50 325.50,202.50" fill="none" stroke="#93456b" stroke-width="1.7" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="349.50" y="228.50" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="10">×2</text>
+<path d="M123.00,203.50 C159.00,234.50 116.00,244.50 121.00,202.50" fill="none" stroke="#93456b" stroke-width="1.7" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="145.00" y="228.50" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="10">×2</text>
+<path d="M225.25,203.50 C261.25,234.50 218.25,244.50 223.25,202.50" fill="none" stroke="#93456b" stroke-width="1.7" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="247.25" y="228.50" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="10">×2</text>
+<path d="M429.75,203.50 C465.75,234.50 422.75,244.50 427.75,202.50" fill="none" stroke="#93456b" stroke-width="1.7" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="451.75" y="228.50" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="10">×2</text>
+<path d="M532.00,203.50 C568.00,234.50 525.00,244.50 530.00,202.50" fill="none" stroke="#93456b" stroke-width="1.7" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="554.00" y="228.50" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="10">×2</text>
+<circle cx="324.50" cy="198.50" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="324.50" cy="82.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="324.50" cy="315.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="120.00" cy="198.50" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="120.00" cy="82.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="120.00" cy="315.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="222.25" cy="198.50" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="222.25" cy="82.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="222.25" cy="315.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="426.75" cy="198.50" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="426.75" cy="82.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="426.75" cy="315.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="529.00" cy="198.50" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="529.00" cy="82.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+<circle cx="529.00" cy="315.00" r="6.5" fill="#fff" stroke="#305d64" stroke-width="2.2"/>
+</svg>

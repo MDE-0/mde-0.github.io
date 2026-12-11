@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 156" width="240" height="156" role="img" aria-labelledby="title desc">
+<title id="title">Second elliptic factor</title><desc id="desc">Elliptic curves with Frobenius trace 14 over the field with 67 elements, joined by degree-3 isogenies. Labels are j-invariants.</desc>
+<path d="M116.00,78.00 C90.00,32.00 150.00,32.00 124.00,78.00" fill="none" stroke="#93456b" stroke-width="1.8" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="144.00" y="57.00" text-anchor="middle" fill="#93456b" font-family="Georgia,serif" font-size="10">×2</text>
+<path d="M120.00,85.00 L48.00,85.00" fill="none" stroke="#93456b" stroke-width="1.6" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120.00,85.00 L192.00,85.00" fill="none" stroke="#93456b" stroke-width="1.6" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="120.00" cy="85.00" r="12" fill="#fff" stroke="#93456b" stroke-width="1.5"/>
+<text x="120.00" y="88.80" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="12">27</text>
+<circle cx="48.00" cy="85.00" r="12" fill="#fff" stroke="#93456b" stroke-width="1.5"/>
+<text x="48.00" y="88.80" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="12">17</text>
+<circle cx="192.00" cy="85.00" r="12" fill="#fff" stroke="#93456b" stroke-width="1.5"/>
+<text x="192.00" y="88.80" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="12">38</text>
+</svg>

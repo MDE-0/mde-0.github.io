@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 390" width="600" height="390" role="img" aria-labelledby="title desc">
+<title id="title">A triangular prism</title><desc id="desc">The second factor travels around a triangle. The first switches between two copies of that triangle, joining corresponding corners to form the prism. Solid teal edges change the first factor. Dashed plum edges change the second factor.</desc>
+<path d="M132.00,102.00 L323.00,57.00" fill="none" stroke="#087083" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M92.00,275.00 L283.00,230.00" fill="none" stroke="#087083" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M260.00,292.00 L451.00,247.00" fill="none" stroke="#087083" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M132.00,102.00 L92.00,275.00" fill="none" stroke="#93456b" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M323.00,57.00 L283.00,230.00" fill="none" stroke="#93456b" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M132.00,102.00 L260.00,292.00" fill="none" stroke="#93456b" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M323.00,57.00 L451.00,247.00" fill="none" stroke="#93456b" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M92.00,275.00 L260.00,292.00" fill="none" stroke="#93456b" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M283.00,230.00 L451.00,247.00" fill="none" stroke="#93456b" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="107.00" y="91.00" width="50" height="22" rx="10" stroke="#709196" stroke-width="1.25" fill="#fff"/>
+<text x="132.00" y="106.00" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="12.3">9, 26</text>
+<rect x="67.00" y="264.00" width="50" height="22" rx="10" stroke="#709196" stroke-width="1.25" fill="#fff"/>
+<text x="92.00" y="279.00" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="12.3">9, 31</text>
+<rect x="235.00" y="281.00" width="50" height="22" rx="10" stroke="#709196" stroke-width="1.25" fill="#fff"/>
+<text x="260.00" y="296.00" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="12.3">9, 2</text>
+<rect x="298.00" y="46.00" width="50" height="22" rx="10" stroke="#709196" stroke-width="1.25" fill="#fff"/>
+<text x="323.00" y="61.00" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="12.3">20, 26</text>
+<rect x="258.00" y="219.00" width="50" height="22" rx="10" stroke="#709196" stroke-width="1.25" fill="#fff"/>
+<text x="283.00" y="234.00" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="12.3">20, 31</text>
+<rect x="426.00" y="236.00" width="50" height="22" rx="10" stroke="#709196" stroke-width="1.25" fill="#fff"/>
+<text x="451.00" y="251.00" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="12.3">20, 2</text>
+</svg>

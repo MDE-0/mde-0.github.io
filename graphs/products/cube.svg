@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 390" width="600" height="390" role="img" aria-labelledby="title desc">
+<title id="title">A cube from two squares</title><desc id="desc">Follow the second factor around either square face. A step in the first factor takes you to the corresponding corner of the opposite face. Solid teal edges change the first factor. Dashed plum edges change the second factor.</desc>
+<path d="M155.00,119.00 L265.00,61.00" fill="none" stroke="#087083" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M338.00,119.00 L448.00,61.00" fill="none" stroke="#087083" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M338.00,302.00 L448.00,244.00" fill="none" stroke="#087083" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M155.00,302.00 L265.00,244.00" fill="none" stroke="#087083" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M155.00,119.00 L338.00,119.00" fill="none" stroke="#93456b" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M265.00,61.00 L448.00,61.00" fill="none" stroke="#93456b" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M155.00,119.00 L155.00,302.00" fill="none" stroke="#93456b" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M265.00,61.00 L265.00,244.00" fill="none" stroke="#93456b" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M338.00,119.00 L338.00,302.00" fill="none" stroke="#93456b" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M448.00,61.00 L448.00,244.00" fill="none" stroke="#93456b" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M338.00,302.00 L155.00,302.00" fill="none" stroke="#93456b" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M448.00,244.00 L265.00,244.00" fill="none" stroke="#93456b" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="130.00" y="108.00" width="50" height="22" rx="10" stroke="#709196" stroke-width="1.25" fill="#fff"/>
+<text x="155.00" y="123.00" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="12.3">45, 5</text>
+<rect x="313.00" y="108.00" width="50" height="22" rx="10" stroke="#709196" stroke-width="1.25" fill="#fff"/>
+<text x="338.00" y="123.00" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="12.3">45, 12</text>
+<rect x="313.00" y="291.00" width="50" height="22" rx="10" stroke="#709196" stroke-width="1.25" fill="#fff"/>
+<text x="338.00" y="306.00" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="12.3">45, 8</text>
+<rect x="130.00" y="291.00" width="50" height="22" rx="10" stroke="#709196" stroke-width="1.25" fill="#fff"/>
+<text x="155.00" y="306.00" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="12.3">45, 1</text>
+<rect x="240.00" y="50.00" width="50" height="22" rx="10" stroke="#709196" stroke-width="1.25" fill="#fff"/>
+<text x="265.00" y="65.00" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="12.3">29, 5</text>
+<rect x="423.00" y="50.00" width="50" height="22" rx="10" stroke="#709196" stroke-width="1.25" fill="#fff"/>
+<text x="448.00" y="65.00" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="12.3">29, 12</text>
+<rect x="423.00" y="233.00" width="50" height="22" rx="10" stroke="#709196" stroke-width="1.25" fill="#fff"/>
+<text x="448.00" y="248.00" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="12.3">29, 8</text>
+<rect x="240.00" y="233.00" width="50" height="22" rx="10" stroke="#709196" stroke-width="1.25" fill="#fff"/>
+<text x="265.00" y="248.00" text-anchor="middle" fill="#384f54" font-family="Georgia,serif" font-size="12.3">29, 1</text>
+</svg>
